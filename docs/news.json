@@ -233,6 +233,28 @@
 "pv": "cd009b1f"
 },
 {
+"key": "sp500marketcorrection3safestockstobuynow",
+"keys": [
+"sp500marketcorrection3safestockstobuynow",
+"thesp500indexrecentlyfelltoitslowestlevelsincethe2022bearmarkethereswhathistorys"
+],
+"count": 2,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇺🇸 미국",
+"title": "S&P 500 Market Correction: 3 “Safe” Stocks to Buy Now",
+"show": "S&P500 시장 조정: 지금 매수할 수 있는 \"안전한\" 주식 3개",
+"source": "Yahoo Finance",
+"src_url": "https://finance.yahoo.com",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc1VzclBQbFdGRlFGeVdwdGUtUVJpWjNacEpONWltQlBGR0lGczhJOE1XRmFuTERyeUttb2puZWZHN1hTSFZnZFZQREdWZTAwMnBZdXVoOVVvUVdnS0VnQjBXbHRKZzFxNU9DN2RmTTI4c3BjTW1aT3NiZ0xkU29HWk9kZklKNkczZEh4N1FDbFhlMHRv?oc=5",
+"pub": 1795861322.0,
+"time": "11/28 19:22",
+"run": "202611281250",
+"added": 1795870234,
+"url": "https://finance.yahoo.com/markets/stocks/articles/p-500-market-correction-3-102202763.html",
+"sum": "S&P500은 다양한 불확실성 속에서 며칠 전 시장 조정 국면에 진입했고, 다소 반등했지만 심리는 여전히 조심스럽습니다. 최근 투자자들은 인플레이션 상승과 이를 억제하기 위한 추가 금리 인상 가능성에 대해 우려하고 있습니다.",
+"pv": "cd009b1f"
+},
+{
 "key": "afteransp500correctionyourmoneycoulddoublein4yearsstockmarkethistoryshowsreasons",
 "keys": [
 "afteransp500correctionyourmoneycoulddoublein4yearsstockmarkethistoryshowsreasons"
@@ -277,6 +299,48 @@
 "pv": "cd009b1f"
 },
 {
+"key": "快跑華爾街2大泡沫恐同步破裂外媒全說了",
+"keys": [
+"快跑華爾街2大泡沫恐同步破裂外媒全說了"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇹🇼 대만",
+"title": "快跑？華爾街2大泡沫恐同步破裂 外媒全說了",
+"show": "빨리 달려? 월스트리트의 두 가지 큰 거품이 동시에 터질 수 있다고 외신은 모두 말했다.",
+"source": "自由財經",
+"src_url": "https://ec.ltn.com.tw",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FU3BzRjB1M3pLLW12akd2Z3dVenE1Mm45eEVjNzB6bzFpRUR2QWlkZUpZbFBod0tsNktlcnFiblNJQmxQNUdEbTFURk5aRWhJeHRncmN3X1NiN0dMT01B0gFkQVVfeXFMT1prUHpRWUxFSlRRUlBTOG1Ed0FXQW1iUHVBSzNfYlI3bGpLLTVQeFZ5MU81b1lQUzFxOEVCU2MyWWNqbndwX0lCSzQwWUdFeTM4UEtsaWJkWXdMRzNSTHd6UmR4YQ?oc=5",
+"pub": 1795946626.0,
+"time": "11/29 19:03",
+"run": "202611291250",
+"added": 1795956623,
+"url": "https://ec.ltn.com.tw/article/breakingnews/5657670",
+"sum": "[금융채널/종합보고서] 4년간의 미국 주식 강세장이 큰 시험대에 직면할 수도 있습니다! 미국 언론은 28일 월스트리트의 양대 거품이 동시에 터질 수 있다고 경고했다. 인공지능(AI) 버블에 더해 미국 주식조달 잔액이 한때 사상 최고치인 1조5000억 달러까지 치솟았는데, 이제는 경고 신호도 나타나고 있다.",
+"pv": "cd009b1f"
+},
+{
+"key": "英伟达跌超4amd博通上涨美股三大指数收跌油价反弹黄金跌破3900美元",
+"keys": [
+"英伟达跌超4amd博通上涨美股三大指数收跌油价反弹黄金跌破3900美元"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇨🇳 중국",
+"title": "英伟达跌超4%，AMD、博通上涨；美股三大指数收跌，油价反弹、黄金跌破3900美元",
+"show": "엔비디아는 4% 이상 하락했고, AMD와 브로드컴은 상승했습니다. 미국 3대 주가지수는 하락했고 유가는 반등했으며 금값은 3,900달러 아래로 떨어졌습니다.",
+"source": "第一财经",
+"src_url": "https://www.yicai.com",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yeUZHY3kwWGN5VThYWWp2N1NLQlBLWGVSa1FaSVFwbGFPVHJMTDJRWkdyb05qSURhb1g4cmZocWZxdlF3S2o5bXhIYWlUa2FnXzdV?oc=5",
+"pub": 1795940497.0,
+"time": "11/29 17:21",
+"run": "202611291250",
+"added": 1795956619,
+"url": "https://www.yicai.com/news/103439035.html",
+"sum": "엔비디아는 11월 17일 시장이 마감된 후에도 2027년 3분기 회계연도 결과를 발표하고 실적 발표회를 개최할 계획입니다. 리더십 전환 준비와 사업 연속성은 투자자들의 관심의 초점이 될 것입니다.",
+"pv": "cd009b1f"
+},
+{
 "key": "美증시12월고용지표에긴장연준금리인상젠슨황청문회분수령",
 "keys": [
 "美증시12월고용지표에긴장연준금리인상젠슨황청문회분수령"
@@ -315,6 +379,27 @@
 "added": 1795939572,
 "url": "https://news.cnyes.com/news/id/6674759",
 "sum": "'월스트리트의 늑대왕' 개인 재산이 5년 만에 1400억 달러 줄었다. BlockBeats Rhythm Finance BlockBeats 뉴스, 11월 29일, '월스트리트의 늑대왕'이 그의 경력 중 가장 혹독한 시기를 겪고 있습니다. 최신 블룸버그 억만장자 지수에 따르면 지난 금요일 칼 아이칸의 개인 순자산은 12억 달러로 하락했는데, 이는 블룸버그가 2012년 그의 부를 추적하기 시작한 이후 가장 낮은 수준이다. 지난 5년 동안 순자산은 약 210억 달러(약 1401억4770만 위안) 감소했다. Icahn Enterprises(IEP)는 올해 50% 이상 하락했습니다. IEP의 2029년 채권 수익률은 30%를 넘었고, 회사의 전체 부채는 약 44억 달러에 달합니다. 동시에 IEP의 핵심 자산인 CVR 에너지의 주가는 이달 들어 40% 이상 하락했다.",
+"pv": "cd009b1f"
+},
+{
+"key": "下周外盘看点丨非农数据如何影响美联储黄仁勋将出席美国国会听证会",
+"keys": [
+"下周外盘看点丨非农数据如何影响美联储黄仁勋将出席美国国会听证会"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇨🇳 중국",
+"title": "下周外盘看点丨非农数据如何影响美联储，黄仁勋将出席美国国会听证会",
+"show": "다음 주 외부 시장에서 지켜봐야 할 것 | 비농업 데이터가 연준에 어떤 영향을 미치는지, 젠슨 황은 미국 의회 청문회에 참석할 예정입니다",
+"source": "第一财经",
+"src_url": "https://www.yicai.com",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13bGpDZExGVThPcmxuX1FxX1d3QkZBLXREZnlmdWEzRXNFWVAzejkwWnhBakJtZHNnWlNWak1IVTVHNTdqQXVsdWNNdzczeDNxa0VZ?oc=5",
+"pub": 1795924235.0,
+"time": "11/29 12:50",
+"run": "202611291250",
+"added": 1795956620,
+"url": "https://www.yicai.com/news/103458772.html",
+"sum": "이번 주 국제 시장은 변화하고 있으며 젠슨 황의 엔비디아 복귀로 시장 충격이 가중됐다. 미국 증시는 다우지수가 5.47%, 나스닥이 6.68%, S&P500이 5.59% 오르는 등 큰 폭으로 반등했습니다. 유럽 3대 주가지수는 영국 FTSE 100 지수가 3.41%, 독일 DAX 30 지수가 2.57%, 프랑스 CAC 40 지수가 2.88% 상승하는 등 좋은 성적을 냈습니다. 다음 주에는 볼거리가 많을 것입니다. 비농업 고용 보고서를 포함한 미국 노동 시장 데이터는 연준이 12월 금리를 결정하기 전에 시장의 초점이 될 것이며, 연준이 금리를 추가로 인상할 여지가 얼마나 있는지 결정할 수 있는 단서를 시장에 제공할 것입니다. 유럽에서는 유로존이 11월 인플레이션 예비 수치를 발표할 예정이며, 이는 유럽중앙은행에 대한 시장의 기대 금리에도 영향을 미칠 것입니다. 크리스틴 라가르드 유럽중앙은행 총재는 유럽의회 청문회에서 개회사를 할 예정이다. 아시아에서는 일본과 호주 중앙은행 총재들의 연설도 추가 금리 인상 전망에 대한 단서를 제공할 수 있으며, 인도은행은 정책 회의를 열 예정입니다. 또한 젠슨 황은 미국 의회 청문회에도 참석할 예정이다.",
 "pv": "cd009b1f"
 },
 {
@@ -402,6 +487,27 @@
 "pv": "cd009b1f"
 },
 {
+"key": "美股收盘芯片存储光概念大幅回落纳指重挫26",
+"keys": [
+"美股收盘芯片存储光概念大幅回落纳指重挫26"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇨🇳 중국",
+"title": "美股收盘：芯片、存储、光概念大幅回落 纳指重挫2.6％",
+"show": "미국 증시 마감: 칩, 스토리지 및 광학 개념이 급락했으며 나스닥은 2.6% 하락했습니다.",
+"source": "财联社",
+"src_url": "https://www.cls.cn",
+"link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SaVNxY1NvNmowMjd5UHVLRWlyaGVaNVhFUUFmTnBDdUdjQVVYQ0VHelVNU3AwX2c3TXVSLTV1ZnhzeEFMYXhiNg?oc=5",
+"pub": 1795909542.0,
+"time": "11/29 08:45",
+"run": "202611291250",
+"added": 1795956622,
+"url": "https://www.cls.cn/detail/2512879",
+"sum": "① 스페이스X는 9% 이상 하락한 반면 애플은 1% 이상 상승하여 새로운 최고치를 기록했습니다. ② 필라델피아 반도체 지수는 거의 7% 하락했고, 모든 구성 종목이 하락했습니다. ③ 샌디스크와 하이닉스가 8% 이상 하락하는 등 스토리지 개념이 급락했다. ④ Western Digital의 첫 번째 회계 분기 순이익은 전년 대비 55% 증가했습니다. 차이롄서, 10월 23일(자오하오 편집자) 목요일(10월 22일) 인공지능 기업의 지출에 대한 시장 우려가 다시 한 번 심화되고 지정학적 긴장이 고조되면서 미국 주식 기술 부문이 크게 약세를 보였습니다. 마감 기준으로 나스닥 종합지수는 2.6% 하락한 26008.86포인트를 기록했습니다. S&P500 지수는 1.21% 하락한 7663.43포인트를 기록했습니다. 다우존스 지수는 0.02% 상승한 52867.98포인트로 3일 연속 상승했다.",
+"pv": "cd009b1f"
+},
+{
 "key": "isharessp500equalweightucie000mlmnys0sglateststocknewsandheadlines",
 "keys": [
 "isharessp500equalweightucie000mlmnys0sglateststocknewsandheadlines",
@@ -464,7 +570,7 @@
 "run": "202611290805",
 "added": 1795939577,
 "url": "https://news.mingpao.com/pns/%E7%B6%93%E6%BF%9F/article/20261129/s00004/1795883215596/%E7%BE%8E%E8%82%A1%E5%8D%8A%E6%97%A5%E5%B8%82%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B8%E5%81%9A%E5%A5%BD-%E7%B4%8D%E6%8C%87%E5%8D%872-%E6%9C%80%E4%BD%B3",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "cd009b1f"
 },
 {
@@ -697,28 +803,6 @@
 "added": 1795925044,
 "url": "https://finance.yahoo.com/markets/stocks/articles/one-day-left-p-500-123839098.html",
 "sum": "블록버스터급 주간이 S&P500을 재난으로부터 구해냈지만, 11월이 역사적인 악재로 기록될지 여부는 여전히 거래일 기준으로 결정됩니다. 수학적으로는 지수가 거의 4년 동안 단 3번만 관리한 움직임을 요구합니다.",
-"pv": "cd009b1f"
-},
-{
-"key": "sp500marketcorrection3safestockstobuynow",
-"keys": [
-"sp500marketcorrection3safestockstobuynow",
-"thesp500indexrecentlyfelltoitslowestlevelsincethe2022bearmarkethereswhathistorys"
-],
-"count": 1,
-"theme": "🇺🇸 미국 S&P500",
-"region": "🇺🇸 미국",
-"title": "S&P 500 Market Correction: 3 “Safe” Stocks to Buy Now",
-"show": "S&P500 시장 조정: 지금 매수할 수 있는 \"안전한\" 주식 3개",
-"source": "Yahoo Finance",
-"src_url": "https://finance.yahoo.com",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc1VzclBQbFdGRlFGeVdwdGUtUVJpWjNacEpONWltQlBGR0lGczhJOE1XRmFuTERyeUttb2puZWZHN1hTSFZnZFZQREdWZTAwMnBZdXVoOVVvUVdnS0VnQjBXbHRKZzFxNU9DN2RmTTI4c3BjTW1aT3NiZ0xkU29HWk9kZklKNkczZEh4N1FDbFhlMHRv?oc=5",
-"pub": 1795861322.0,
-"time": "11/28 19:22",
-"run": "202611281250",
-"added": 1795870234,
-"url": "https://finance.yahoo.com/markets/stocks/articles/p-500-market-correction-3-102202763.html",
-"sum": "S&P500은 다양한 불확실성 속에서 며칠 전 시장 조정 국면에 진입했고, 다소 반등했지만 심리는 여전히 조심스럽습니다. 최근 투자자들은 인플레이션 상승과 이를 억제하기 위한 추가 금리 인상 가능성에 대해 우려하고 있습니다.",
 "pv": "cd009b1f"
 },
 {
@@ -1562,90 +1646,6 @@
 "pv": "cd009b1f"
 },
 {
-"key": "sp500pr2xleveragecarryfrspx2xlctseasonalreturnschart",
-"keys": [
-"sp500pr2xleveragecarryfrspx2xlctseasonalreturnschart"
-],
-"count": 1,
-"theme": "🇺🇸 미국 S&P500",
-"region": "🇺🇸 미국",
-"title": "S&P 500 PR 2X Leverage Carry-Fr (^SPX2XLCT) Seasonal returns chart",
-"show": "S&P500 PR 2X Leverage Carry-Fr (^SPX2XLCT) 계절별 수익률 차트",
-"source": "Yahoo Finance Australia",
-"src_url": "https://au.finance.yahoo.com",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtN1BaZkN2NUYxWEdEb3RTRzdaQlJ3TzItc2gwQTZYZnNlT25zSEwyNDRQQUtMZ0VaUURBV3B0VzVVSnNacm1nWFJfejJfdjRMNi12aEFWRk1mb0FrZ3B2M2VxUVBwVEFuSE5n?oc=5",
-"pub": 1795791600.0,
-"time": "11/28 00:00",
-"run": "202611281250",
-"added": 1795870239,
-"url": "https://au.finance.yahoo.com/quote/%5ESPX2XLCT/seasonality/",
-"sum_tried": 2,
-"pv": "cd009b1f"
-},
-{
-"key": "美股動向ai股劇震掀市場波動專家籲分散投資應對",
-"keys": [
-"美股動向ai股劇震掀市場波動專家籲分散投資應對"
-],
-"count": 1,
-"theme": "🇺🇸 미국 S&P500",
-"region": "🇭🇰 홍콩",
-"title": "美股動向｜AI股劇震掀市場波動，專家籲分散投資應對",
-"show": "미국 주식동향｜AI주가 흔들리며 시장요동을 일으키고 있다. 전문가들, 다각적인 투자 대응 촉구",
-"source": "etnet 經濟通",
-"src_url": "https://www.etnet.com.hk",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX19fb3R4b2ZteDFCQy0yTnhIUHo2TjVWeURYNkN3NnQtTTdMcFQ4NFFhMXprNlNhWWFWMll5WjdKbXRQU0xDN0RzOExaSzl5SEdYZGdLRF9YZU5KWlQ4cmlPQU1veEtSTDFIZzdYcmZXR1lXUjJISlRNVEpEaUNUNi1RWks1T1FNaERYR3dJSDJWeGZoN0lN?oc=5",
-"pub": 1795791300.0,
-"time": "11/27 23:55",
-"run": "202611281250",
-"added": 1795870252,
-"url": "https://www.etnet.com.hk/www/tc/news/news-article.php?category=usstocksfeature&newsid=418448",
-"sum": "2026년 11월 27일 22:55 미국 증시 동향 | AI 주가가 시장 변동성에 흔들리면서 전문가들은 다각적인 투자 대응을 촉구하고 있다. 글로벌 주식시장의 변동성 심화로 투자자들의 관심이 집중되고 있으며, 인공지능(AI) 부문이 급격한 변동성을 이끄는 주요 동인이 됐다. 앤트로픽(US.ANT)은 지난 주 거래 첫날 17% 급등했지만 다음날 8.5% 급락했습니다. 이날 S&P500 지수는 3.7% 하락했다. 한때 시장의 사랑을 받았던 엔비디아의 종가는 지난 금요일(20일) 전주 대비 22.9% 급락했다. 하지만 이사회가 젠슨 황을 CEO로 재선임한 이후 시장 심리의 급격한 변화를 반영하면서 이번 월요일(23일) 개장 당시 36.5% 급등했습니다. AI 부문이 10월 6일 정점을 찍은 이후 글로벌 주식시장은 11% 감소한 12조 달러의 시가총액을 잃었다.",
-"pv": "cd009b1f"
-},
-{
-"key": "美股3大指數初段上升感恩節翌日只有半日市",
-"keys": [
-"美股3大指數初段上升感恩節翌日只有半日市"
-],
-"count": 1,
-"theme": "🇺🇸 미국 S&P500",
-"region": "🇭🇰 홍콩",
-"title": "美股3大指數初段上升 感恩節翌日只有半日市",
-"show": "미국 3대 주가지수는 추수감사절 다음 날 반나절 거래에 그치는 등 초반 상승세를 이어갔다.",
-"source": "香港電台新聞網",
-"src_url": "https://news.rthk.hk",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zbGZBLVp3YVBfdXd3RUxFaDhRV0NXLWxpdU16eDB1cF9HanB2T0ktMXI4TnBReHZWdFRxcy11OUgyNEI1LVhQSVJCNUdCa0JOTmR6ZGZOU0hZT3F0ekRfdGItYjhfdXNEaU02d1p1QQ?oc=5",
-"pub": 1795791120.0,
-"time": "11/27 23:52",
-"run": "202611281250",
-"added": 1795870253,
-"url": "https://news.rthk.hk/rthk/ch/component/k2/1879539-20261127.htm",
-"sum": "추수감사절 다음날인 '블랙프라이데이'에는 미국 증시가 반나절만 개장한다. 3대 지수는 초반 상승했다. 다우존스지수는 360포인트(0.72%) 상승한 50,543포인트를 기록했다. 나스닥 지수는 208포인트, 0.89% 상승한 23,794포인트를 기록했습니다. S&P500 지수는 7236포인트로 54포인트, 즉 0.75% 상승했습니다. ...",
-"pv": "cd009b1f"
-},
-{
-"key": "美股開市黑五反彈3大指數漲貴金屬齊升",
-"keys": [
-"美股開市黑五反彈3大指數漲貴金屬齊升"
-],
-"count": 1,
-"theme": "🇺🇸 미국 S&P500",
-"region": "🇭🇰 홍콩",
-"title": "美股開市｜「黑五」反彈 3大指數漲 貴金屬齊升",
-"show": "미국 증시 개장 | '블랙 프라이데이' 반등, 3대 지수 상승, 귀금속 상승",
-"source": "星島頭條",
-"src_url": "https://www.stheadline.com",
-"link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQcTR4Y0NVdkxsUXRNMjBvVkg0U0J1RGNfV2didTNVRzBtUndldE9CMjZIWG8zOHQ2RVBaSF9hbUEyMmRwSjFoRnAwdlM3R29DRmN0Znc3eGljYkh5dzd4N1dMUS1mS2JEN2YwUlBVZF9OQ0l6Z0F5RE1jN09TRDZLNTVidjBJRGlhZk5UNTdmcVBrOFZpSEFqTDRhUENZSm1WLWdENFhPdFRRejFOQURJWjhDQ2tIM3ZDN2tZZ1lYUVlVNjZ1bmlyanFCamNNREVIWGhNMXhJaEtGMDh5b3hXTUZLU3ZzVDVoNkxfRU1ER1FsWFdaT2hkVkFWZVJJbldnTnFBSjhXQWxRV2dSai1fbHg3V0RvVmZfNG9yd0h6aXo2a19BM1lrZ21ReEs?oc=5",
-"pub": 1795791114.0,
-"time": "11/27 23:51",
-"run": "202611281250",
-"added": 1795870254,
-"url": "https://www.stheadline.com/stock-market/3641913/%E7%BE%8E%E8%82%A1%E9%96%8B%E5%B8%82%E9%BB%91%E4%BA%94%E5%8F%8D%E5%BD%88-3%E5%A4%A7%E6%8C%87%E6%95%B8%E6%BC%B2-%E8%B2%B4%E9%87%91%E5%B1%AC%E9%BD%8A%E5%8D%87",
-"sum": "오늘은 미국의 추수감사절 다음날, '블랙 프라이데이'라고도 불리는 날입니다. 전통적으로 사람들이 상황을 이용하여 서둘러 구매하는 날입니다. 최근 미국 증시 폭락 이후 펀드들도 블랙프라이데이를 활용해 주식을 사들였다. 다우존스산업평균지수는 0.7%, S&P500지수는 0.6%, 나스닥종합지수는 0.7% 상승하는 등 3대 지수가 초반 상승세를 보였다. 현물 금은 2% 상승하고 은은 거의 5% 반등하는 등 귀금속은 더 이상 약세를 보이지 않습니다. 나스닥 7개 주식은 전반적으로 상승했다. 구글 모회사 알파벳(GOOG)은 0.5% 상승했습니다. 테슬라(TSLA)는 2.9% 상승했다. 아마존(AMZN)은 2% 상승했습니다. META는 2.2% 상승했습니다. 사과 (",
-"pv": "cd009b1f"
-},
-{
 "key": "美股動向sap傳擬全球裁員至少1萬人涉及逾9員工",
 "keys": [
 "美股動向sap傳擬全球裁員至少1萬人涉及逾9員工"
@@ -1748,50 +1748,6 @@
 "added": 1795737882,
 "url": "https://m.jiemian.com/article/15379391.html",
 "sum": "11월 이후 A주와 홍콩주 혁신의약품 업종이 먼저 상승했다가 하락세를 보였다. 11월 26일 현재 두 곳 모두 혁신의약품 지수가 하락세를 보이고 있다. 동시에, 국내 혁신 의약품의 새로운 계열이 새로운 국가 의료 보험 의약품 목록에 진입했으며 일부 품종도 해외 임상 연구 및 판매 승인에서 진전을 이루었습니다. 분석가들은 혁신적인 의약품 부문의 후속 회복이 구조적 시장 상황에 의해 좌우될 수 있다고 믿습니다. 초기 해외 라이센싱 프로젝트가 계속 진행되면서 시장의 관심은 라이센싱 계약 체결에서 제품 자체의 효능과 판매 실적 쪽으로 옮겨가고 있다. 연구 중인 품종의 경우 주요 임상 시험에서 환자의 이점을 확인할 수 있는지 여부에 주의를 기울여야 합니다. 승인된 제품의 경우 중국 국내 의료보험 접근성과 해외 상장이 지속적인 매출 성장을 가져올 수 있을지 여부가 관건이다. (중국 증권 뉴스) 제몐뉴스는 독립적으로 생각하는 사람들에게만 서비스를 제공합니다.",
-"pv": "cd009b1f"
-},
-{
-"key": "醫療科技neuralink獲fda批准啟動美首個植入式腦機介面關鍵研究",
-"keys": [
-"醫療科技neuralink獲fda批准啟動美首個植入式腦機介面關鍵研究",
-"neuralink腦機介面獲fda放行關鍵性臨床試驗衝刺漸凍症患者上市前驗證"
-],
-"count": 2,
-"theme": "🧬 나스닥 바이오",
-"region": "🇭🇰 홍콩",
-"title": "醫療科技｜Neuralink獲FDA批准 啟動美首個植入式腦機介面關鍵研究",
-"show": "의료기술 | Neuralink는 미국 최초의 이식형 뇌-컴퓨터 인터페이스에 대한 중요한 연구를 시작하기 위해 FDA 승인을 받았습니다.",
-"source": "香港經濟日報HKET",
-"src_url": "https://inews.hket.com",
-"link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQTC05TjFrMDRFb0Zwei1YenYwUWVZNEZoZjVaa2tiLWVlSVNiOEhQVUZpY3ltY1hvLVh6S192V2V5QnY0QmdIOFl6VENFQ0ZYWi1YSHZMcUxpbVU2YVpkRk5kRjZKcjd3TGJMOWZsQTZmUEVYdXVteU5rNHREaEhuNHUweGI3Q2stc21uNzNzbURiSHBlQ0Fra0huZU9NX211VHlQclRyUURtMWZueDZ3RjBFR0ZtQzJTbWc4Zl9xRkVxa1AtdEJMVFZ3WHdXVmI4VUQ0NVVFdGIzcDg5bGl6Z29ZVkhiRDk2ZGVDWU9VcXdBT3c4SUFidDRHWktVcUItb2s5Sk5Wb0NVTFlLbFFZOGlHdkJfeTI3dl91NEpJNzVwd190Rl9xbENFdWV1NmFCMVVxS2F6T2UyVndoY0hmM3RCVG52MnBTeGU2UFpYSklHbUxfcmJVdWZRR05CRkt3RlJtUEE1Q0lPN3lFQ04wUXBfaFNqc0l0WG9DSWttYmVEajBCemNMSVJSa1FHYjJpa2dUMFZyRXFuZw?oc=5",
-"pub": 1795684230.0,
-"time": "11/26 18:10",
-"run": "202611261157",
-"added": 1795694289,
-"url": "https://inews.hket.com/article/4231557/%E9%86%AB%E7%99%82%E7%A7%91%E6%8A%80%EF%BD%9CNeuralink%E7%8D%B2FDA%E6%89%B9%E5%87%86%E3%80%80%E5%95%9F%E5%8B%95%E7%BE%8E%E9%A6%96%E5%80%8B%E6%A4%8D%E5%85%A5%E5%BC%8F%E8%85%A6%E6%A9%9F%E4%BB%8B%E9%9D%A2%E9%97%9C%E9%8D%B5%E7%A0%94%E7%A9%B6?mtc=20040",
-"sum_tried": 2,
-"pv": "cd009b1f"
-},
-{
-"key": "neuralinkwinsfdaapprovalforapivotalalstrialofitsbrainimplant",
-"keys": [
-"neuralinkwinsfdaapprovalforapivotalalstrialofitsbrainimplant",
-"neuralinkgetsfdaapprovalforfirstusbrainimplanttrialt"
-],
-"count": 2,
-"theme": "🧬 나스닥 바이오",
-"region": "🇺🇸 미국",
-"title": "Neuralink Wins FDA Approval for a Pivotal ALS Trial of Its Brain Implant",
-"show": "Neuralink, 뇌 임플란트에 대한 중요한 ALS 시험에 대해 FDA 승인 획득",
-"source": "Startup Fortune",
-"src_url": "https://startupfortune.com",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTktnYjlOTmQwUFd4N1dsOEQtcTZPSG93RUdEWFA4RldQbEdLUXRaWUhPaFlhWWx5RWhHanV6TVFEOU9oVVg3ZE00by11eS1hUkJSMEpBZ3VReFBubUNhaTdycS10ZHJuSjMzUTJZMGxrWU9Sd3dySXBGTkxlR1Y1Zlo4VF9HU19Gc29zYndaVGxxOEtSd1QtYnZWaFctYVpNRVE?oc=5",
-"pub": 1795681521.0,
-"time": "11/26 17:25",
-"run": "202611261157",
-"added": 1795694278,
-"url": "https://startupfortune.com/neuralink-wins-fda-approval-for-a-pivotal-als-trial-of-its-brain-implant/",
-"sum": "가까운 사람이 ALS를 앓고 있는 경우, 이 임플란트가 판매하기에 충분한지 알아보기 위한 미국 연구가 현재 진행 중입니다. 여기에 참여하는 것은 완성된 제품을 얻는 것과 같지 않으며 답변을 받는 데 몇 년이 걸릴 것입니다.",
 "pv": "cd009b1f"
 },
 {
@@ -2136,71 +2092,6 @@
 "pv": "cd009b1f"
 },
 {
-"key": "昊海生物科技06826海外監管公告其他",
-"keys": [
-"昊海生物科技06826海外監管公告其他"
-],
-"count": 1,
-"theme": "🧬 나스닥 바이오",
-"region": "🇭🇰 홍콩",
-"title": "昊海生物科技(06826) 海外監管公告-其他",
-"show": "하오하이바이오테크놀로지(06826) 해외규제 고시-기타",
-"source": "信報網站",
-"src_url": "https://www2.hkej.com",
-"link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQbl9XejBhWFgxY3NVTHdvMWRjSGZaYVp2MzNPbzVmNzdPTjFSNzFmampMZ0VDMVh5cGM1b0hwUlEyR0tTRmY2TGNVVm5wQ0xVOEdYN21EczlJVnotcTc4OHNFc19MMDhQeHZTQVhnNE1Jak5ZSGtlNDBUOGpVOVhMMGJzbG5XUUJGVXNpVnBCUVZDdTF5alB5ckt1c0MwZGMtZFB2VjV4d3pycEdRVWZzdDZPX3oybG5aSGVnSDJqQ1BKYkhHakt1OG5SVEkxbUgxWDJOZ0JTZTM3RUNwaWl3SUxxZGpwcGJHeklPOTBGaG9ZRFlpekZ1aGlqdWh6dnR6WFdwdzMxdzJiVUpsNFU0ZWN6UlNoVGtkOFRNd0RJMA?oc=5",
-"pub": 1795687445.0,
-"time": "11/26 19:04",
-"run": "202611261157",
-"added": 1795694287,
-"url": "https://www2.hkej.com/instantnews/hkex/article/4575241/%E6%98%8A%E6%B5%B7%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80%2806826%29+%E6%B5%B7%E5%A4%96%E7%9B%A3%E7%AE%A1%E5%85%AC%E5%91%8A-%E5%85%B6%E4%BB%96",
-"sum": "Haohai Biotechnology (06826) 해외 규제 발표 - Shanghai Haohai Biotechnology 2026년 3분기 실적 브리핑 개최 발표(201KB, pdf)",
-"pv": "cd009b1f"
-},
-{
-"key": "全球首个乙肝功能性治愈新药贝普若韦生中国获批",
-"keys": [
-"全球首个乙肝功能性治愈新药贝普若韦生中国获批",
-"同类首创gsk乙肝药贝普若韦生中国获批上市中国生物制药大涨科创创新药etf汇添富589120指数大涨4"
-],
-"count": 1,
-"theme": "🧬 나스닥 바이오",
-"region": "🇨🇳 중국",
-"title": "全球首个乙肝功能性治愈新药贝普若韦生中国获批",
-"show": "세계 최초 B형간염 기능성 신약 '베프로버젠' 중국 허가",
-"source": "第一财经",
-"src_url": "https://www.yicai.com",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wTUk3VXNVUU0wVzFETVQ5Y1BKaGRMNElfb1Bra2pCWmRKRUxJM1pOTU5nRlVCUE04cDBUWHR2UU9tNzJTSDk1U1hJY0RYcjlYcmVJ?oc=5",
-"pub": 1795687077.0,
-"time": "11/26 18:57",
-"run": "202611261157",
-"added": 1795694280,
-"url": "https://www.yicai.com/news/103455676.html",
-"sum": "제일재경 2026-11-26 17:56:48 편집자: Gao Mingyan 11월 26일, 국가식품의약국은 만성 B형 간염 바이러스 감염의 기능적 치료를 위해 뉴클레오시드(산) 유사체(NAS)와 결합된 Bepirovirsen(영어명: Bepirovirsen, 상품명: Hesuke)의 목록을 승인했습니다. 베프로비르센은 올해 일본, 미국, 캐나다에서 승인을 받아 여러 나라 규제당국으로부터 공동 인정을 받고 '기능적 완치'를 치료 목표로 하는 세계 최초이자 유일한 B형간염 신약이 됐다. (제일재경 기자 Lin Zhiyin) 기능적 치료를 달성할 확률은 35~61%입니다.",
-"pv": "cd009b1f"
-},
-{
-"key": "复星医药hlx109注射液临床试验获批",
-"keys": [
-"复星医药hlx109注射液临床试验获批",
-"11月25日晚间公告集锦镇洋发展12月4日起连续停牌直至终止上市天齐锂业拟4亿8亿元回购股份复星医药hlx109注射液临床试验获批"
-],
-"count": 1,
-"theme": "🧬 나스닥 바이오",
-"region": "🇨🇳 중국",
-"title": "复星医药：HLX109注射液临床试验获批",
-"show": "Fosun Pharma: HLX109 주사제 임상시험 승인",
-"source": "Jiemian.com",
-"src_url": "https://www.jiemian.com",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SRjJjcWZQemJkdUg0eE5KM2FvUERtNVE5R0NhOEhoOWVxSDQ0eVJuTDMtVWlOaGdOQmNjVzNrS1RFSDNMYkJIWGlfSjFHR3F3RGZkWGJXdF8?oc=5",
-"pub": 1795682937.0,
-"time": "11/26 17:48",
-"run": "202611261157",
-"added": 1795694281,
-"url": "https://www.jiemian.com/article/15378202.html",
-"sum": "Fosun Pharma는 최근 회사의 지배 자회사인 Shanghai Henlius Biotechnology와 그의 지배 자회사가 국가 의약품 관리국(중국 국가약품감독관리국)이 발행한 \"약물 임상 시험 승인 통지\"를 받았으며, 이는 전신 농포성 건선 치료를 위해 HLX109 주사(즉, IL1RAP를 표적으로 하는 단일클론 항체)의 1상 임상 시험을 수행하기로 합의했다고 발표했습니다.",
-"pv": "cd009b1f"
-},
-{
 "key": "이시각시황코스피보합코스닥3급등바이오로봇2차전지주강세",
 "keys": [
 "이시각시황코스피보합코스닥3급등바이오로봇2차전지주강세",
@@ -2221,29 +2112,6 @@
 "added": 1795749573,
 "url": "https://biz.sbs.co.kr/article/20000349248",
 "sum": "머니쇼 '이 시각 시황' - 최주연미국의 추수 감사절 휴장이 시장의 호재일까요? 악재일까요?밤사이 뉴욕 증시는 추수 감사절 공휴일을 맞아서 휴장하는 가운데 선물 시장은 상승 흐름을 보였는데 과연 우리 증시는 어떤 흐름으로 마감이 될지 주목이 됩니다.현재 증시는 큰 방향성을 보이지 않고 있는데요.지수 흐름 바로 확인…"
-},
-{
-"key": "プレスリリースエリーパワーとスズキ定置用リチウムイオン電池の開発・量産に向けた蓄電池に係る供給確保計画が経済産業省より認定prtimes",
-"keys": [
-"プレスリリースエリーパワーとスズキ定置用リチウムイオン電池の開発・量産に向けた蓄電池に係る供給確保計画が経済産業省より認定prtimes",
-"エリーパワーとスズキ定置用リチウムイオン電池の開発・量産に向けた蓄電池に係る供給確保計画が経済産業省より認定",
-"スズキ・エリーパワーと東芝・tbm経産省蓄電池量産に補助金"
-],
-"count": 3,
-"theme": "🔋 2차전지",
-"region": "🇯🇵 일본",
-"title": "プレスリリース：エリーパワーとスズキ、定置用リチウムイオン電池の開発・量産に向けた「蓄電池に係る供給確保計画」が経済産業省より認定（PR TIMES）",
-"show": "보도자료: 에리파워와 스즈키, 정치용 리튬 이온 전지의 개발·양산을 향한 「축전지에 관한 공급 확보 계획」이 경제 산업성으로부터 인정(PR TIMES)",
-"source": "毎日新聞",
-"src_url": "https://mainichi.jp",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtcXJsb2RQMUpxX3BtSEg0TVczXzhxSFJCZ0xZWC1VQzJ2UVJUejA4WDlTeUg4VzRVWXhNYU9NZk9yS0h1cmtPajI1MDBscUx2QXpnWmJnTG9rWFZkT2VMRUh1bXZadGZI?oc=5",
-"pub": 1795681392.0,
-"time": "11/26 17:23",
-"run": "202611261157",
-"added": 1795694308,
-"url": "https://mainichi.jp/articles/20261126/pr2/00m/020/883000c",
-"sum": "에리파워 주식회사(본사:도쿄도 시나가와구, 대표 이사 회장 겸 CEO:요시다 히로이치, 이하 “에리 파워”)와 스즈키 주식회사(본사:시즈오카현 하마마츠시, 대표 이사 사장: 스즈키 토시히로, 이하 “스즈키”)가 공동으로 신청한, 정치용 리튬 이온 전지의 셀",
-"pv": "cd009b1f"
 },
 {
 "key": "プレスリリースマークラインズ電動車xev販売月報2026年10月を掲載prtimes",
@@ -2313,25 +2181,45 @@
 "pv": "cd009b1f"
 },
 {
-"key": "スズキ向け電池を国内生産へレアメタル不使用調達リスク抑制",
+"key": "快訊新北工廠外電動車突竄火住戶急拿滅火器救援社會",
 "keys": [
-"スズキ向け電池を国内生産へレアメタル不使用調達リスク抑制"
+"快訊新北工廠外電動車突竄火住戶急拿滅火器救援社會"
 ],
-"count": 2,
+"count": 1,
 "theme": "🔋 2차전지",
-"region": "🇯🇵 일본",
-"title": "スズキ、ＥＶ向け電池を国内生産へ＝レアメタル不使用、調達リスク抑制",
-"show": "스즈키, EV용 전지를 일본 국내 생산에 = 레어 메탈 미사용, 조달 리스크 억제",
-"source": "時事通信ニュース",
-"src_url": "https://sp.m.jiji.com",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90dmpiUlhFT0JJZi04QkhmNE1VYkQyLUw3NU5ES3ZvWURTT3plR3JaUm1IbWMyRy1OUEVsTXFUTGNmSGoxZTdnYTRGZG9BYlNOd0JBQw?oc=5",
-"pub": 1795690740.0,
-"time": "11/26 19:59",
-"run": "202611261157",
-"added": 1795694306,
-"url": "https://sp.m.jiji.com/article/show/3920116",
-"sum": "스즈키는 26일 전기자동차(EV)용으로 니켈 등 레어메탈(희소금속)을 사용하지 않는 인산철 리튬이온(LFP) 전지의 일본 국내 생산을 2029년 10월에 시작한다고 발표했다. 이 회사는 \"특정 국가에 의존하지 않는 공급망 구축을 추진한다\"며 수입에 의존하는 원재료의 조달 위험을 억제할 목적이 있다. LFP 전지에는 철이나 인이 사용되고, 니켈이나 망간, 코발트 등의 레어 메탈을 사용하는 「3원계」라고 불리는 전지에 비해, 저렴하고 안전성도 우수하다고 한다. 스즈키가 LFP 전지를 일본 국내 생산하는 것은 처음으로, EV 배터리 외에 주택용 축전지 등의 용도를 상정하고 있다. 스즈키는 배터리 제조의 엘리 파워 ...",
+"region": "🇹🇼 대만",
+"title": "快訊》新北工廠外電動車突竄火！住戶急拿滅火器救援- 社會",
+"show": "뉴스 》신베이 공장 밖에서 갑자기 전기차가 인기를 끌었습니다! 주민들, 소화기 들고 서둘러 구출 - 사회",
+"source": "中時新聞網",
+"src_url": "https://www.chinatimes.com",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzR1lsWFJJVEphaWNqX1FHSEk0YjhNanFuWFNJbkQ5Y1A5RzlEcE5rT2pEdXB6Vms2X09FN0VVbVNob2dJMnNxbWQydm1ua2tiU255aUJyUTNqbEd3QUlIRHFkcmJ6b1B3MVZjSVFB?oc=5",
+"pub": 1795955898.0,
+"time": "11/29 21:38",
+"run": "202611291250",
+"added": 1795956641,
+"url": "https://www.chinatimes.com/realtimenews/20261129002901-260402",
+"sum": "오늘(29일) 신베이시 수림구에서 전기차에 불이 났습니다! 산준거리 65차선 공장 밖에서 외국인 이주노동자들이 탄 전기자전거에 알 수 없는 이유로 갑자기 불이 붙었습니다. 화재는 인근 주민들의 관심을 빠르게 끌었습니다. 상황을 본 시민들은 즉각 경찰에 신고하고 소화기를 챙겨 불을 껐다. 다행히 제 시간에 통제되었습니다.",
 "pv": "cd009b1f"
+},
+{
+"key": "sk온sk이노헝가리서발달장애인음악축제",
+"keys": [
+"sk온sk이노헝가리서발달장애인음악축제"
+],
+"count": 1,
+"theme": "🔋 2차전지",
+"region": "🇰🇷 한국",
+"title": "SK온·SK이노, 헝가리서 발달장애인 음악축제",
+"show": "SK온·SK이노, 헝가리서 발달장애인 음악축제",
+"source": "한국경제",
+"src_url": "https://www.hankyung.com",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NLWx5UDJwdGNBSUo5RTVmbWYtVVQzM1pGRkJwVW80VVRzNF9ySVZqZ053MFZVY2cyNDJJYTF2dlhlZGYwZENwb0ZVYlA1R2FubWVYX3RzRjZCUQ?oc=5",
+"pub": 1795942794.0,
+"time": "11/29 17:59",
+"run": "202611291250",
+"added": 1795956640,
+"url": "https://www.hankyung.com/article/2026112972211",
+"sum": "AI 추천 뉴스 SK온·SK이노, 헝가리서 발달장애인 음악축제 2024년부터 3년 연속 행사 지원 SK온과 SK이노베이션이 지난 27일 헝가리 부다페스트에서 제3회 ‘헝가리 발달장애인 음악축제’를 개최했다고 29일 밝혔다. 공연에는 SK이노베이션이 지원하는 발달장애 아동·청소년 오케스트라 ‘파라필리크’, 헝가리 대표 발달장애인 앙상블 ‘파라포니아’, 장애인 음악인 밴드 ‘네버기브업파티밴드’ 등이 참여했다."
 },
 {
 "key": "lg에너지솔루션광양시에친환경태양광가로등설치",
@@ -2398,7 +2286,10 @@
 {
 "key": "hscatlec2511f16965hkseasonalreturnschart",
 "keys": [
-"hscatlec2511f16965hkseasonalreturnschart"
+"hscatlec2511f16965hkseasonalreturnschart",
+"hscatlec2511f16965hklateststocknewsandheadlines",
+"hscatlec2511f16965hkoptionschain",
+"hscatlec2511f16965hkstockmajorholders"
 ],
 "count": 1,
 "theme": "🔋 2차전지",
@@ -2438,6 +2329,26 @@
 "pv": "cd009b1f"
 },
 {
+"key": "포스코퓨처엠누가지배하고누가소유하며얼마나큰가개별기업한국기업atlas",
+"keys": [
+"포스코퓨처엠누가지배하고누가소유하며얼마나큰가개별기업한국기업atlas"
+],
+"count": 1,
+"theme": "🔋 2차전지",
+"region": "🇰🇷 한국",
+"title": "포스코퓨처엠: 누가 지배하고 누가 소유하며 얼마나 큰가 · 개별 기업 · 한국 기업 ATLAS",
+"show": "포스코퓨처엠: 누가 지배하고 누가 소유하며 얼마나 큰가 · 개별 기업 · 한국 기업 ATLAS",
+"source": "Seoul Economic Daily",
+"src_url": "https://en.sedaily.com",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkMTZmNlNxZlZGMWNBUlFEVDY5MEZEYnRoR2V3eXFGWnhBUm0ybC1VWWhlaXN1MEVoUk1KQXk2NGpYMlZvdUpPcllnSmR0OWtOZ0ZfZC1wdkY1dw?oc=5",
+"pub": 1795906471.0,
+"time": "11/29 07:54",
+"run": "202611291250",
+"added": 1795956640,
+"url": "https://en.sedaily.com/atlas/ko-company-003670",
+"sum": "포스코퓨처엠 (POSCO Future M) — 개별 기업 · 시가총액 14.5조 원 · 자산 9.1조 원 · 기업집단 포스코."
+},
+{
 "key": "미래첨단소재캐나다공장완공2년째미가동포스코퓨처엠gm일정조정에635억원사업지연",
 "keys": [
 "미래첨단소재캐나다공장완공2년째미가동포스코퓨처엠gm일정조정에635억원사업지연"
@@ -2456,6 +2367,26 @@
 "added": 1795908216,
 "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611282121315837fbbec65dfb_1",
 "sum": "미래첨단소재가 캐나다 퀘벡주 베캉쿠르 산업단지에 연간 최소 3만t 생산을 목표로 건설한 소재 가공공장이 완공 후 약 24개월이 지나도록 본격적인 상업 가동에 들어가지 못했다.캐나다 일간지 르주르날 드 몽레알과 공영방송 라디오 캐나다는 11월 27일(현지시간) 현지 공장의 생산 지연이 베"
+},
+{
+"key": "소형2차전지유망기업루트제이드의양극은을를입는다kbs261129방송",
+"keys": [
+"소형2차전지유망기업루트제이드의양극은을를입는다kbs261129방송"
+],
+"count": 1,
+"theme": "🔋 2차전지",
+"region": "🇰🇷 한국",
+"title": "소형 2차전지 유망 기업! 루트제이드의 양극은 ████을/를 입는다 | KBS 261129 방송",
+"show": "소형 2차전지 유망 기업! 루트제이드의 양극은 ████을/를 입는다 | KBS 261129 방송",
+"source": "대한민국 대표 공영미디어 KBS",
+"src_url": "https://www.kbs.co.kr",
+"link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPd0E5RWFOWVpjSDV5Y25VdTZLU2YwQ1RlTFZWV0NqNDhwdlN3QzdoeGdYSGRFTUcxYmZwWFpkbUY3dGpGeHE0Q3RrenNNajBGcGowdVhBeUhQQ21RQ3ZpaFhBUkhxMXE3NmZLS2hickRXUnRYTVBXTkZTMnRLTEJ6RXVrNlllYXdZXzQ0R0x5V0pLZFRxZHY5aXJrdzFhei0yanVMdXhXdGxwaFA4V1dyNENoc003Vlp3VHFtZXh6M25RWGR2cE1yMlIzS093YVUwdVAtdU5kQnZURVlWSXdkNXpZaGo0ak45VUo1Ml83dk8yQXRpNXNlbVd5Mzk1TU1hYnpybENYOUZYaFBtMENjbXpJNjRkUXY1RWFaUE5iNGJwME1zUmdOT3gxRFVHT3hQeUZVMFVqQmRIX3M4LUFOTQ?oc=5",
+"pub": 1795878000.0,
+"time": "11/29 00:00",
+"run": "202611291250",
+"added": 1795956640,
+"url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K01_PS-2026171660-01-000_MFSC4&program_code=T2026-0585&program_id=PS-2026171660-01-000&section_code=05&broadcast_complete_yn=Y&section_id=28647",
+"sum": "넥스트 챔피언의 비밀병기 시즌2 | 소형 2차전지 유망 기업! 루트제이드의 양극은 ████을/를 입는다 Copyright ⓒ KBS. All rights reserved. 무단 전재, 재배포 및 이용(AI 학습 포함) 금지"
 },
 {
 "key": "闪电快讯东风日产nx7上市搭载宁德时代电池与momentar7智驾",
@@ -3100,121 +3031,6 @@
 "url": "https://autotechinsight.spglobal.com/news/5291612/baic-plans-sale-of-112-battery-swap-station-assets-as-catl-ties-deepen",
 "sum": "전체 지분을 소유한 자회사는 세금을 제외하고 최소한 자산 평가 가치인 약 2억 7,800만 위안을 추구할 것입니다.",
 "pv": "cd009b1f"
-},
-{
-"key": "宁德时代技术授权福特工厂禁令挡不住中国企业的出海中国电池翻过贸易禁令的高墙36氪",
-"keys": [
-"宁德时代技术授权福特工厂禁令挡不住中国企业的出海中国电池翻过贸易禁令的高墙36氪"
-],
-"count": 1,
-"theme": "🔋 2차전지",
-"region": "🇨🇳 중국",
-"title": "宁德时代技术授权福特工厂，禁令挡不住中国企业的出海，中国电池翻过贸易禁令的高墙-36氪",
-"show": "CATL 기술은 Ford 공장에 라이센스가 부여되었습니다. 이번 금지 조치로 중국 기업의 해외 진출을 막을 수는 없다. 중국 배터리, 무역 금지-36Kr의 높은 벽을 극복했습니다",
-"source": "36kr",
-"src_url": "https://www.36kr.com",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wWVMtQklXdVNsUUNsQXhnT0xBNHdldG1SWEgyeWF3UVlSYnYxdlBiY1B5dkdCeHZwUUJ5M2NOY0p6ZkszWDV4YTJsdTlxQXQ5?oc=5",
-"pub": 1795694340.0,
-"time": "11/26 20:59",
-"run": "202611270656",
-"added": 1795762636,
-"url": "https://www.36kr.com/p/4087421880948352",
-"sum": "CATL 기술은 포드 공장에 라이센스가 부여되었지만 금지 조치로 인해 중국 기업의 해외 진출을 막을 수는 없습니다. 중국 배터리는 무역 금지 조치를 극복했습니다. Ford는 CATL 인증 기술을 사용하여 LFP 배터리를 대량 생산합니다. 이는 관세 및 지분 검토를 피하기 위해 중국의 신에너지 해외 시장에서 제품 판매에서 기술 라이센스로의 전환을 반영합니다. Foresight Energy는 11월 24일 Ford의 Michigan BlueOval Battery Park 공장이 CATL 인증 기술을 사용하여 인산철리튬 각형 배터리의 대량 생산을 시작했다는 사실을 알게 되었습니다. 생산 라인은 분당 40개의 배터리를 생산할 수 있습니다. 첫 번째 배터리 배치는 Fathom 프로토타입 자동차에 사용하기 위해 Louisville로 보내졌습니다. Ford는 주식을 보유하지 않으며 CATL은 라이센스 비용을 청구합니다. 생산 라인은 분당 40개를 생산하며, Ford는 이 라인이 중국 외 지역에서 가장 빠른 정사각형 LFP 라인 중 하나라고 말합니다. 공장의 재산권, 기계, 근로자 및 감가상각비는 모두 Ford에 속합니다. CATL은 소유권을 갖고 있지 않습니다. 엔지니어를 보내고, 장인의 기술을 넘겨주고, 단위당 돈을 모으는 것뿐입니다.",
-"pv": "cd009b1f"
-},
-{
-"key": "aidc用电需求激增头部电池厂商角逐算力新赛道",
-"keys": [
-"aidc用电需求激增头部电池厂商角逐算力新赛道"
-],
-"count": 1,
-"theme": "🔋 2차전지",
-"region": "🇨🇳 중국",
-"title": "AIDC用电需求激增 头部电池厂商角逐算力新赛道",
-"show": "AIDC 전력 수요 급증, 주요 배터리 제조업체가 새로운 컴퓨팅 전력 트랙을 놓고 경쟁",
-"source": "第一财经",
-"src_url": "https://www.yicai.com",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQVFJuY21nWURRSUJ2YW1wcUtDTEFuTDRmcXhfc3htVVRFNG9kU2YwUkxzNU5ybWUyZjNELWRuekJtSXREQjJNQnVLZ1B6ci1ZaUZz?oc=5",
-"pub": 1795692187.0,
-"time": "11/26 20:23",
-"run": "202611261157",
-"added": 1795694299,
-"url": "https://www.yicai.com/news/103454565.html",
-"sum": "제일재경 2026-11-26 07:44:34 편집자: Zhou Ling 증권시보에 따르면 인공지능 데이터센터(AIDC)의 전력 수요 급증이 리튬 배터리 산업을 새로운 추세로 몰고 가고 있습니다. 올해 초부터 AIDC 분야의 리튬 배터리 주문이 집중적으로 체결되었으며 많은 주요 배터리 제조업체가 새로운 컴퓨팅 파워 트랙에서 경쟁하기 위해 특수 제품을 출시했습니다. 업계 관계자는 AIDC 분야에서 리튬 배터리의 역할이 과거 비상 백업부터 전력 안정화, 단기 전원 공급, 에너지 급전 등 전체 체인으로 확대돼 시장의 새로운 성장축으로 자리잡고 있다고 전했다. 그러나 앞으로 AIDC 경쟁의 초점은 제품 성능에만 국한되지 않을 것입니다. 시스템 구축, 현지화된 납품, 전체 수명 주기 운영 및 유지 관리 능력은 모두 차별화를 위한 핵심 변수가 될 것입니다.",
-"pv": "cd009b1f"
-},
-{
-"key": "持倉資金較峯值回落331億元碳酸鋰期貨現貨再創年內新低",
-"keys": [
-"持倉資金較峯值回落331億元碳酸鋰期貨現貨再創年內新低"
-],
-"count": 1,
-"theme": "🔋 2차전지",
-"region": "🇭🇰 홍콩",
-"title": "持倉資金較峯值回落331億元 碳酸鋰期貨、現貨再創年內新低",
-"show": "포지션 펀드는 고점 대비 331억 위안 감소했으며, 탄산리튬 선물과 현물은 올해 최저치를 경신했다.",
-"source": "AAStock",
-"src_url": "https://www.aastocks.com",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wYllYeUhSejVoXzhWb281ZGdjM3ZfeDJUYzFUcFl6NkxYQjlkVGZicFFwLXdDellYX1hXNjFORGZMQ3g5cFdacEs3X1ltVXptNnVNeDhwZ2t4YmJkcHFmZW1pWEYxUHhyb0xQQ3BGZw?oc=5",
-"pub": 1795691760.0,
-"time": "11/26 20:16",
-"run": "202611261157",
-"added": 1795694305,
-"url": "https://www.aastocks.com/tc/stocks/news/glh-news/GLH2781403L/1",
-"sum": "11월 26일 | 21파이낸스에 따르면 리튬염 제품 가격은 올해에도 계속해서 최저치를 경신했다. 11월 26일, 탄산리튬 선물의 주요 2701 계약은 다시 3.16% 하락했으며 최근 가격은...",
-"pv": "cd009b1f"
-},
-{
-"key": "suzukiturnstoraremetalfreebatteriesamidchinasupplyrisks",
-"keys": [
-"suzukiturnstoraremetalfreebatteriesamidchinasupplyrisks"
-],
-"count": 1,
-"theme": "🔋 2차전지",
-"region": "🇺🇸 미국",
-"title": "Suzuki turns to rare metal-free batteries amid China supply risks",
-"show": "스즈키는 중국 공급 위험 속에 희귀 금속 없는 배터리로 전환",
-"source": "Nikkei Asia",
-"src_url": "https://asia.nikkei.com",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaEtpWklsRm01X3FuV29RRjBra1oxVVRmNGptVkdRS21nSHJTUndkekpvOGN5ZE5QdDVfeWdXNmRWRmNnZ0RVN0x4TjlLaXBXQ24ycU93NERhQ1hhQVdOSnpmUmZMU1ktLU53U2VUeGZ5aHhmaXgxVE9CcWNiRnZKeWZqWkZzVTItTWxLMWtGZ3dSNnVtXzVCUXhacVhxZTVkZ1RGRFZsVkhEZ1hvS2NvSkZ2eE5fVE5HR3JYZHFEcFNpZ1FVZnln?oc=5",
-"pub": 1795684980.0,
-"time": "11/26 18:23",
-"run": "202611261322",
-"added": 1795699374,
-"url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/suzuki-turns-to-rare-metal-free-batteries-amid-china-supply-risks",
-"sum": "일본 자동차 제조업체는 EV에 저렴한 전력을 공급할 국내 공급원이 부족합니다.",
-"pv": "cd009b1f"
-},
-{
-"key": "3차ess중앙계약시장우선협상대상자선정14곳구축",
-"keys": [
-"3차ess중앙계약시장우선협상대상자선정14곳구축",
-"역대최대3차ess입찰전국14곳우선협상대상선정",
-"역대최대ess입찰1194규모우선협상대상자선정",
-"역대최대ess118gw입찰우선협상대상14곳선정",
-"역대최대3차ess정부입찰서삼성sdi63sk온37수주",
-"삼성sdi정부3차ess물량63확보sk온37",
-"단독lg에너지솔루션빠진3차ess중앙계약시장삼성sdi가웃었다",
-"삼성sdi역대최대3차ess물량63확보sk온37",
-"삼성sdi역대최대3차ess입찰63수주sk온37확보",
-"삼성sdi3차ess중앙계약시장서63수주sk온37",
-"3차ess중앙계약시장우선협상대상자선정전국14곳1194mw",
-"2조원ess물량양분삼성sdisk온국내공장가동탄력"
-],
-"count": 7,
-"theme": "⚡ 전고체배터리·ESS",
-"region": "🇰🇷 한국",
-"title": "3차 ESS 중앙계약시장 우선협상 대상자 선정…14곳 구축",
-"show": "3차 ESS 중앙계약시장 우선협상 대상자 선정…14곳 구축",
-"source": "연합뉴스",
-"src_url": "https://www.yna.co.kr",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CVGdsWG5rSnNGNFZzWGZzS2ZIVUwtbWZUeVIxRWZ2WFJ1TGhhMDVBTU13eF9DQ0ZGOE1RVEFyODh6OEFUSmdrWnJoV09LVFpKOXliODlGRHhQZU3SAWBBVV95cUxQWlBvQkY3UXFHRVF1UWxUajlLU3ZJbUtyYndqVFNWT0FfR0tmTFRIWFVZYWpjQTJuOXVIWWhOOWFZVjBOb253Sl9QOW82cUc5c19tem85cXlpUkVCRHFKYWY?oc=5",
-"pub": 1795690644.0,
-"time": "11/26 19:57",
-"run": "202611261157",
-"added": 1795694317,
-"url": "https://www.yna.co.kr/view/AKR20261126190700530",
-"sum": "(서울=연합뉴스) 이재영 기자 = 제3차 에너지저장장치(ESS) 중앙계약시장 우선협상 대상자를 선정했다고 기후에너지환경부와 전력거래소가 26일 ..."
 },
 {
 "key": "施耐德電氣在港推出超高速電動車充電及電池儲能解決方案",
@@ -3932,58 +3748,6 @@
 "pv": "cd009b1f"
 },
 {
-"key": "早报新型储能重磅实施方案印发tcl中环中国稀土下周一复牌",
-"keys": [
-"早报新型储能重磅实施方案印发tcl中环中国稀土下周一复牌"
-],
-"count": 1,
-"theme": "⚡ 전고체배터리·ESS",
-"region": "🇨🇳 중국",
-"title": "【早报】新型储能重磅实施方案印发；TCL中环、中国稀土下周一复牌",
-"show": "[모닝포스트] 신에너지저장 블록버스터 시행계획 발표… TCL Zhonghuan과 China Rare Earth는 다음 월요일에 거래를 재개합니다",
-"source": "财联社",
-"src_url": "https://www.cls.cn",
-"link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNRzVGRzhqbHpHblg2NVdlOGZKdkZmdk9ualhGOXRVRUk0NVdmaXFVZFhuWWUzWGlid19wenlOZXQ3X1JXQ0VnUw?oc=5",
-"pub": 1795681424.0,
-"time": "11/26 17:23",
-"run": "202611261157",
-"added": 1795694321,
-"url": "https://www.cls.cn/detail/2534356",
-"sum": "①10월 재무 데이터 공개 ②중앙은행: 2000억 위안 규모의 매입 역환매 작업이 11월 16일 6개월 기간으로 진행된다. ③ 엔비디아 주가는 이번 주 13% 하락했다. ④ 2개 부문: 중국의 신규 에너지 저장 장치 설치 용량은 2030년까지 3억 킬로와트에 달할 것이다. ⑤TCL 센트럴과 중국 희토류는 다음 주 월요일 거래를 재개할 예정이다. 매크로뉴스 1. 중앙은행 자료에 따르면 예비통계에 따르면 2026년 1~10월 사회융자 누적 증가액은 28조6100억 위안으로 지난해 같은 기간보다 2조2900억 위안이 줄었다. 10월 말 광의통화잔고(M2)는 359조600억 위안으로 전년 동기 대비 7.1% 증가했다. 10월 말 기준 내외대출 잔액은 287조2500억 위안으로 전년 동기 대비 4.6% 증가했다. 월말 기준 위안화 대출 잔액은 283조3300억 위안으로 전년 동기 대비 4.7% 증가했다. 첫 10개월 동안 위안화 대출은 11조4200억 위안 증가했다.",
-"pv": "cd009b1f"
-},
-{
-"key": "두산에너빌리티창원상의취약계층난방비1억8000만원기탁",
-"keys": [
-"두산에너빌리티창원상의취약계층난방비1억8000만원기탁",
-"두산에너빌리티창원상의와에너지취약계층5년째지원1억8000만원전달",
-"두산에너빌리티창원에너지취약계층지원5년째나눔실천",
-"두산에너빌리티창원상의창원시에너지취약계층5년연속지원머니투데이",
-"두산에너빌리티창원에너지취약계층에1억8000만원지원",
-"두산에너빌리티창원상의창원시에1억8천만원에너지지원금",
-"두산에너빌리티창원에너지취약계층겨울나기5년째지원",
-"두산에너빌리티창원상의와에너지취약계층5년연속지원",
-"두산에너빌리티창원1500가구겨울나기돕는다",
-"두산에너빌리티창원에너지취약계층1500세대지원",
-"두산에너빌리티창원에너지취약계층에1억8000만원지원5년째나눔",
-"함께가자우리esg두산에너빌리티창원취약계층에1억8000만원지원"
-],
-"count": 13,
-"theme": "🏭 AI 전력",
-"region": "🇰🇷 한국",
-"title": "두산에너빌리티·창원상의, 취약계층 난방비 1억8000만원 기탁",
-"show": "두산에너빌리티·창원상의, 취약계층 난방비 1억8000만원 기탁",
-"source": "뉴시스",
-"src_url": "https://mobile.newsis.com",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDS0lzYmZYQk1OMjlMTlIyYmhuYXRfT0pncVJHMVRxLS1MQ0FtOW1RUjNpbWdmLXIzeVRRWXNRSS1vU0xyU3BsNVFoSVJfbHQ0RjFVX0x0eFB1WXFnT2pnRHVndjllc1ZwWnBxTXZvQUhOZEQ4M1Q4SNIBeEFVX3lxTFBDS0lzYmZYQk1OMjlMTlIyYmhuYXRfT0pncVJHMVRxLS1MQ0FtOW1RUjNpbWdmLXIzeVRRWXNRSS1vU0xyU3BsNVFoSVJfbHQ0RjFVX0x0eFB1WXFnT2pnRHVndjllc1ZwWnBxTXZvQUhOZEQ4M1Q4SA?oc=5",
-"pub": 1795682384.0,
-"time": "11/26 17:39",
-"run": "202611261157",
-"added": 1795694333,
-"url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261126_0003885183",
-"sum": "[창원=뉴시스]강경국 기자 = 두산에너빌리티와 창원상공회의소가 5년째 공동 사회공헌 사업으로 경남 창원 지역 에너지 취약계층의 겨울나기를 지원하고 있다"
-},
-{
 "key": "수은두산에너빌리티smr전용공장에7천억원지원",
 "keys": [
 "수은두산에너빌리티smr전용공장에7천억원지원",
@@ -3996,9 +3760,10 @@
 "수출입은행두산에너빌리티smr공장신설에7000억원투입",
 "차세대원전올인수은두산smr전용공장에7000억지원",
 "수은두산에너빌리티smr생산공장신설에7000억원지원",
-"수은두산에너빌리티smr공장신설에7000억지원"
+"수은두산에너빌리티smr공장신설에7000억지원",
+"수출입은행두산에너빌리티smr생산공장신설에7000억원금융지원"
 ],
-"count": 10,
+"count": 11,
 "theme": "🏭 AI 전력",
 "region": "🇰🇷 한국",
 "title": "수은, 두산에너빌리티 SMR 전용공장에 7천억원 지원",
@@ -4014,27 +3779,25 @@
 "sum": "(서울=연합뉴스) 채새롬 기자 = 한국수출입은행은 두산에너빌리티[034020]가 추진하는 '소형모듈원자로(SMR) 생산공장 신설 사업'에 총 7..."
 },
 {
-"key": "東京電力aiインフラに10兆円データセンター向け送電網・原発増強",
+"key": "대만탈원전폐기국민투표가결ai전력수요에원전부활머니투데이",
 "keys": [
-"東京電力aiインフラに10兆円データセンター向け送電網・原発増強",
-"東京電力hdが続伸aiインフラに10兆円超投資と報じられる",
-"東電aiインフラに10兆円送電網や原発"
+"대만탈원전폐기국민투표가결ai전력수요에원전부활머니투데이",
+"ai전력수요에부활한원전우라늄장기계약값사상최고"
 ],
-"count": 3,
+"count": 2,
 "theme": "🏭 AI 전력",
-"region": "🇯🇵 일본",
-"title": "東京電力、AIインフラに10兆円 データセンター向け送電網・原発増強",
-"show": "도쿄전력, AI 인프라에 10조엔 데이터센터용 송전망·원전 증강",
-"source": "日本経済新聞",
-"src_url": "https://www.nikkei.com",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhNVZDRzBuQnJnckxvSjRkY0VQSGZmbkwxb29STk9saFU0V2diQjZwcDZPM1Ewb1pSR3BpQWRrajZMb2Vpd21kMUplR1pDbGFXT05MeV9BX3R0TVdLbFU2UFVqazF6OXhQVExIMg?oc=5",
-"pub": 1795683600.0,
-"time": "11/26 18:00",
-"run": "202611261157",
-"added": 1795694339,
-"url": "https://www.nikkei.com/article/DGXZQOUA048R70U6A101C2000000/",
-"sum": "도쿄전력홀딩스는 인공지능(AI) 인프라가 되는 송전망이나 원자력발전소에 2035년도까지 9년간 10.2조엔을 던져 미국 하이퍼스케일러(대규모 클라우드 사업자) 등 데이터센터(DC)를 유치한다. 타사로부터 출자를 받아들여 외부 자본을 활용한다. 전력판매 확대로 후쿠시마 제1원자력발전소의 폐로 비용을 비싼다. 토덴은 소프트뱅크와 일본 국내외 투자펀드의 총 5진영과 자본제휴를 위한 협상을 진행하고 있다.",
-"pv": "cd009b1f"
+"region": "🇰🇷 한국",
+"title": "대만, '탈원전 폐기' 국민투표 가결…AI 전력 수요에 원전 부활 - 머니투데이",
+"show": "대만, '탈원전 폐기' 국민투표 가결…AI 전력 수요에 원전 부활 - 머니투데이",
+"source": "머니투데이",
+"src_url": "https://www.mt.co.kr",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Qc2JFVm02WXM5dHllYmRKQVN6UGRla1JENE9Cb18yRVhscVJMR1NPWVI1TzY2S0xrWDdfaXg1eWxsWHhfT1dXcE9EcDBzWUhUV0x1ZUwycV9wNmhPTk9yM253ZVp3QnZmSmxiYTlR0gFuQVVfeXFMTVBzYkVWbTZZczl0eWViZEpBU3pQZGVrUkQ0T0JvXzJFWGxxUkxHU09ZUjVPNjZLTGtYN19peDV5bGxYeF9PV1dwT0RwMHNZSFRXTHVlTDJxX3A2aE9OT3IzbndlWndCdmZKbGJhOVE?oc=5",
+"pub": 1795943167.0,
+"time": "11/29 18:06",
+"run": "202611291250",
+"added": 1795956660,
+"url": "https://www.mt.co.kr/amp/world/2026/11/29/2026112917520139771",
+"sum": "29일 블룸버그통신에 따르면 전날 지방선거와 함께 실시된 탈원전 정책 폐기 국민투표에서 찬성 743만4677표, 반대 455만7768표로 안건이 가결됐다. 이번 국민투표는 정부가 원자력 발전을 활용해 경제를 활성화하고 '원전 없는 나라' 에너지 정책을 폐기하는 데 동의하는지를 물었다."
 },
 {
 "key": "美晶片管制牽動ai布局泰國資料中心協會台灣具優勢產經",
@@ -4079,6 +3842,46 @@
 "url": "https://udn.com/news/story/7240/9904579",
 "sum": "다퉁(2371)은 어제(26일) 그룹 합동법률회의를 열고 전력, 컴퓨팅 파워, 자산 3대 사업을 종합적으로 추진했다. 회사는 모듈형 컴퓨팅 파워 센터 'AIDC CUBE'가 점점 더 많은 고객을 유치하고 있으며 내년 1분기에 신규 수주가 예상된다고 밝혔다. 북미 변압기 주문은 내년에 인도될 예정이다. 총 매출이 NT$430억에 달하는 세 가지 주요 주택 건설 프로젝트도 내년부터 계정에 이관될 예정입니다.",
 "pv": "cd009b1f"
+},
+{
+"key": "ai전력戰격화가스터빈지난달美수출6500만弗찍었다",
+"keys": [
+"ai전력戰격화가스터빈지난달美수출6500만弗찍었다"
+],
+"count": 1,
+"theme": "🏭 AI 전력",
+"region": "🇰🇷 한국",
+"title": "AI 전력戰 격화…가스터빈 지난달 美수출 6500만弗 찍었다",
+"show": "AI 전력戰 격화…가스터빈 지난달 美수출 6500만弗 찍었다",
+"source": "한국경제",
+"src_url": "https://www.hankyung.com",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oSEM2bnRfRXFhUHhhNVBzQ3lhV25iaHZPamk3OU94dlhfQjZEbFRJbE9RSTRZdHJteTFjVjJNdHo1cmNKTUdnaGMtQmNsTmVPWnBqbTZyM3RsUQ?oc=5",
+"pub": 1795944081.0,
+"time": "11/29 18:21",
+"run": "202611291250",
+"added": 1795956660,
+"url": "https://www.hankyung.com/article/2026112972701",
+"sum": "AI 전력戰 격화…가스터빈 지난달 美수출 6500만弗 찍었다, 한경Aicel 발전용 가스터빈 부품 첫 수출 두산에너빌, 올들어 13기 수주 美·日·獨 장악한 시장에 도전장 원전·화력발전보다 가동력 빨라 빅테크, 가스터빈 확보경쟁 치열"
+},
+{
+"key": "ai투자정점론확산반도체전력기기株2028년의경고",
+"keys": [
+"ai투자정점론확산반도체전력기기株2028년의경고"
+],
+"count": 1,
+"theme": "🏭 AI 전력",
+"region": "🇰🇷 한국",
+"title": "AI 투자 정점론 확산…반도체·전력기기株 ‘2028년의 경고’",
+"show": "AI 투자 정점론 확산…반도체·전력기기株 ‘2028년의 경고’",
+"source": "이투데이",
+"src_url": "https://www.etoday.co.kr",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qSW5LZy1BV3ZPMUxtZ0RqZHBqVTlqblc5ZGthWVB3QWhjR2tET1FVTWdUczIybnFTT2hmMHA4YnZRdTNrT0xFT0hOUUctUmRXOGtGMg?oc=5",
+"pub": 1795942800.0,
+"time": "11/29 18:00",
+"run": "202611291250",
+"added": 1795956660,
+"url": "https://www.etoday.co.kr/news/view/2654046",
+"sum": "삼성전기 31% 급락…전력기기 3사 평균 8% 하락AI 투자 정체 시점에 국내 기업 신규 공장 가동고사양 부품 공급난·38조원 수주잔고가 실적 방어막▲(사"
 },
 {
 "key": "江西崇仁变压器出海忙远销近50个国家年产值破百亿元",
@@ -4727,131 +4530,6 @@
 "pv": "cd009b1f"
 },
 {
-"key": "中资租户占比高美国算力新规冲击柔佛算力枢纽",
-"keys": [
-"中资租户占比高美国算力新规冲击柔佛算力枢纽"
-],
-"count": 1,
-"theme": "🏭 AI 전력",
-"region": "🇨🇳 중국",
-"title": "中资租户占比高 美国算力新规冲击柔佛算力枢纽",
-"show": "중국 임차인이 높은 비율을 차지하며 새로운 미국 컴퓨팅 전력 규정이 조호르 컴퓨팅 전력 허브에 영향을 미침",
-"source": "财新",
-"src_url": "https://companies.caixin.com",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aR3dxOWNGTmZ1ZVd1aTVKVk1UOEFXMXZXQnBMdzdNRVVEalI4eE9jOXFWZWJtY0wwR2wzV05JUC0wdVJnOUllTlRkai10bW41VUx2Z1B5bzkxXzR1Ry1ldENCcDc?oc=5",
-"pub": 1795696140.0,
-"time": "11/26 21:29",
-"run": "202611261322",
-"added": 1795699393,
-"url": "https://companies.caixin.com/2026-11-26/102509013.html",
-"sum": "[Caixin.com] 미국이 중국 기업의 해외 선진 컴퓨팅 파워 접근에 대한 제한을 더욱 강화해 최근 몇 년간 데이터센터 건설이 급속도로 확대되고 있는 말레이시아에 새로운 신용위험을 안겨주고 있다. 11월 25일, S&P Global Ratings 이사이자 아시아 태평양 디지털 인프라 이사인 Gu Lifu는 기자 회견에서 말레이시아 조호르에 있는 데이터 센터가 심각한 위험에 노출되어 있다고 말했습니다. 많은 데이터 센터가 중국 기업에 의해 임대되기 때문에 일부 사업자는 새로운 고객을 찾아야 한다는 압박에 직면할 수 있습니다. 싱가포르와 인접한 말레이시아 조호르는 최근 몇 년간 동남아시아에서 데이터센터 투자가 가장 활발한 지역 중 하나로 꼽힌다. S&P 산하 데이터센터 연구 기관인 datacenterHawk의 통계에 따르면 현재 조호르에서 운영 중인 데이터센터의 전력 용량은 2,632MW에 달하며, 이 중 멀티 테넌트 데이터센터가 1,654MW, 초대형 데이터센터가 978MW를 차지한다. Cushman & Wakefield의 모니터링에 따르면 조호르(Johor) 데이터 센터의 코로케이션 공실률은 0.7%에 불과해 아시아 태평양 지역의 주요 시장 중 가장 낮은 것으로 나타났습니다. 이는 새로 생산된 용량이 거의 즉시 채워짐을 의미합니다.",
-"pv": "cd009b1f"
-},
-{
-"key": "cancapacityexpansionhelpvicormeetrisingaipowerdemand",
-"keys": [
-"cancapacityexpansionhelpvicormeetrisingaipowerdemand"
-],
-"count": 1,
-"theme": "🏭 AI 전력",
-"region": "🇺🇸 미국",
-"title": "Can Capacity Expansion help Vicor Meet Rising AI Power Demand?",
-"show": "용량 확장이 Vicor가 증가하는 AI 전력 수요를 충족하는 데 도움이 될 수 있습니까?",
-"source": "Yahoo Finance",
-"src_url": "https://finance.yahoo.com",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWGVlakpLb2xiMFBFcllGUXhRU3NOa2dDS2xCaE5xdmVVV3F3ZmpIZ3loYUtvZGxUMkJBRENUR0FjZ3R2RzVsNzNFbmh2WDl6R2RJYVBBNWJDazlZRVJLdWhHSERuanFqTHdaejQ0RHBiX3Z0STR4VDl1V1d3NGQ4NWlETHhqR2h6LV9OMlVYVFhoXy11VW1QTFNPeTdvRFU?oc=5",
-"pub": 1795695180.0,
-"time": "11/26 21:13",
-"run": "202611271159",
-"added": 1795780892,
-"url": "https://finance.yahoo.com/technology/ai/articles/capacity-expansion-help-vicor-meet-121300058.html",
-"sum": "VICR은 급증하는 AI 전력 수요를 충족하기 위해 제조 역량을 확장하고 있으며, 상당한 장기적 성장 잠재력을 제공하는 두 개의 계획된 시설을 갖추고 있습니다.",
-"pv": "cd009b1f"
-},
-{
-"key": "四国電力新たに約25万件の流出判明プレイドへの不正アクセスで",
-"keys": [
-"四国電力新たに約25万件の流出判明プレイドへの不正アクセスで"
-],
-"count": 1,
-"theme": "🏭 AI 전력",
-"region": "🇯🇵 일본",
-"title": "四国電力、新たに約25万件の流出判明 プレイドへの不正アクセスで",
-"show": "시코쿠 전력, 새롭게 약 25만 건의 유출 판명 플레이드에 대한 무단 액세스로",
-"source": "日本経済新聞",
-"src_url": "https://www.nikkei.com",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OQlY5XzVBZGxKS3o3OFdkNnRzeXpEcDMwZTlDa3hvZFJyOUlxT1pvcDg2STdjUUZqTi1paXNTTV96eERWbXFNTVg4cG9WbVFlWEgxTXJwcWxtWWZpWUpVYlRjQVFQUjhkYzFYcg?oc=5",
-"pub": 1795687200.0,
-"time": "11/26 19:00",
-"run": "202611261322",
-"added": 1795699394,
-"url": "https://www.nikkei.com/article/DGXZQOCC268L20W6A121C2000000/",
-"sum": "시코쿠 전력은 지난 26일 회원제 웹서비스 ‘욘덴 컨시어지’를 이용하는 고객 정보가 새롭게 약 25만 건 외부로 유출됐다고 발표했다. 당초 약 60만건과 함께 누출은 약 85만건이 됐다. 무단 액세스를 받은 플레이드의 서비스를 이용하고 있었다. 새로운 유출",
-"pv": "cd009b1f"
-},
-{
-"key": "大同拿下美國345kv變壓器訂單模組化aidc整案首單到手",
-"keys": [
-"大同拿下美國345kv變壓器訂單模組化aidc整案首單到手"
-],
-"count": 1,
-"theme": "🏭 AI 전력",
-"region": "🇹🇼 대만",
-"title": "大同拿下美國345kV變壓器訂單 模組化AIDC整案首單到手",
-"show": "Datong은 미국으로부터 345kV 변압기 주문을 받고 모듈형 AIDC 케이스의 첫 주문을 받았습니다.",
-"source": "DIGITIMES",
-"src_url": "https://www.digitimes.com.tw",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EQkEwdUNXN2ZZOTE2bHJvdVVmcUhCem00c1VMR2lpQkoxRmpZN2JTNmZJRHNQa0RFeldrZGIwMV9VcTM3V0FROE5zM0hLaWNXN0MyUnF1SW9xRTlXS3ZJOGstLTkxVlM4RC1V?oc=5",
-"pub": 1795685820.0,
-"time": "11/26 18:37",
-"run": "202611261157",
-"added": 1795694337,
-"url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=776155",
-"sum": "다퉁그룹은 26일 2026년 3분기 공동법무대리인 설명회를 열었다. Datong은 회의에서 전기, 컴퓨팅 능력, 토지가 성장의 세 가지 주요 축이라고 말했습니다. 이 중 전력업계는 미국 텍사스와 캘리포니아에서 345kV 대형 변압기를 수주했으며, AI데이터센터(AIDC)가 최초로 엣지AI(Edge AI) 완제품 수주를 따냈다. 게다가 최근 화잉 사건도 합의에 이르렀는데…",
-"pv": "cd009b1f"
-},
-{
-"key": "발전소부터케이블까지물만난k전력기기",
-"keys": [
-"발전소부터케이블까지물만난k전력기기"
-],
-"count": 1,
-"theme": "🏭 AI 전력",
-"region": "🇰🇷 한국",
-"title": "발전소부터 케이블까지…물 만난 K전력기기",
-"show": "발전소부터 케이블까지…물 만난 K전력기기",
-"source": "한국경제",
-"src_url": "https://www.hankyung.com",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OemMyQnlPalV1SzhsZFBzUUZRUXZWeld0OEcwS21VR3FkeTBUdkJiUjhidkdlcUJiclhEaWhGUmFRVUVEdnRLcHpTRGR6VzNwUG9qeHNwQm5Hdw?oc=5",
-"pub": 1795685001.0,
-"time": "11/26 18:23",
-"run": "202611261157",
-"added": 1795694333,
-"url": "https://www.hankyung.com/article/2026112630811",
-"sum": "발전소부터 케이블까지…물 만난 K전력기기, 美 전력 인프라 확대 수혜 두산에너빌, 가스터빈 12기 계약 가온전선, 빅테크서 5조 수주"
-},
-{
-"key": "東北電力が4年連続の初任給引き上げへ27年度最大13万円",
-"keys": [
-"東北電力が4年連続の初任給引き上げへ27年度最大13万円"
-],
-"count": 1,
-"theme": "🏭 AI 전력",
-"region": "🇯🇵 일본",
-"title": "東北電力が4年連続の初任給引き上げへ 27年度、最大1.3万円",
-"show": "도호쿠 전력이 4년 연속 초임급 인상으로 27년도 최대 1.3만엔",
-"source": "日本経済新聞",
-"src_url": "https://www.nikkei.com",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nNnJfV3luQkFwRVFHUzcxQk43RHNiQW5OOEhPV3pWc3VXanZLNm1IbHRKOVhubHJkenRMTURXejQ4U1RiNDNfN2g0STlkdDNGdmRwZ2JyMEo3NThaSHF0LTdDNURwNllNMWhpUQ?oc=5",
-"pub": 1795684500.0,
-"time": "11/26 18:15",
-"run": "202611261322",
-"added": 1795699395,
-"url": "https://www.nikkei.com/article/DGXZQOCC2623I0W6A121C2000000/",
-"sum": "도호쿠 전력과 송배전을 다루는 도호쿠 전력 네트워크(센다이시)는 26일 2027년도 신입사원의 초임급을 최대 1만3000엔 끌어올릴 것이라고 발표했다. 인상은 4년 연속. 물가 상승과 인재 획득 경쟁의 격화를 바탕으로 채용 경쟁력을 높인다. 고졸부터 대학원 졸업까지 학력별로 1만~1만3000엔 인상한다. 고졸은 현행보다 1만엔 높은 22만3000엔, 고전·단대졸은 1만3000엔 높은 24만7000엔, 대졸은 1만2000엔 높음",
-"pv": "cd009b1f"
-},
-{
 "key": "삼성휴머노이드내년1월공개갤럭시폴더블폰기술이전",
 "keys": [
 "삼성휴머노이드내년1월공개갤럭시폴더블폰기술이전",
@@ -4882,9 +4560,16 @@
 "삼성의첫휴머노이드베일벗는다내년ces출격",
 "삼성ces서첫휴머노이드공개사람처럼정교한손가졌다",
 "삼성ces2027서휴머노이드첫선일하는로봇손사업화시동",
-"삼성1월ces에서휴머노이드첫공개이르면내년가전공정에투입"
+"삼성1월ces에서휴머노이드첫공개이르면내년가전공정에투입",
+"삼성전자첫휴머노이드ces서본다",
+"베일벗는삼성표휴머노이드내년ces에서세계최초공개",
+"갤플립힌지기술로로봇손빚었다베일벗는삼성휴머노이드",
+"삼성전자美ces2027서휴머노이드공개한다",
+"삼성전자는손으로승부내년ces서휴머노이드첫공개",
+"삼성ces서사람같은손단로봇공개한다",
+"부품집고돌리는로봇손삼성휴머노이드베일벗는다종합"
 ],
-"count": 28,
+"count": 30,
 "theme": "🤖 로봇",
 "region": "🇰🇷 한국",
 "title": "삼성 휴머노이드, 내년 1월 공개…갤럭시 폴더블폰 기술 이전",
@@ -4898,30 +4583,6 @@
 "added": 1795925096,
 "url": "https://www.dt.co.kr/article/12097780",
 "sum": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 CES 2027에서 자체 개발한 휴머노이드를 최초로 공개한다. 삼성전자는 휴머노이드의 기술력이 집약된 로봇 손에 갤럭시 폴더블폰의 기술을 이전, 세트(완제품)는 물론 정교한 작업이 필수인 반"
-},
-{
-"key": "宇樹科技王興興5至10年內大陸機器人產量超越汽車陸港經貿兩岸",
-"keys": [
-"宇樹科技王興興5至10年內大陸機器人產量超越汽車陸港經貿兩岸",
-"宇樹科技王興興5至10年內中國機器人產量超越汽車兩岸",
-"宇樹創辦人王興興10年內機器人產量超新能源車日報",
-"宇樹科技王興興5至10年內中國機器人產量超越汽車"
-],
-"count": 4,
-"theme": "🤖 로봇",
-"region": "🇹🇼 대만",
-"title": "宇樹科技王興興：5至10年內大陸機器人產量超越汽車| 陸港經貿| 兩岸",
-"show": "유니트리 Wang Xingxing: 5~10년 안에 본토의 로봇 생산량이 자동차를 능가할 것입니다 | 내륙항 경제 및 무역 | 양안",
-"source": "UDN",
-"src_url": "https://udn.com",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzN2trWVJOLXB6cVMzMS11LUh3V0ZoTDZ2TG9PZ1Y2MzdzOWduM0pQWTJQRzFqMnByWjRHUnlETEZCWlVfbFhaT0VEdzAtcXVJ?oc=5",
-"pub": 1795694055.0,
-"time": "11/26 20:54",
-"run": "202611261157",
-"added": 1795694362,
-"url": "https://udn.com/news/story/7333/9904298",
-"sum": "유니트리의 창립자이자 회장인 Wang Xingxing은 오늘 비즈니스 회의에서 로봇 생산의 엔지니어링 프로세스가 자동차의 엔지니어링 프로세스보다 약간 적다고 말했습니다. 5~10년 안에 중국의 로봇이 상용화될 것으로 예상된다.",
-"pv": "cd009b1f"
 },
 {
 "key": "samsungelectronicsgearsupfordebutofitsfirsthumanoidrobot",
@@ -4942,6 +4603,30 @@
 "added": 1795925096,
 "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
 "sum_tried": 2,
+"pv": "cd009b1f"
+},
+{
+"key": "三星電子計劃明年1月推出首款自研人形機器人",
+"keys": [
+"三星電子計劃明年1月推出首款自研人形機器人",
+"三星首款人形機器人傳明年ces亮相先瞄準工廠抓取作業",
+"路透三星已向董事會展示人形機器人擬1月ces發表",
+"三星進軍人形機器人明年1月ces將首度展示布局ai工廠與機器人市場"
+],
+"count": 3,
+"theme": "🤖 로봇",
+"region": "🇹🇼 대만",
+"title": "三星電子計劃明年1月推出首款自研人形機器人",
+"show": "삼성전자, 내년 1월 자체 개발한 첫 휴머노이드 로봇 출시 예정",
+"source": "鉅亨網",
+"src_url": "https://news.cnyes.com",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zdk14WUhERHp5cjlTdF96WjVhTFpiZjZvSUFWblRPSW1GS1UzNlQzZjFyZm9sYW5EQTNPZ2RIRkg0QVF6TDFTQWtCM2ZlNVU?oc=5",
+"pub": 1795917906.0,
+"time": "11/29 11:05",
+"run": "202611290403",
+"added": 1795925100,
+"url": "https://news.cnyes.com/news/id/6674696",
+"sum": "블록비츠(BlockBeats) 리듬파이낸스(BlockBeats News)에 따르면 29일 업계 소식에 따르면 삼성전자가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·IT 전시회 '2027 국제소비자가전전시회(CES)'에서 자체 개발한 휴머노이드 로봇을 최초로 선보일 예정이다. 이는 지난 7월 CEO 직속 로봇사업개발실(RX)을 신설한 이후 첫 성과다. 로봇의 손에는 갤럭시 병풍 휴대폰 경첩 생산 과정에서 축적된 초정밀 가공 및 조립 기술이 적용됐다. 각 손가락 관절에는 물체를 잡고 회전시키고 그립을 조정할 수 있는 액추에이터가 장착되어 있습니다.",
 "pv": "cd009b1f"
 },
 {
@@ -4980,7 +4665,8 @@
 "특징주라온로보틱스로봇산업용협동로봇등테마상승세에82",
 "특징주아인스팩씨엔에스로봇산업용협동로봇등테마상승세에722",
 "특징주hl만도로봇산업용협동로봇등테마상승세에749",
-"특징주하이젠알앤엠로봇산업용협동로봇등테마상승세에588"
+"특징주하이젠알앤엠로봇산업용협동로봇등테마상승세에588",
+"휴머노이드피지컬ai영향력인터넷모바일경제보다클것"
 ],
 "count": 3,
 "theme": "🤖 로봇",
@@ -5197,6 +4883,68 @@
 "pv": "cd009b1f"
 },
 {
+"key": "丁學文專欄ai繁榮出現裂縫下一場機器人革命才正要開始精選觀點專欄",
+"keys": [
+"丁學文專欄ai繁榮出現裂縫下一場機器人革命才正要開始精選觀點專欄"
+],
+"count": 1,
+"theme": "🤖 로봇",
+"region": "🇹🇼 대만",
+"title": "丁學文專欄／AI 繁榮出現裂縫 下一場機器人革命才正要開始 | 精選觀點 | 專欄",
+"show": "Ding Xuewen의 칼럼/AI 번영에 균열이 생겼으며 다음 로봇 혁명이 곧 시작됩니다 | 선택된 보기 | 열",
+"source": "經濟日報",
+"src_url": "https://money.udn.com",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tZlhyZEZEalhBS0RMM0ZfLUhPemMzVTY2SEdaTE80VDlRNFpzM2RKSzFzdWVXS3NnMllZbEtqLW50TnlmZ040TGRIc1FQcWFfUVpmSWthMENEX1Ut?oc=5",
+"pub": 1795955574.0,
+"time": "11/29 21:32",
+"run": "202611291250",
+"added": 1795956674,
+"url": "https://money.udn.com/money/story/122337/9909463",
+"sum": "젠슨 황 사건에 대한 몇 주간의 연기와 거울 끝에 관련 추측, 보도 및 소문은 마침내 가라앉았습니다. 그러나 인공지능의 생명력은 심각하게 약화됐다. 이는 주식시장의 부침을 보면 확실히 알 수 있고, 인공지능의 번영에도 균열이 나타났다. 이제 모두가 가장 기대하는 것은 기대할 가치가 있는 또 다른 새로운 장치입니다. 거기에 있나요? 물론 있습니다.",
+"pv": "cd009b1f"
+},
+{
+"key": "samsungtounveilitsfirsthumanoidrobotteslaoptimusgetsanewrival",
+"keys": [
+"samsungtounveilitsfirsthumanoidrobotteslaoptimusgetsanewrival"
+],
+"count": 1,
+"theme": "🤖 로봇",
+"region": "🇸🇬 싱가포르",
+"title": "Samsung to unveil its first humanoid robot: Tesla Optimus gets a new rival",
+"show": "삼성, 최초의 휴머노이드 로봇 공개 : 테슬라 옵티머스, 새로운 라이벌 확보",
+"source": "India Today",
+"src_url": "https://www.indiatoday.in",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLVh1bk45dXEzNkwyZjliX1VWbWRNaHVoYzVsYzVxVVdhLWJ4MnFrb3BJemhYczMyR2hCR0wxT0NIeWt3aXNvNlo3UkFOWUJYSWprei1CMUFfUXE1LXMyMFhYQXNtVlZrWE5BSzFNQXhjSDVmNWE5MDB3NEM1Um1WckRmZUlsb2Foa0dTeUxkakZKUDZFbVpzTTE1dUg0bFpLR0N3elBPbUFjNWQ5YnRydk1VQ3NUR0pUZ2dVTEFIX1loZlUxVEdhWnkzNjBtTm1XQ0NyZ0dFWdIB3AFBVV95cUxNUXZsRm9QcnZ2MlNDTTFaZmYzZlltazRUeUp6M0xUQmNBcjNwbWJqSThyV3VMOFRKRjRfUDhXRFhKNHBuVnIxMS1SX0tEOWtCd011OFZJQVJvMTViRFJTaFlUUGVEbU5kenF3WG9MQkFtZllTMG4yT1l5dVduWVZKenpXM1FDSTMzT1pwY1NOaEtKb2hyeHhhZG5JTVBPVE9ZQ2RFbkpJSEJubHRieG9wYkRPb3VGa2lYZGl5WHJxUU1xSE8wczhNMW9rOEIwcmVxTU9INldST19FdENK?oc=5",
+"pub": 1795947879.0,
+"time": "11/29 19:24",
+"run": "202611291250",
+"added": 1795956675,
+"url": "https://www.indiatoday.in/technology/news/story/samsung-to-unveil-its-first-humanoid-robot-tesla-optimus-gets-a-new-rival-3049631-2026-11-29",
+"sum": "삼성전자는 라스베이거스에서 열리는 CES 2027에서 첫 휴머노이드 로봇 공개를 준비 중인 것으로 전해졌다. 한국의 거대 기업은 테슬라, 유니트리, 보스턴다이내믹스와 같은 플레이어가 지배하는 시장에 진입하면서 로봇 손의 움직임과 신뢰성을 향상시키는 데 주력하고 있습니다.",
+"pv": "cd009b1f"
+},
+{
+"key": "폰조립하고차부품고르고세탁기나르고삼성현대차lg로봇의첫일터는공장",
+"keys": [
+"폰조립하고차부품고르고세탁기나르고삼성현대차lg로봇의첫일터는공장"
+],
+"count": 1,
+"theme": "🤖 로봇",
+"region": "🇰🇷 한국",
+"title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
+"show": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
+"source": "조선일보",
+"src_url": "https://www.chosun.com",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
+"pub": 1795942902.0,
+"time": "11/29 18:01",
+"run": "202611291250",
+"added": 1795956672,
+"url": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
+"sum": "삼성, 현대차, LG가 글로벌 인건비 상승과 규제 강화에 대응하고자 자사 공장에 휴머노이드 로봇을 본격 투입하고 있다. 삼성은 스마트폰 조립, 현대차는 자동차 부품 서열화, LG는 가전 조립에 로봇을 활용하며 기술을 고도화 중이다. 각 기업은 제조 데이터 학습을 거쳐 실전 생산성을 검증하고 향후 시장 확대를 도모한다."
+},
+{
 "key": "부품집고돌리는로봇손삼성휴머노이드베일벗는다종합",
 "keys": [
 "부품집고돌리는로봇손삼성휴머노이드베일벗는다종합"
@@ -5297,28 +5045,6 @@
 "added": 1795939627,
 "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-joins-tesla-chinas-unitree-in-humanoid-robot-race-plans-january-debut-of-prototype-what-we-know/articleshow/136259000.cms",
 "sum": "삼성전자는 이사회 시연에 이어 내년 1월 미국 라스베이거스에서 열리는 소비자가전전시회(CES)에서 첫 휴머노이드 로봇 프로토타입을 공개할 예정이다. 회사는 로봇 개선에 주력하고 있습니다.",
-"pv": "cd009b1f"
-},
-{
-"key": "三星電子計劃明年1月推出首款自研人形機器人",
-"keys": [
-"三星電子計劃明年1月推出首款自研人形機器人",
-"三星首款人形機器人傳明年ces亮相先瞄準工廠抓取作業"
-],
-"count": 1,
-"theme": "🤖 로봇",
-"region": "🇹🇼 대만",
-"title": "三星電子計劃明年1月推出首款自研人形機器人",
-"show": "삼성전자, 내년 1월 자체 개발한 첫 휴머노이드 로봇 출시 예정",
-"source": "鉅亨網",
-"src_url": "https://news.cnyes.com",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zdk14WUhERHp5cjlTdF96WjVhTFpiZjZvSUFWblRPSW1GS1UzNlQzZjFyZm9sYW5EQTNPZ2RIRkg0QVF6TDFTQWtCM2ZlNVU?oc=5",
-"pub": 1795917906.0,
-"time": "11/29 11:05",
-"run": "202611290403",
-"added": 1795925100,
-"url": "https://news.cnyes.com/news/id/6674696",
-"sum": "블록비츠(BlockBeats) 리듬파이낸스(BlockBeats News)에 따르면 29일 업계 소식에 따르면 삼성전자가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·IT 전시회 '2027 국제소비자가전전시회(CES)'에서 자체 개발한 휴머노이드 로봇을 최초로 선보일 예정이다. 이는 지난 7월 CEO 직속 로봇사업개발실(RX)을 신설한 이후 첫 성과다. 로봇의 손에는 갤럭시 병풍 휴대폰 경첩 생산 과정에서 축적된 초정밀 가공 및 조립 기술이 적용됐다. 각 손가락 관절에는 물체를 잡고 회전시키고 그립을 조정할 수 있는 액추에이터가 장착되어 있습니다.",
 "pv": "cd009b1f"
 },
 {
@@ -5425,7 +5151,8 @@
 {
 "key": "秀我中国丨走进人形机器人的考核现场",
 "keys": [
-"秀我中国丨走进人形机器人的考核现场"
+"秀我中国丨走进人形机器人的考核现场",
+"秀我中国走进人形机器人的考核现场"
 ],
 "count": 1,
 "theme": "🤖 로봇",
