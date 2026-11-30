@@ -1,28 +1,6 @@
 {
 "items": [
 {
-"key": "뉴욕증시ai관련주반등에상승출발",
-"keys": [
-"뉴욕증시ai관련주반등에상승출발",
-"속보뉴욕증시기술주상승세확산에상승출발나스닥15"
-],
-"count": 2,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보]뉴욕증시, 기술주 상승세 확산에 상승 출발…나스닥 1.5%↑",
-"show": "[속보]뉴욕증시, 기술주 상승세 확산에 상승 출발…나스닥 1.5%↑",
-"source": "뉴시스",
-"src_url": "https://www.newsis.com",
-"sum": "[속보]뉴욕증시, 기술주 상승세 확산에 상승 출발…나스닥 1.5%↑",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lZmJydUt3bkJndG84OTFtekRRMnlmbi1lek1rbFEwODctTjUxQmNOUFY3X1JHTTZUOVh2Vl9GNFh3dEhXbUtfaDN5RkZzcWYxdkktZ24tazJ1dDlDNHBYTNIBeEFVX3lxTE4wUzVmTC16aWw3cG5DdmJPN2VVS3NiSEo1WDZjcFJvQV94RG44R1kteFRSRFk4OVRoUEhmMlFBTGtMMXVSUndDd2tTcWEzc0ZNRVd3dGVBbnU1ZTNQOHhfMHF0blAxLXZidVFpNmp2ellQcTlITm9EeQ?oc=5",
-"url": "https://www.newsis.com/view/NISX20261127_0003886942",
-"pub": 1795790181.0,
-"time": "11/27 23:36",
-"run": "breaking",
-"added": 1795791773
-},
-{
 "key": "龍豐中期多賺229下半財年再開4至5店224720261127即時財經新聞",
 "keys": [
 "龍豐中期多賺229下半財年再開4至5店224720261127即時財經新聞"
@@ -811,6 +789,30 @@
 "time": "11/30 20:15",
 "run": "breaking",
 "added": 1796037930
+},
+{
+"key": "nvidiaexpandsnationalsecurityexportcontrolscomplianceprograms",
+"keys": [
+"nvidiaexpandsnationalsecurityexportcontrolscomplianceprograms",
+"nvidiatoexpandnationalsecurityexportcontrolcompliance",
+"nvidiaannouncesexpandednationalsecurityandexportcontrolscomplianceprograms"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Nvidia Expands National Security, Export Controls Compliance Programs",
+"show": "Nvidia Expands National Security, Export Controls Compliance Programs",
+"source": "WSJ",
+"src_url": "https://www.wsj.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaG02cnd5X3FDSkZTbXBVME80WldneFRMSnJkOUNuRkc4dnFHUFdsZWpranRCSWptNnRKdzdpeXhZVTJzUERrV2hjcjlJcU1ORGVZSkNEejV5djM3bUJaemFwb0pOZVNkbnU5LVQ2eW01c2RnSlFqR2l0NVd2YjJqRXcwUmhQNVFDZ09SSkgzTlJ3Zm8zN1RwWkJSTHAxems0d1ZlWVNHRGVDUQ?oc=5",
+"url": "https://www.wsj.com/business/nvidia-expands-national-security-export-controls-compliance-programs-36d546e7",
+"pub": 1796049000.0,
+"time": "11/30 23:30",
+"run": "breaking",
+"added": 1796049692,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -1036,6 +1038,9 @@
 "지금이저점코스피90007000낮춘모건스탠리셈법은": 1796041555.3752568,
 "코스피내년목표치90007000하향단증안펀드는구원군모건스탠리": 1796041555.3752549,
 "모건스탠리코스피목표치하향조정내년말기준7000포인트": 1796041555.3752563,
-"모건스탠리내년코스피목표7000까지낮춰투자의견은비중확대유지": 1796041555.3752553
+"모건스탠리내년코스피목표7000까지낮춰투자의견은비중확대유지": 1796041555.3752553,
+"nvidiaexpandsnationalsecurityexportcontrolscomplianceprograms": 1796049697.435743,
+"nvidiatoexpandnationalsecurityexportcontrolcompliance": 1796049697.4357488,
+"nvidiaannouncesexpandednationalsecurityandexportcontrolscomplianceprograms": 1796049697.4357502
 }
 }
