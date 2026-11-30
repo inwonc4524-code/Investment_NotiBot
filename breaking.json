@@ -856,6 +856,30 @@
 "run": "breaking",
 "added": 1796064240,
 "pv": "cd009b1f"
+},
+{
+"key": "nvidiagtccloudedasjensenhuangfacescongress",
+"keys": [
+"nvidiagtccloudedasjensenhuangfacescongress",
+"nvidiavowstotrackchipsasjensenhuangpreparestofacecongress",
+"nvidiasjensenhuangfacescongressthreebigquestions"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Nvidia GTC clouded as Jensen Huang faces Congress",
+"show": "젠슨 황이 의회에 직면하면서 엔비디아 GTC가 흐려졌습니다.",
+"source": "Axios",
+"src_url": "https://www.axios.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGxHWG13Ny1GR2xEdkxfNmRpeFg0czFKeTZ2c1Z4SktLQmtvek93akYtRUdsclFtZm5jY0pXSm9Xdk9rWl8xc1htbU81dk85dTZ2VlBQSFg5QXdudUM4ZFdaRnF2V3ZEYmV0M0xfMno4LUJzTnBERVRiYi0xM0tMNQ?oc=5",
+"url": "https://www.axios.com/2026/11/30/nvidia-gtc-jensen-huang-congress-testimony",
+"pub": 1796071936.0,
+"time": "12/01 05:52",
+"run": "breaking",
+"added": 1796072234,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -1098,6 +1122,9 @@
 "뉴욕증시ai관련주반등에상승출발엔비디아는하락": 1796055507.470227,
 "뉴욕증시ai주반등에상승세나스닥076": 1796055507.4702277,
 "뉴욕증시ai관련주반등에상승출발국제유가상승": 1796055507.4702277,
-"鉅亨速報factset最新調查超微電腦smcius的目標價調降至435元幅度約333": 1796069327.7590792
+"鉅亨速報factset最新調查超微電腦smcius的目標價調降至435元幅度約333": 1796069327.7590792,
+"nvidiagtccloudedasjensenhuangfacescongress": 1796072239.8325486,
+"nvidiavowstotrackchipsasjensenhuangpreparestofacecongress": 1796072239.8325524,
+"nvidiasjensenhuangfacescongressthreebigquestions": 1796072239.8325531
 }
 }
