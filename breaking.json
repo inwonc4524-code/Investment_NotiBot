@@ -858,6 +858,28 @@
 "run": "breaking",
 "added": 1796054067,
 "pv": "cd009b1f"
+},
+{
+"key": "鉅亨速報factset最新調查超微電腦smcius的目標價調降至435元幅度約333",
+"keys": [
+"鉅亨速報factset最新調查超微電腦smcius的目標價調降至435元幅度約333"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "tw",
+"region": "🇹🇼 대만",
+"title": "鉅亨速報 - Factset 最新調查：超微電腦SMCI-US的目標價調降至43.5元，幅度約3.33%",
+"show": "Juheng Express - 최신 조사 결과: AMD 컴퓨터 SMCI-US 목표주가는 약 3.33% 범위인 NT$43.5로 낮아졌습니다.",
+"source": "鉅亨網",
+"src_url": "https://news.cnyes.com",
+"sum": "Juheng Express - Factset의 최신 조사: AMD Computer SMCI-US의 목표주가는 약 3.33% 하락한 NT$43.5로 낮아졌습니다. 거형망(Anue) 뉴스 센터 최신 FactSet 조사에 따르면 총 16명의 분석가가 AMD 컴퓨터(SMCI-US)에 대한 목표주가 추정치를 제안했습니다. 중간값은 NT$45에서 NT$43.5로 3.33% 감소하여 수정되었습니다. 그 중 가장 높은 평가액은 NT$65이고 가장 낮은 평가액은 NT$18입니다. 종합 평가 - 총 22명의 분석가가 AMD 컴퓨터를 평가했습니다. 6명은 긍정적이고 낙관적이었고, 12명은 중립적이었고, 4명은 보수적이고 비관적이었습니다. AMD 컴퓨터의 오늘(1일) 종가는 NT$24.0872였습니다. 지난 5일 동안 주가는 3.33% 상승했고, S&P 지수는 5.6% 상승해 전체 시장을 압도했다.",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kODl5UDMxVGt0Y0poYzZZUFdDNmFjZVJYS1lsbk40YTVQY0ZYMWNqWGxmeUhRX3VGTmZXQ29xXzZ2ek5ZWXJmTU9wNFZPZTg?oc=5",
+"url": "https://news.cnyes.com/news/id/6676307",
+"pub": 1796062828.0,
+"time": "12/01 03:20",
+"run": "breaking",
+"added": 1796064240,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -1099,6 +1121,7 @@
 "applepayspublishersfromarevenuepooltoimproveitssiriainewsanswers": 1796054786.7998462,
 "뉴욕증시ai관련주반등에상승출발엔비디아는하락": 1796055507.470227,
 "뉴욕증시ai주반등에상승세나스닥076": 1796055507.4702277,
-"뉴욕증시ai관련주반등에상승출발국제유가상승": 1796055507.4702277
+"뉴욕증시ai관련주반등에상승출발국제유가상승": 1796055507.4702277,
+"鉅亨速報factset最新調查超微電腦smcius的目標價調降至435元幅度約333": 1796064240.853815
 }
 }
