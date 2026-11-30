@@ -834,6 +834,30 @@
 "run": "breaking",
 "added": 1796051165,
 "pv": "cd009b1f"
+},
+{
+"key": "appletapsnewspublisherstopowerresponsesfromsiriai",
+"keys": [
+"appletapsnewspublisherstopowerresponsesfromsiriai",
+"applesimprovingsiriairesponsesthroughlicensingdealswithseveralnewspublishers",
+"applestrikesdealswithnewspublisherstomakesiriaimoreuseful"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Apple taps news publishers to power responses from Siri AI",
+"show": "애플, 뉴스 게시자를 활용하여 Siri AI의 응답 강화",
+"source": "Reuters",
+"src_url": "https://www.reuters.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlVnVzJMUkRoRkM5VFVBYWxSMGFNa2hlU0NTeDNxMzlNSHV6VWJoZHRDYnhneTE2NlNtNDlIS0NaN2lNN2RvOTJ2WGhIZ3l3RVF2dkt0bzQwWE15SENqMDc0SmYzcDhaTVYxNVRpMFp4YzcyX095dmFYcHdzMmdQV1U4SEJRTGhrZHMxUXZDN19TVEVZcmRkWFQyTTVGMy1tSUZPSUhCaDc4dTNLbWhtSg?oc=5",
+"url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
+"pub": 1796053133.0,
+"time": "12/01 00:38",
+"run": "breaking",
+"added": 1796054067,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -1063,11 +1087,14 @@
 "nvidiaexpandsnationalsecurityexportcontrolscomplianceprograms": 1796050438.9632888,
 "nvidiatoexpandnationalsecurityexportcontrolcompliance": 1796050438.9632897,
 "nvidiaannouncesexpandednationalsecurityandexportcontrolscomplianceprograms": 1796050438.9632902,
-"속보뉴욕증시기술주강세에상승출발나스닥104": 1796053318.7909942,
-"뉴욕증시기술주반등에일제히상승앤스로픽8": 1796053318.7909937,
+"속보뉴욕증시기술주강세에상승출발나스닥104": 1796053346.7604513,
+"뉴욕증시기술주반등에일제히상승앤스로픽8": 1796053346.760451,
 "快訊美股開盤4大指數齊揚費半狂飆逾3台指期夜盤翻黑下殺": 1796051881.5950842,
-"뉴욕증시ai관련주반등에상승출발": 1796053318.7909925,
-"快訊美股4大指數齊揚台積電adr漲逾4僅輝達走低下跌": 1796053319.964622,
-"美股早盤anthropic特斯拉領軍四大指數齊揚台積電adr強彈4": 1796052601.129826
+"뉴욕증시ai관련주반등에상승출발": 1796053346.7604504,
+"快訊美股4大指數齊揚台積電adr漲逾4僅輝達走低下跌": 1796054074.6352568,
+"美股早盤anthropic特斯拉領軍四大指數齊揚台積電adr強彈4": 1796052601.129826,
+"appletapsnewspublisherstopowerresponsesfromsiriai": 1796054072.7528646,
+"applesimprovingsiriairesponsesthroughlicensingdealswithseveralnewspublishers": 1796054072.7528684,
+"applestrikesdealswithnewspublisherstomakesiriaimoreuseful": 1796054072.7528696
 }
 }
