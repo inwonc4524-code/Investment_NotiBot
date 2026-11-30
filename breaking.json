@@ -813,6 +813,27 @@
 "run": "breaking",
 "added": 1796049692,
 "pv": "cd009b1f"
+},
+{
+"key": "속보뉴욕증시기술주강세에상승출발나스닥104",
+"keys": [
+"속보뉴욕증시기술주강세에상승출발나스닥104"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보]뉴욕 증시, 기술주 강세에 상승 출발…나스닥 1.04% ↑",
+"show": "[속보]뉴욕 증시, 기술주 강세에 상승 출발…나스닥 1.04% ↑",
+"source": "뉴시스",
+"src_url": "https://www.newsis.com",
+"sum": "[속보]뉴욕 증시, 기술주 강세에 상승 출발…나스닥 1.04% ↑",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VM0pJQWU3S1hrMkhPT1Q1TEwwN0JlU0hZZjRkODNISTZObEctUFY5a09YeUsxYzBLaHFtX0ZWQUp5cmI4ZWRNdGhXdEdCTGRnUjhMbDFxX1lEYWJ6bktnddIBeEFVX3lxTE1IQW1yX1N4NEFfYnJ2V0tPNnNPUUhWV0hLY0tLNU0xU3JlWDZ1cExuRXMyd3NwR0t2b2xINW1vNVV1VlFiMk9tdy1WdDd2OGZDWkdtVHBwWV9QdzJkMU9nT3RMS0VNRThTV0VuV0VhWUN4aUNqb0Q0aA?oc=5",
+"url": "https://www.newsis.com/view/NISX20261130_0003889655",
+"pub": 1796050086.0,
+"time": "11/30 23:48",
+"run": "breaking",
+"added": 1796050398
 }
 ],
 "seen": {
@@ -1039,8 +1060,9 @@
 "코스피내년목표치90007000하향단증안펀드는구원군모건스탠리": 1796041555.3752549,
 "모건스탠리코스피목표치하향조정내년말기준7000포인트": 1796041555.3752563,
 "모건스탠리내년코스피목표7000까지낮춰투자의견은비중확대유지": 1796041555.3752553,
-"nvidiaexpandsnationalsecurityexportcontrolscomplianceprograms": 1796049697.435743,
-"nvidiatoexpandnationalsecurityexportcontrolcompliance": 1796049697.4357488,
-"nvidiaannouncesexpandednationalsecurityandexportcontrolscomplianceprograms": 1796049697.4357502
+"nvidiaexpandsnationalsecurityexportcontrolscomplianceprograms": 1796050396.0820603,
+"nvidiatoexpandnationalsecurityexportcontrolcompliance": 1796050396.082061,
+"nvidiaannouncesexpandednationalsecurityandexportcontrolscomplianceprograms": 1796050396.0820613,
+"속보뉴욕증시기술주강세에상승출발나스닥104": 1796050398.217516
 }
 }
