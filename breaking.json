@@ -1,28 +1,6 @@
 {
 "items": [
 {
-"key": "龍豐中期多賺229下半財年再開4至5店224720261127即時財經新聞",
-"keys": [
-"龍豐中期多賺229下半財年再開4至5店224720261127即時財經新聞"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "hk",
-"region": "🇭🇰 홍콩",
-"title": "龍豐中期多賺22.9% 下半財年再開4至5店 (22:47) - 20261127 - 即時財經新聞",
-"show": "룽펑 중기 수익 22.9% 증가, 회계연도 후반에 매장 4~5개 추가 오픈(22:47) - 20261127 - 실시간 금융뉴스",
-"source": "明報財經網",
-"src_url": "https://finance.mingpao.com",
-"sum": "",
-"link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOZWUtSGNDZVRPUTJPVWQ3VUFvMktycVM2ZFZwWkdMNXpEajdjY3JyZVJ3c3RTeWVNaUJJSUx5ZVJtUmxYUnlxQUhSTUp0aE8wS1NuSnIxN056dWd1bzhxX1JudDF6QlJUb3hxOW9lRGt2d2hsNEdyRGpIclJYelRLVk9qVGV4YklpekFMR3JoNjBQc3ZwVmJ2SUJHVEdfUHVWRl8wMDZHZE9RNWx1THJUTV9BUDVUdXhYMURsbFpjb2FEeWJtOFhwd2NVSjkxaWtPb0NHY256MGlkRFJnakNFOHlhRnMtRU5TTWxJUlBzTHpZaWhRNC1ZeS16OUY3aEhyWkhvNjU4TjN5Nkpia1A3TFpBWmZRMzhMZVZrUklCcDZkbHc?oc=5",
-"url": "https://finance.mingpao.com/fin/instantf/20261127/1795791686180/%E9%BE%8D%E8%B1%90%E4%B8%AD%E6%9C%9F%E5%A4%9A%E8%B3%BA22-9-%E4%B8%8B%E5%8D%8A%E8%B2%A1%E5%B9%B4%E5%86%8D%E9%96%8B4%E8%87%B35%E5%BA%97",
-"pub": 1795791934.0,
-"time": "11/28 00:05",
-"run": "breaking",
-"added": 1795794656,
-"pv": "cd009b1f"
-},
-{
 "key": "openaicountersuesappleintradesecretsbattle",
 "keys": [
 "openaicountersuesappleintradesecretsbattle",
@@ -802,7 +780,7 @@
 "rk": "us",
 "region": "🇺🇸 미국",
 "title": "Nvidia Expands National Security, Export Controls Compliance Programs",
-"show": "Nvidia Expands National Security, Export Controls Compliance Programs",
+"show": "엔비디아, 국가 안보, 수출 통제 규정 준수 프로그램 확장",
 "source": "WSJ",
 "src_url": "https://www.wsj.com",
 "sum": "",
@@ -834,6 +812,28 @@
 "time": "11/30 23:48",
 "run": "breaking",
 "added": 1796050398
+},
+{
+"key": "快訊美股開盤4大指數齊揚費半狂飆逾3台指期夜盤翻黑下殺",
+"keys": [
+"快訊美股開盤4大指數齊揚費半狂飆逾3台指期夜盤翻黑下殺"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "tw",
+"region": "🇹🇼 대만",
+"title": "快訊／美股開盤「4大指數齊揚」！費半狂飆逾3％ 台指期夜盤翻黑下殺",
+"show": "뉴스/미국 \"4대 지수 모두 상승\"으로 주식 개장! 필라델피아 반도체 지수는 3% 이상 급등했고, 대만 지수 선물은 야간 거래에서 하락했습니다.",
+"source": "TVBS新聞",
+"src_url": "https://news.tvbs.com.tw",
+"sum": "대만지수선물은 오늘(30일) 익일거래에서 41,305포인트로 고점을 시가했다가 한때 41,489포인트에 도달했다가 하락세를 보이며 하락세를 보였다. 오후 10시 38분쯤 기준 장중 최저치는 4만906포인트로 97포인트(0.24%) 하락한 현재 4만1153포인트를 기록하고 있다.",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iRTZMYks3dDZDSkRsdUQtQm44YWV3RDdVengtMGZWX0NoMUE5UW5ZVVdmemlIbUxETTY4Q0FiLTg2bGlQV1o1UU1VNGRCNDQ?oc=5",
+"url": "https://news.tvbs.com.tw/money/4058733",
+"pub": 1796049960.0,
+"time": "11/30 23:46",
+"run": "breaking",
+"added": 1796051165,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -1060,9 +1060,11 @@
 "코스피내년목표치90007000하향단증안펀드는구원군모건스탠리": 1796041555.3752549,
 "모건스탠리코스피목표치하향조정내년말기준7000포인트": 1796041555.3752563,
 "모건스탠리내년코스피목표7000까지낮춰투자의견은비중확대유지": 1796041555.3752553,
-"nvidiaexpandsnationalsecurityexportcontrolscomplianceprograms": 1796050396.0820603,
-"nvidiatoexpandnationalsecurityexportcontrolcompliance": 1796050396.082061,
-"nvidiaannouncesexpandednationalsecurityandexportcontrolscomplianceprograms": 1796050396.0820613,
-"속보뉴욕증시기술주강세에상승출발나스닥104": 1796050398.217516
+"nvidiaexpandsnationalsecurityexportcontrolscomplianceprograms": 1796050438.9632888,
+"nvidiatoexpandnationalsecurityexportcontrolcompliance": 1796050438.9632897,
+"nvidiaannouncesexpandednationalsecurityandexportcontrolscomplianceprograms": 1796050438.9632902,
+"속보뉴욕증시기술주강세에상승출발나스닥104": 1796051159.6404119,
+"뉴욕증시기술주반등에일제히상승앤스로픽8": 1796051159.6404111,
+"快訊美股開盤4大指數齊揚費半狂飆逾3台指期夜盤翻黑下殺": 1796051165.8260832
 }
 }
