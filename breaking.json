@@ -1820,6 +1820,28 @@
 "run": "breaking",
 "added": 1796135641,
 "pv": "cd009b1f"
+},
+{
+"key": "快訊美股開盤漲跌互見道瓊黑翻紅費半走揚輝達漲逾2",
+"keys": [
+"快訊美股開盤漲跌互見道瓊黑翻紅費半走揚輝達漲逾2"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "tw",
+"region": "🇹🇼 대만",
+"title": "快訊／美股開盤漲跌互見！道瓊黑翻紅、費半走揚 輝達漲逾2%",
+"show": "뉴스/미국 증시는 혼합 개장했습니다! 다우존스 급등, 필라델피아 반도체 지수 상승, 엔비디아 2% 이상 상승",
+"source": "TVBS新聞",
+"src_url": "https://news.tvbs.com.tw",
+"sum": "대만 지수 선물은 야간 거래에서 오전 거래에서 반등을 이어갔습니다. 오늘(1일) 41,538포인트에 개장한 뒤 한때 하락세를 보였다가 다시 상승해 장중 최고치인 42,158포인트를 기록했습니다. 오후 10시 35분쯤 기준으로 351포인트, 0.85% 상승해 일시적으로 4만1887포인트를 기록했다.",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JMkRsajlmQ3d5U2pnSmkxbzhmNi1VN3o1TG9td2IwTE53NGl2czhUOTFVMlNKbnQzUVRzMWh4XzJkVEpnWjlBUmloT2RBbkE?oc=5",
+"url": "https://news.tvbs.com.tw/money/4059287",
+"pub": 1796136600.0,
+"time": "12/01 23:50",
+"run": "breaking",
+"added": 1796137081,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -2349,12 +2371,20 @@
 "nvidiasjensenhuangarrivesatuscapitolforquestioning1": 1796134165.6484752,
 "nvidiaceojensenhuangarrivesoncapitolhilltotestify": 1796135632.515198,
 "readjensenhuangsstatementnvidiaceodidnotbelievealicehuangwasaspy": 1796134912.8906846,
-"nvidiashuangsayshedidnotbelievealicehuangwasachinesespyduringinteractions": 1796135632.515208,
-"nvidiaceojensenhuangididnotbelievealicehuangwasachineseintelligenceassetorspy": 1796135632.515208,
-"nvidiaceojensenhuangarrivesoncapitolhillforcloseddoorquestioning": 1796135632.5151975,
-"nvidiaceojensenhuangarrivesoncapitolhillunderintensescrutiny": 1796135632.5151978,
+"nvidiashuangsayshedidnotbelievealicehuangwasachinesespyduringinteractions": 1796137072.5584123,
+"nvidiaceojensenhuangididnotbelievealicehuangwasachineseintelligenceassetorspy": 1796136352.654042,
+"nvidiaceojensenhuangarrivesoncapitolhillforcloseddoorquestioning": 1796136352.6540406,
+"nvidiaceojensenhuangarrivesoncapitolhillunderintensescrutiny": 1796137072.5584118,
 "nvidiasjensenhuangarrivesoncapitolhillforquestioning": 1796135632.515198,
-"nvidiaceojensenhuangsayshedidnotbelievealicehuangwasaspyaheadofhearing": 1796135632.5152075,
-"快訊大樂透頭獎槓龜貳獎開出1注幸運兒抱回178萬": 1796135641.45803
+"nvidiaceojensenhuangsayshedidnotbelievealicehuangwasaspyaheadofhearing": 1796137072.5584106,
+"快訊大樂透頭獎槓龜貳獎開出1注幸運兒抱回178萬": 1796137081.1354058,
+"nvidiaceojensenhuangarrivesaheadofcongressionaltestimony": 1796137072.5584114,
+"nvidiasjensenhuangididnotbelieveloverwasachinesespy": 1796136352.65404,
+"jensenhuangtellslawmakersnvidiadidntbelieveitwassellingchipsthatwouldgotochinaan": 1796137072.5584116,
+"watchnvidiasnvdajensenhuangarrivesoncapitolhill": 1796137072.558412,
+"nvidiasjensenhuangsayshedidntbelievealicehuangwasachinesespy": 1796137072.5584104,
+"jensenhuangtotelllawmakershedidntthinkalicehuangwasachinesespyaccordingtoprepare": 1796137072.5584114,
+"jensenhuangsayshedidntgivesensitivenvidiainformationtoalicehuang": 1796137072.558412,
+"快訊美股開盤漲跌互見道瓊黑翻紅費半走揚輝達漲逾2": 1796137081.1336849
 }
 }
