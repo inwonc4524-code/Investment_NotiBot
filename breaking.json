@@ -1910,6 +1910,28 @@
 "run": "breaking",
 "added": 1796149500,
 "pv": "cd009b1f"
+},
+{
+"key": "rubiosayspossiblenvidiachipsdiversionshouldbeprobed",
+"keys": [
+"rubiosayspossiblenvidiachipsdiversionshouldbeprobed"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Rubio Says Possible Nvidia Chips Diversion Should Be Probed",
+"show": "Rubio는 엔비디아 칩의 전환 가능성을 조사해야 한다고 말했습니다.",
+"source": "Bloomberg",
+"src_url": "https://www.bloomberg.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzMxbVVDNS15cVZSd3pnUlFPWkowQXVfWkV3MEg5c0FWeFpPWlFqM2ViYnk2RE9NMU9lVTN2WktMZFhfMngwS1duallKeUhIWE5IbjFXOHluVFNPLXFVd2ZfU1VBN0UxWUVXUkJLRHpUQjdveUpUZXhpblNHOWRXRHlySG5EeXVFbVZGeHpPSW5WbG4tWFZGX0VfblBWR204QmMwdVRyZTF3VWhnS3c0?oc=5",
+"url": "https://www.bloomberg.com/news/articles/2026-12-01/rubio-says-possible-nvidia-chips-diversion-should-be-probed",
+"pub": 1796154109.0,
+"time": "12/02 04:41",
+"run": "breaking",
+"added": 1796156030,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -2473,6 +2495,7 @@
 "jensenhuangtellscongresshedidntbelievealicehuangwasachinesespy": 1796143640.1681113,
 "nvidiasjensenhuangtellshousepanelshedidntbelievemistresswasaspy": 1796148023.7944267,
 "nvidiaceosayshedidnotbelievehisloverwasaspy": 1796149492.5176866,
-"速報ドンキの食品強化型ロビン・フッドが東京初上陸売場づくりを解説": 1796149500.3040535
+"速報ドンキの食品強化型ロビン・フッドが東京初上陸売場づくりを解説": 1796149500.3040535,
+"rubiosayspossiblenvidiachipsdiversionshouldbeprobed": 1796156036.3293896
 }
 }
