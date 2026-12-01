@@ -1955,6 +1955,29 @@
 "time": "12/02 05:34",
 "run": "breaking",
 "added": 1796158940
+},
+{
+"key": "속보뉴욕증시상승나스닥131",
+"keys": [
+"속보뉴욕증시상승나스닥131",
+"속보뉴욕증시ai주강세에상승나스닥131",
+"속보뉴욕증시ai강세속상승지속엔비디아28"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] 뉴욕증시, 상승⋯나스닥 1.31% ↑",
+"show": "[속보] 뉴욕증시, 상승⋯나스닥 1.31% ↑",
+"source": "이투데이",
+"src_url": "https://www.etoday.co.kr",
+"sum": "뉴욕증시는 1일(현지시간) 상승했다. 뉴욕증권거래소에서 다우지수는 전 거래일 대비 111.60포인트(0.22%) 상승한 5만935.33에 마감했다. S&P500지수",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Edm5YWXpmd1NVUHlIdTFXSHpmbU1vZU5HWmpsc2tyN1JnWkQ3OGxUQS1vS05Yczhwcm9Kdl9sUzlEeWUzMkxOV3VNQ2FLS3N0SzlMdzF1ajFKU01pWG15THhBX2ZyUnBvaVJoTQ?oc=5",
+"url": "https://www.etoday.co.kr/news/view/2655517?trc=sub_list_news",
+"pub": 1796159220.0,
+"time": "12/02 06:07",
+"run": "breaking",
+"added": 1796159661
 }
 ],
 "seen": {
@@ -2510,7 +2533,7 @@
 "nvidiaceojensenhuangimadeseriousmistakesinmypersonallifebroughtturmoiltonvidia": 1796139279.5339055,
 "속보뉴욕증시ai주반등에상승출발엔비디아도장중약3": 1796141482.3521204,
 "nvidiashuangsayshedidnotsharesensitiveinformationwithsuspectedchinesespy": 1796143640.16811,
-"nvidiaceojensenhuangtellslawmakershedidnotbelievealicehuangwasachinesespy": 1796149492.517687,
+"nvidiaceojensenhuangtellslawmakershedidnotbelievealicehuangwasachinesespy": 1796159659.129508,
 "뉴욕증시ai반도체주강세에상승출발엔비디아amd4대": 1796141482.35212,
 "breakingjensenhuangfacesuscongressoverallegedchinesespytiesnvidiachipexports": 1796143675.7249475,
 "nvidiasjensenhuangsayshedidnotbelievehisaffairwaswithachinesespy": 1796141480.4159408,
@@ -2522,6 +2545,11 @@
 "rubiosayspossiblenvidiachipsdiversionshouldbeprobed": 1796157468.3975718,
 "루비오엔비디아반도체中유출조사에전면협조약속": 1796158940.4551113,
 "미국무엔비디아반도체중국유출조사전면협조약속": 1796158940.455112,
-"루비오엔비디아반도체中유출조사에전면적인협조약속": 1796158940.4551122
+"루비오엔비디아반도체中유출조사에전면적인협조약속": 1796158940.4551122,
+"nvidiaceotellscongresshedidnothingwrong": 1796159659.1295075,
+"nvidiaceohuangtellscongresshedidntcompromisenationalsecurity": 1796159659.129508,
+"속보뉴욕증시상승나스닥131": 1796159661.0190008,
+"속보뉴욕증시ai주강세에상승나스닥131": 1796159661.0190015,
+"속보뉴욕증시ai강세속상승지속엔비디아28": 1796159661.0190027
 }
 }
