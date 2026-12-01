@@ -1842,6 +1842,30 @@
 "run": "breaking",
 "added": 1796137081,
 "pv": "cd009b1f"
+},
+{
+"key": "뉴욕증시ai관련주반등에상승출발엔비디아3",
+"keys": [
+"뉴욕증시ai관련주반등에상승출발엔비디아3",
+"뉴욕증시젠슨황증언앞두고상승엔비디아4",
+"뉴욕증시ai관련주반등이어지며상승출발",
+"aimy뉴스뉴욕증시반도체주프리뷰엔비디아4대상승세레브라스18대급등ai주반등지속"
+],
+"count": 4,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "뉴욕증시, AI 관련주 반등에 상승 출발… 엔비디아 3%↑",
+"show": "뉴욕증시, AI 관련주 반등에 상승 출발… 엔비디아 3%↑",
+"source": "Chosunbiz",
+"src_url": "https://biz.chosun.com",
+"sum": "뉴욕증시의 3대 주가지수는 인공지능(AI) 관련주 반등세가 이어지면서 상승 출발했다. 1일(현지시각) 오전 9시 43분 기준 뉴욕증권거래소(NYSE)에서 다우존스30산업평균지수는 전장보다 67.52포인트(0.13%) 오른 5만891.25를 기록했다. 스탠더드앤드푸어스(S&P)500지수는 24.96포인트(0.34%) 오른 7369.69, 나스닥종합지수는 47.87포인트(0.20%) 상승한 2만4527.07을 나타냈다.",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3VXNFFzdUVCRWRETFVJakFhdEFIWG9BNXZncU5mb2g5ZWpnTmNPbjNmNWs4WlJzME5ZYmd4UWhSc3RxOWdSdzU4SEtSWTZPZGJwR09TSmt1RDlzVVJfYzE4U3NrNFh6aUhsVXpJYUxLNkRVTmlQTWU5SEp4eUpTMVFsSloxX3VYcTc4UERxUi10c01NeXZlR1BQUUNvUdIBsgFBVV95cUxQUE51Y0hUaXdoRWxRY0FNNlFVa2M0N0pfUFdXREZ2d1U5VF9lT2ZUbWRUQ2NCdHBoX0RCcFJ0YUVQZ3BOUUpaR1RpbFZHY2FUR1ZocFJvZmJHaWVjWmpwckRvVFotYjFETUFNemxEVXp5czY4Y3dRUWJpeXRNSFE2bFJwZ3ZLNUdZU1oyNGNCc2h3R2lMWm9WUTZZWFdJbGZjZzlDUmUwX3o1eG1EQnFQV3FR?oc=5",
+"url": "https://biz.chosun.com/international/international_economy/2026/12/02/XD4SLPMQHVF5NK4I3WWN7DWFJM/",
+"pub": 1796137380.0,
+"time": "12/02 00:03",
+"run": "breaking",
+"added": 1796137840
 }
 ],
 "seen": {
@@ -2377,15 +2401,19 @@
 "nvidiaceojensenhuangarrivesoncapitolhillunderintensescrutiny": 1796137072.5584118,
 "nvidiasjensenhuangarrivesoncapitolhillforquestioning": 1796135632.515198,
 "nvidiaceojensenhuangsayshedidnotbelievealicehuangwasaspyaheadofhearing": 1796137072.5584106,
-"快訊大樂透頭獎槓龜貳獎開出1注幸運兒抱回178萬": 1796137796.9781504,
+"快訊大樂透頭獎槓龜貳獎開出1注幸運兒抱回178萬": 1796137841.089077,
 "nvidiaceojensenhuangarrivesaheadofcongressionaltestimony": 1796137072.5584114,
 "nvidiasjensenhuangididnotbelieveloverwasachinesespy": 1796136352.65404,
-"jensenhuangtellslawmakersnvidiadidntbelieveitwassellingchipsthatwouldgotochinaan": 1796137793.1463778,
+"jensenhuangtellslawmakersnvidiadidntbelieveitwassellingchipsthatwouldgotochinaan": 1796137838.9932377,
 "watchnvidiasnvdajensenhuangarrivesoncapitolhill": 1796137072.558412,
-"nvidiasjensenhuangsayshedidntbelievealicehuangwasachinesespy": 1796137793.1463761,
-"jensenhuangtotelllawmakershedidntthinkalicehuangwasachinesespyaccordingtoprepare": 1796137793.1463768,
-"jensenhuangsayshedidntgivesensitivenvidiainformationtoalicehuang": 1796137793.146378,
-"快訊美股開盤漲跌互見道瓊黑翻紅費半走揚輝達漲逾2": 1796137796.9781468,
-"nvidiashuangsayshedidnotbelievealicehuangwasachineseintelligenceoperative": 1796137793.1463766
+"nvidiasjensenhuangsayshedidntbelievealicehuangwasachinesespy": 1796137838.993236,
+"jensenhuangtotelllawmakershedidntthinkalicehuangwasachinesespyaccordingtoprepare": 1796137838.9932375,
+"jensenhuangsayshedidntgivesensitivenvidiainformationtoalicehuang": 1796137838.9932382,
+"快訊美股開盤漲跌互見道瓊黑翻紅費半走揚輝達漲逾2": 1796137841.0890713,
+"nvidiashuangsayshedidnotbelievealicehuangwasachineseintelligenceoperative": 1796137838.9932365,
+"뉴욕증시ai관련주반등에상승출발엔비디아3": 1796137840.0704596,
+"뉴욕증시젠슨황증언앞두고상승엔비디아4": 1796137840.070461,
+"뉴욕증시ai관련주반등이어지며상승출발": 1796137840.0704618,
+"aimy뉴스뉴욕증시반도체주프리뷰엔비디아4대상승세레브라스18대급등ai주반등지속": 1796137840.070462
 }
 }
