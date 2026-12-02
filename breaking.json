@@ -2380,7 +2380,7 @@
 "rk": "hk",
 "region": "🇭🇰 홍콩",
 "title": "《港股》恒指低開165點 中芯、華虹高開逾2% 美團跌1%",
-"show": "'홍콩 주식' 항셍지수는 165포인트 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)와 화홍은 2% 이상 상승, 메이투안은 1% 하락",
+"show": "'홍콩 주식' 항셍지수는 165포인트 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)와 화홍은 2% 이상 상승, 메이투안은 1% 하락",
 "source": "AAstocks",
 "src_url": "https://www.aastocks.com",
 "sum": "다음날 밤 미국 증시는 좋은 성과를 냈습니다. 트럼프 미국 대통령이 미국 정부의 엔비디아(NVDA.US) 지분 인수 가능성을 비공개로 제기해 AI 테마주 인기가 이어졌다는 후문이다. 필라델피아...",
@@ -3101,17 +3101,59 @@
 "time": "12/02 23:33",
 "run": "breaking",
 "added": 1796223713
+},
+{
+"key": "jensenhuangmakessurpriseappearanceatnvidiadeveloperconferencegreattobeback",
+"keys": [
+"jensenhuangmakessurpriseappearanceatnvidiadeveloperconferencegreattobeback",
+"jensenhuangmakessurpriseappearanceatnvidiasbiggestconference",
+"jensenhuangmakessurpriseappearanceatnvidiasgtcdcaftercapitolhillvisit"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Jensen Huang makes surprise appearance at Nvidia developer conference: 'Great to be back'",
+"show": "젠슨 황, 엔비디아 개발자 컨퍼런스에 깜짝 등장: '다시 돌아와서 기쁘다'",
+"source": "Fox Business",
+"src_url": "https://www.foxbusiness.com",
+"sum": "엔비디아 CEO 젠슨 황은 국회 의사당에서 비공개 질문을 받은 후 수요일 아침 반도체 회사의 GTC 워싱턴 D.C. 개발자 컨퍼런스에 예기치 않게 나타났습니다.",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbTR1VjB6bUF3N1hwbThNODFvRm82QzFGTThFQVBIcS1iaHNNS3dITy1lWGd3RmZGT20tOHBuNHB1SzhLVnltejdzdVVmSXhXbEVpV1FLVjNubmJ0S1NueXI0NnJDZmc3TjJQNGFQYzAwa01ZNlRTUVJta2plWm1zdElWZF81cE5DRW5YbkxFaUpNdnRsSGpETHJ1WGFYazU0U05yZmg2WnJoRTZrOU1IUjdMU0xsWFlWYkHSAb8BQVVfeXFMTmszUmJ0VWs2cWMyc21MRmpPajRwSDdSZnZfQVByZTRjcGRrWFJiMGxkOEVTWnl3eGhJei03NXN1WXpLWElvNEhTQ3lhT0N1QjQxYzloMGNXS3FVQzJudGJnZ0s2T2N0OUlzTU9rbFdfZjJRWWVZd3ZmR21TZll3MWNpYVZqdHplZ2JIeGZVQ2F5SW1UcWNFVEZfTFNGR3FUUlRmUkFmUEJTbkgwQ2toQ3dSN2N2MkZIZkR4SWxGM28?oc=5",
+"url": "https://www.foxbusiness.com/business-leaders/jensen-huang-makes-surprise-return-nvidia-developer-conference-great-back",
+"pub": 1796226540.0,
+"time": "12/03 00:49",
+"run": "breaking",
+"added": 1796227343,
+"pv": "cd009b1f"
+},
+{
+"key": "뉴욕증시ai주매도세에혼조엔비디아4",
+"keys": [
+"뉴욕증시ai주매도세에혼조엔비디아4",
+"뉴욕증시ai관련주매도세에혼조출발",
+"뉴욕증시반도체약세에혼조헬스케어주강세"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "뉴욕증시, AI주 매도세에 혼조…엔비디아 4%↓",
+"show": "뉴욕증시, AI주 매도세에 혼조…엔비디아 4%↓",
+"source": "뉴시안",
+"src_url": "https://www.newsian.co.kr",
+"sum": "［뉴시안= 조은주 기자］뉴욕증시가 2일(현지시간) 인공지능(AI) 관련주에 대한 매도세가 이어지면서 혼조세를 보이고 있다.엔비디아 최고경영자(CEO) 젠슨 황의",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56c1NiU3kwOGdsRWlCeEFmWkFLTlkyemxEU0VvdVJ1RHNNd1lmQXVLWTUxXzQ5MW5McWp5ZnJZckVuQklvWmo5UC15RWVobHN3T0NuaDQ3V0VTZ2tmRDc5dGNQRGR5UnBOWnphTg?oc=5",
+"url": "https://www.newsian.co.kr/news/articleView.html?idxno=102517",
+"pub": 1796226577.0,
+"time": "12/03 00:49",
+"run": "breaking",
+"added": 1796227351
 }
 ],
 "seen": {
-"속보뉴욕증시기술주강세에상승출발나스닥104": 1796053346.7604513,
-"뉴욕증시기술주반등에일제히상승앤스로픽8": 1796053346.760451,
-"뉴욕증시ai관련주반등에상승출발": 1796053346.7604504,
 "快訊美股4大指數齊揚台積電adr漲逾4僅輝達走低下跌": 1796054791.2302248,
-"美股早盤anthropic特斯拉領軍四大指數齊揚台積電adr強彈4": 1796052601.129826,
 "appletapsnewspublisherstopowerresponsesfromsiriai": 1796054786.7998466,
 "applesimprovingsiriairesponsesthroughlicensingdealswithseveralnewspublishers": 1796054786.799847,
-"applestrikesdealswithnewspublisherstomakesiriaimoreuseful": 1796054072.7528696,
 "applepayspublishersfromarevenuepooltoimproveitssiriainewsanswers": 1796054786.7998462,
 "뉴욕증시ai관련주반등에상승출발엔비디아는하락": 1796055507.470227,
 "뉴욕증시ai주반등에상승세나스닥076": 1796055507.4702277,
@@ -3712,7 +3754,13 @@
 "반도체호황세수미래투자로돌린다미래대응기금신설": 1796222991.779807,
 "반도체초과세수활용미래대응기금설치법국회본회의통과": 1796222991.7798076,
 "실거주1주택종부세공제14억미래대응기금신설국회통과": 1796222991.7798085,
-"快訊台指期夜盤反彈美股開盤4大指數漲跌互見道瓊小幅上揚": 1796225152.7814984,
-"속보뉴욕증시혼조출발젠슨황의회증언여파에ai주약세": 1796223713.0637105
+"快訊台指期夜盤反彈美股開盤4大指數漲跌互見道瓊小幅上揚": 1796225182.1950424,
+"속보뉴욕증시혼조출발젠슨황의회증언여파에ai주약세": 1796223713.0637105,
+"jensenhuangmakessurpriseappearanceatnvidiadeveloperconferencegreattobeback": 1796227348.6905942,
+"jensenhuangmakessurpriseappearanceatnvidiasbiggestconference": 1796227348.6905982,
+"jensenhuangmakessurpriseappearanceatnvidiasgtcdcaftercapitolhillvisit": 1796227348.6905992,
+"뉴욕증시ai주매도세에혼조엔비디아4": 1796227351.3839648,
+"뉴욕증시ai관련주매도세에혼조출발": 1796227351.3839655,
+"뉴욕증시반도체약세에혼조헬스케어주강세": 1796227351.383966
 }
 }
