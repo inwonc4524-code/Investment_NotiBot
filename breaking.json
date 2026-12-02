@@ -2380,7 +2380,7 @@
 "rk": "hk",
 "region": "🇭🇰 홍콩",
 "title": "《港股》恒指低開165點 中芯、華虹高開逾2% 美團跌1%",
-"show": "'홍콩 주식' 항셍지수는 165포인트 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)와 화홍은 2% 이상 상승, 메이투안은 1% 하락",
+"show": "'홍콩 주식' 항셍지수는 165포인트 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)와 화홍은 2% 이상 상승, 메이투안은 1% 하락",
 "source": "AAstocks",
 "src_url": "https://www.aastocks.com",
 "sum": "다음날 밤 미국 증시는 좋은 성과를 냈습니다. 트럼프 미국 대통령이 미국 정부의 엔비디아(NVDA.US) 지분 인수 가능성을 비공개로 제기해 AI 테마주 인기가 이어졌다는 후문이다. 필라델피아...",
@@ -2554,20 +2554,60 @@
 "run": "breaking",
 "added": 1796184376,
 "pv": "cd009b1f"
+},
+{
+"key": "恒指跌250點比亞迪瀉7藍籌最弱寧德時代跌半成曦智科技折讓13配股半日跌95121020261202即時財經新聞",
+"keys": [
+"恒指跌250點比亞迪瀉7藍籌最弱寧德時代跌半成曦智科技折讓13配股半日跌95121020261202即時財經新聞"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "hk",
+"region": "🇭🇰 홍콩",
+"title": "恒指跌250點比亞迪瀉7%藍籌最弱寧德時代跌半成曦智科技折讓13%配股半日跌9.5% (12:10) - 20261202 - 即時財經新聞",
+"show": "항셍지수는 250포인트 하락했고, BYD는 7% 하락했으며, 최약 블루칩인 CATL도 절반 가까이 하락했다. 서지기술 유상증자 13% 할인, 반나절 만에 9.5% 하락(12:10) - 20261202 - 실시간 금융뉴스",
+"source": "明報財經網",
+"src_url": "https://finance.mingpao.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPUHRjVHNRZW9KZlN4VXVuQWxPQ2tIcUtXT1V1SHp2OGZUWXkwNU1JTThRN3FneVlNa19UV0s4R3pMbUwxMGxOZzJTVXM1bUpuNWdHTG8yQzNOU0ctTmJaMk02ZGlrdnJ5R0M4VXZYcGg5MlN5MHBYNS1ET3c5QW1sX203S2dWU0w3ZTB0Q0U3Ump0aDZnbE4yREhMZldRbHJyUl8zMXFUd1VSVlBWTWNxZzRtSzNCZVZOTWdkdzk5V05vUHdmbWFDS0ZMX01FSUlQWmJJOXA5ekd6aER5dVlHTFpzRTF6d2M4RlBENFdvekx0VjVzUnhEZ0ExbXVKdGltWXdqQWxRZmJqblg5SmU3U2lTRy1QWE9mMXRuOGNmWkYwUHp3MjJFSXJDNlhNSzV6Qkd6M0FnY0UyN1o3S2dIaUxDR3ROcVNyQndXVFdpZWRqVEcxamxlcEhiZHhmY081Z0o5bGU2elIzbkZsbllKR1FWc3VHcUMyWjU5aFFSWjkyUnNISFNyTDNVaDZZNHd2Z3d6a1FOS0c3Q0dHNzl1MDFVSUw2SGFCOVdXd3dzY3ZHZXpwaWU1cFRDWHIxbUZpUGRfSzJkQlRkREtRODBRTzVyM0NJNG13MVJWaVV5VmZBV1c3akhYM3ZDVVBPQQ?oc=5",
+"url": "https://finance.mingpao.com/fin/instantf/20261202/1796185464893/%E6%81%92%E6%8C%87%E8%B7%8C250%E9%BB%9E-%E6%AF%94%E4%BA%9E%E8%BF%AA%E7%80%897-%E8%97%8D%E7%B1%8C%E6%9C%80%E5%BC%B1-%E5%AF%A7%E5%BE%B7%E6%99%82%E4%BB%A3%E8%B7%8C%E5%8D%8A%E6%88%90-%E6%9B%A6%E6%99%BA%E7%A7%91%E6%8A%80%E6%8A%98%E8%AE%9313-%E9%85%8D%E8%82%A1-%E5%8D%8A%E6%97%A5%E8%B7%8C9-5",
+"pub": 1796185615.0,
+"time": "12/02 13:26",
+"run": "breaking",
+"added": 1796185849,
+"pv": "cd009b1f"
+},
+{
+"key": "半日速報恆指跌250點恆生科技指數跌69點小米集團跌逾3",
+"keys": [
+"半日速報恆指跌250點恆生科技指數跌69點小米集團跌逾3"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "hk",
+"region": "🇭🇰 홍콩",
+"title": "《半日速報》恆指跌250點; 恆生科技指數跌69點 小米集團跌逾3%",
+"show": "'반나절 특급' 항셍 지수는 250포인트 하락했다. 항셍테크지수는 69포인트 하락했다. 샤오미그룹, 3% 이상 하락",
+"source": "AAstocks",
+"src_url": "http://www.aastocks.com",
+"sum": "항셍지수는 반나절 동안 250포인트(1.1%) 하락한 22,550포인트로 마감했다. 항셍테크지수는 69포인트(1.9%) 하락한 3,518포인트를 기록했다. 전국지수는 102포인트(1.3%) 하락했다.",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oOW94eGZFLVNmS21sQndoMXBpMlJoeXRCNWwxZURMSWV2U3l3N2VPcTEyR3JvWlNSb1JRSEN1VHVoYjl0eUhnaTNVbjg5M1N1ZGdkR2RfS2JpZlNnQmVPVnQwOWRBX3d6TUVJUUxPWGZqXzZ2TS1EbTNFbm1Rdw?oc=5",
+"url": "http://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1557611/top-news/AAFN",
+"pub": 1796184720.0,
+"time": "12/02 13:12",
+"run": "breaking",
+"added": 1796185855,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
 "김민석반도체초과세수국민배당k보너스로활용검토할때": 1796024860.3076243,
 "속보코스피4대급등매수사이드카발동": 1796013951.5854836,
-"속보코스피매수사이드카발동4대급등": 1796012467.1989925,
 "속보코스피4대급등에매수사이드카발동": 1796016857.4020712,
-"港元拆息全線向上1個月hibor見11個月高111820261130即時財經新聞": 1796012513.778783,
 "코스피4대상승매수사이드카발동": 1796013231.5305002,
 "속보코스피매수사이드카발동5100선돌파": 1796013231.530501,
 "코스피4대급등매수사이드카발동": 1796016857.4020705,
 "속보코스피매수사이드카발동5100선탈환": 1796013951.5854816,
-"코스피4대급등세한때매수사이드카발동": 1796012511.5306938,
-"恒指半日升175點北水流入67億元120120261130即時財經新聞": 1796012513.7787826,
 "증안펀드기대에외인귀환코스피47상승5100선탈환": 1796015417.8473508,
 "증안펀드납입기대에코스피5100돌파매수사이드카발동": 1796015417.847351,
 "경제읽기美훈풍증안펀드기대감에코스피5000선탈환": 1796015417.8473513,
@@ -3161,7 +3201,9 @@
 "미공개ma정보이용200억원대부당이득알만한코스닥상장사": 1796183651.974191,
 "코스닥상장사임원ma정보유출11명200억대부당이득혐의": 1796183651.9741912,
 "곽동신한미반도체회장개인자금100억원투입책임경영강화": 1796183651.9741814,
-"港元拆息個別發展一個月hibor終止8連升111920261202即時財經新聞": 1796184376.4183862,
-"港元拆息個別發展一個月息由升轉跌報351": 1796184376.4183874
+"港元拆息個別發展一個月hibor終止8連升111920261202即時財經新聞": 1796185855.1636415,
+"港元拆息個別發展一個月息由升轉跌報351": 1796184405.6491492,
+"恒指跌250點比亞迪瀉7藍籌最弱寧德時代跌半成曦智科技折讓13配股半日跌95121020261202即時財經新聞": 1796185849.0440006,
+"半日速報恆指跌250點恆生科技指數跌69點小米集團跌逾3": 1796185855.1602588
 }
 }
