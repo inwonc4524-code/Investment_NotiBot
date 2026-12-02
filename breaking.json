@@ -2380,7 +2380,7 @@
 "rk": "hk",
 "region": "🇭🇰 홍콩",
 "title": "《港股》恒指低開165點 中芯、華虹高開逾2% 美團跌1%",
-"show": "'홍콩 주식' 항셍지수는 165포인트 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)와 화홍은 2% 이상 상승, 메이투안은 1% 하락",
+"show": "'홍콩 주식' 항셍지수는 165포인트 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)와 화홍은 2% 이상 상승, 메이투안은 1% 하락",
 "source": "AAstocks",
 "src_url": "https://www.aastocks.com",
 "sum": "다음날 밤 미국 증시는 좋은 성과를 냈습니다. 트럼프 미국 대통령이 미국 정부의 엔비디아(NVDA.US) 지분 인수 가능성을 비공개로 제기해 AI 테마주 인기가 이어졌다는 후문이다. 필라델피아...",
@@ -3170,6 +3170,32 @@
 "run": "breaking",
 "added": 1796228067,
 "pv": "cd009b1f"
+},
+{
+"key": "watchnvidiaceohuangmakessurpriseappearanceatgtcexpo",
+"keys": [
+"watchnvidiaceohuangmakessurpriseappearanceatgtcexpo",
+"jensenhuangsurprisesaudiencewithappearanceatnvidiasgtcconference",
+"watchhuangmakessurpriseappearanceatnvidiagtc",
+"jensenhuangmakessurpriseappearanceatnvidiaconference",
+"watchhuangmakessurpriseappearanceatnvidiagtceventinwashington"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Watch Nvidia CEO Huang Makes Surprise Appearance at GTC Expo",
+"show": "엔비디아 CEO 황이 GTC Expo에 깜짝 등장하는 모습을 시청하세요",
+"source": "Bloomberg.com",
+"src_url": "https://www.bloomberg.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWJKYmY1eS1MWTYzbDZVTGNXZ3RvbWVpWTlTOEhvUkdqeTJpcE9nU3d4aG1WYjZIaEQ2cV9Gd1d6YWJwOElkdTN2NTF1UkREblVDOFQzV2tsU1pfekdFbjlpX2luMjcxZUxQTlFvbVVfdjFSalNZYVF6eVpHRGZMbHR4ZEE5UlRZeEFldHJsMTk0NGVPUHlFQmQzeDhITU1LX3NPdExLbFFuOVlZdWc?oc=5",
+"url": "https://www.bloomberg.com/news/videos/2026-12-02/nvidia-ceo-huang-makes-surprise-appearance-at-gtc-expo-video",
+"pub": 1796233097.0,
+"time": "12/03 02:38",
+"run": "breaking",
+"added": 1796234640,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -3781,6 +3807,11 @@
 "nvidiasjensenhuangarrivesatgtcplanstospeakatevent": 1796228103.3153095,
 "jensenhuangheadstonvidiasgtcconferenceaftercapitolhillvisit": 1796228103.315311,
 "watchlivejensenhuangattendsnvidiasannualdeveloperconferencefollowingcapitolhillt": 1796228103.3153121,
-"盤中速報memecoin大漲939報0美元": 1796231014.82175
+"盤中速報memecoin大漲939報0美元": 1796231014.82175,
+"watchnvidiaceohuangmakessurpriseappearanceatgtcexpo": 1796234645.9570184,
+"jensenhuangsurprisesaudiencewithappearanceatnvidiasgtcconference": 1796234645.9570215,
+"watchhuangmakessurpriseappearanceatnvidiagtc": 1796234645.9570222,
+"jensenhuangmakessurpriseappearanceatnvidiaconference": 1796234645.9570227,
+"watchhuangmakessurpriseappearanceatnvidiagtceventinwashington": 1796234645.9570231
 }
 }
