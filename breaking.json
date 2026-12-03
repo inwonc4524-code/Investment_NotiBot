@@ -1,73 +1,6 @@
 {
 "items": [
 {
-"key": "nvidiaexpandsnationalsecurityexportcontrolscomplianceprograms",
-"keys": [
-"nvidiaexpandsnationalsecurityexportcontrolscomplianceprograms",
-"nvidiatoexpandnationalsecurityexportcontrolcompliance",
-"nvidiaannouncesexpandednationalsecurityandexportcontrolscomplianceprograms"
-],
-"count": 3,
-"theme": "🚨 미국 속보",
-"rk": "us",
-"region": "🇺🇸 미국",
-"title": "Nvidia Expands National Security, Export Controls Compliance Programs",
-"show": "엔비디아, 국가 안보, 수출 통제 규정 준수 프로그램 확장",
-"source": "WSJ",
-"src_url": "https://www.wsj.com",
-"sum": "",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaG02cnd5X3FDSkZTbXBVME80WldneFRMSnJkOUNuRkc4dnFHUFdsZWpranRCSWptNnRKdzdpeXhZVTJzUERrV2hjcjlJcU1ORGVZSkNEejV5djM3bUJaemFwb0pOZVNkbnU5LVQ2eW01c2RnSlFqR2l0NVd2YjJqRXcwUmhQNVFDZ09SSkgzTlJ3Zm8zN1RwWkJSTHAxems0d1ZlWVNHRGVDUQ?oc=5",
-"url": "https://www.wsj.com/business/nvidia-expands-national-security-export-controls-compliance-programs-36d546e7",
-"pub": 1796049000.0,
-"time": "11/30 23:30",
-"run": "breaking",
-"added": 1796049692,
-"pv": "cd009b1f"
-},
-{
-"key": "속보뉴욕증시기술주강세에상승출발나스닥104",
-"keys": [
-"속보뉴욕증시기술주강세에상승출발나스닥104"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보]뉴욕 증시, 기술주 강세에 상승 출발…나스닥 1.04% ↑",
-"show": "[속보]뉴욕 증시, 기술주 강세에 상승 출발…나스닥 1.04% ↑",
-"source": "뉴시스",
-"src_url": "https://www.newsis.com",
-"sum": "[속보]뉴욕 증시, 기술주 강세에 상승 출발…나스닥 1.04% ↑",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VM0pJQWU3S1hrMkhPT1Q1TEwwN0JlU0hZZjRkODNISTZObEctUFY5a09YeUsxYzBLaHFtX0ZWQUp5cmI4ZWRNdGhXdEdCTGRnUjhMbDFxX1lEYWJ6bktnddIBeEFVX3lxTE1IQW1yX1N4NEFfYnJ2V0tPNnNPUUhWV0hLY0tLNU0xU3JlWDZ1cExuRXMyd3NwR0t2b2xINW1vNVV1VlFiMk9tdy1WdDd2OGZDWkdtVHBwWV9QdzJkMU9nT3RMS0VNRThTV0VuV0VhWUN4aUNqb0Q0aA?oc=5",
-"url": "https://www.newsis.com/view/NISX20261130_0003889655",
-"pub": 1796050086.0,
-"time": "11/30 23:48",
-"run": "breaking",
-"added": 1796050398
-},
-{
-"key": "快訊美股開盤4大指數齊揚費半狂飆逾3台指期夜盤翻黑下殺",
-"keys": [
-"快訊美股開盤4大指數齊揚費半狂飆逾3台指期夜盤翻黑下殺"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "tw",
-"region": "🇹🇼 대만",
-"title": "快訊／美股開盤「4大指數齊揚」！費半狂飆逾3％ 台指期夜盤翻黑下殺",
-"show": "뉴스/미국 \"4대 지수 모두 상승\"으로 주식 개장! 필라델피아 반도체 지수는 3% 이상 급등했고, 대만 지수 선물은 야간 거래에서 하락했습니다.",
-"source": "TVBS新聞",
-"src_url": "https://news.tvbs.com.tw",
-"sum": "대만지수선물은 오늘(30일) 익일거래에서 41,305포인트로 고점을 시가했다가 한때 41,489포인트에 도달했다가 하락세를 보이며 하락세를 보였다. 오후 10시 38분쯤 기준 장중 최저치는 4만906포인트로 97포인트(0.24%) 하락한 현재 4만1153포인트를 기록하고 있다.",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iRTZMYks3dDZDSkRsdUQtQm44YWV3RDdVengtMGZWX0NoMUE5UW5ZVVdmemlIbUxETTY4Q0FiLTg2bGlQV1o1UU1VNGRCNDQ?oc=5",
-"url": "https://news.tvbs.com.tw/money/4058733",
-"pub": 1796049960.0,
-"time": "11/30 23:46",
-"run": "breaking",
-"added": 1796051165,
-"pv": "cd009b1f"
-},
-{
 "key": "appletapsnewspublisherstopowerresponsesfromsiriai",
 "keys": [
 "appletapsnewspublisherstopowerresponsesfromsiriai",
@@ -1636,7 +1569,7 @@
 "rk": "hk",
 "region": "🇭🇰 홍콩",
 "title": "《港股》恒指低開165點 中芯、華虹高開逾2% 美團跌1%",
-"show": "'홍콩 주식' 항셍지수는 165포인트 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)와 화홍은 2% 이상 상승, 메이투안은 1% 하락",
+"show": "'홍콩 주식' 항셍지수는 165포인트 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)와 화홍은 2% 이상 상승, 메이투안은 1% 하락",
 "source": "AAstocks",
 "src_url": "https://www.aastocks.com",
 "sum": "다음날 밤 미국 증시는 좋은 성과를 냈습니다. 트럼프 미국 대통령이 미국 정부의 엔비디아(NVDA.US) 지분 인수 가능성을 비공개로 제기해 AI 테마주 인기가 이어졌다는 후문이다. 필라델피아...",
@@ -3307,20 +3240,56 @@
 "run": "breaking",
 "added": 1796304562,
 "pv": "cd009b1f"
+},
+{
+"key": "ussenatorstogrillnvidiaceojensenhuangoverchinainfirstpublichearing",
+"keys": [
+"ussenatorstogrillnvidiaceojensenhuangoverchinainfirstpublichearing",
+"whattoexpectfromnvidiaceojensenhuangspublicsenatehearing"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "US senators to grill Nvidia CEO Jensen Huang over China in first public hearing",
+"show": "미국 상원의원들은 첫 공청회에서 엔비디아 CEO 젠슨 황을 중국 문제로 비난할 예정이다.",
+"source": "Reuters",
+"src_url": "https://www.reuters.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
+"url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+"pub": 1796309007.0,
+"time": "12/03 23:43",
+"run": "breaking",
+"added": 1796309630,
+"pv": "cd009b1f"
+},
+{
+"key": "속보뉴욕증시엔비디아약세암호기술보안우려에하락출발다우09",
+"keys": [
+"속보뉴욕증시엔비디아약세암호기술보안우려에하락출발다우09"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보]뉴욕증시, 엔비디아 약세·암호 기술 보안 우려에 하락 출발…다우 0.9% ↓",
+"show": "[속보]뉴욕증시, 엔비디아 약세·암호 기술 보안 우려에 하락 출발…다우 0.9% ↓",
+"source": "뉴시스",
+"src_url": "https://www.newsis.com",
+"sum": "[속보]뉴욕증시, 엔비디아 약세·암호 기술 보안 우려에 하락 출발…다우 0.9% ↓",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oeEd6NG9nUHBrVklkaVlvY3FfOW5ob1UtNjdMVmkxdU1TRkZXZVJFQlJsVTk2bzIzbGJlQzRiRGZVTG1pM3FwSEN6UkN3aHgxejlzQ0dSNHBLTDRjaEVMbtIBeEFVX3lxTFBad3YyLUJDUUdKcnMwbUdTdjFiaUEzX1Bka0dOVjVzejdYQXVoMEp6TWNKUUFXTUk3Wk1paGtnejNBZG1JbGZiZVYtMHVhUGVYNE1wTW1pNTE4eXJ1Z29GNTVkQ1Qtb1BiTlQ2Vnh2TW5BWGtUcWlFVw?oc=5",
+"url": "https://www.newsis.com/view/NISX20261203_0003895225",
+"pub": 1796308696.0,
+"time": "12/03 23:38",
+"run": "breaking",
+"added": 1796309637
 }
 ],
 "seen": {
 "本日のサプライズ決算速報12月01日": 1796138562.3271284,
-"nvidiachiefjensenhuangarrivesatuscongressforquestioningoverchinaspyscandal": 1796134165.64847,
-"nvidiasjensenhuangarrivesatuscapitolforquestioning": 1796134165.6484742,
-"nvidiasjensenhuangarrivesatuscapitolforquestioning1": 1796134165.6484752,
-"nvidiaceojensenhuangarrivesoncapitolhilltotestify": 1796135632.515198,
-"readjensenhuangsstatementnvidiaceodidnotbelievealicehuangwasaspy": 1796134912.8906846,
 "nvidiashuangsayshedidnotbelievealicehuangwasachinesespyduringinteractions": 1796137072.5584123,
-"nvidiaceojensenhuangididnotbelievealicehuangwasachineseintelligenceassetorspy": 1796136352.654042,
-"nvidiaceojensenhuangarrivesoncapitolhillforcloseddoorquestioning": 1796136352.6540406,
 "nvidiaceojensenhuangarrivesoncapitolhillunderintensescrutiny": 1796137072.5584118,
-"nvidiasjensenhuangarrivesoncapitolhillforquestioning": 1796135632.515198,
 "nvidiaceojensenhuangsayshedidnotbelievealicehuangwasaspyaheadofhearing": 1796139279.5339062,
 "快訊大樂透頭獎槓龜貳獎開出1注幸運兒抱回178萬": 1796138561.054283,
 "nvidiaceojensenhuangarrivesaheadofcongressionaltestimony": 1796138558.9389007,
@@ -3886,9 +3855,12 @@
 "央行将开展8000亿元买断式逆回购操作": 1796296532.7891157,
 "央行出手8000亿元买断式回购操作来了": 1796296532.7891145,
 "快訊早盤重返42k大關台指期夜盤盤中震盪暫報41299點": 1796303841.766033,
-"nvidiasjensenhuangtotestifyoncapitolhill": 1796306719.838798,
+"nvidiasjensenhuangtotestifyoncapitolhill": 1796306750.3750768,
 "whattoknowaheadofnvidiaceojensenhuangspublictestimonyoncapitolhill": 1796304567.3353012,
-"nvidiashuangisbackoncapitolhillandsenatorshavequestions": 1796306719.8387985,
-"jensenhuangwilltestifypubliclyasthescrutinyofnvidiadeepensoncapitolhill": 1796306719.8387976
+"nvidiashuangisbackoncapitolhillandsenatorshavequestions": 1796306750.375077,
+"jensenhuangwilltestifypubliclyasthescrutinyofnvidiadeepensoncapitolhill": 1796306750.3750765,
+"ussenatorstogrillnvidiaceojensenhuangoverchinainfirstpublichearing": 1796309635.8799102,
+"whattoexpectfromnvidiaceojensenhuangspublicsenatehearing": 1796309635.8799124,
+"속보뉴욕증시엔비디아약세암호기술보안우려에하락출발다우09": 1796309637.3786888
 }
 }
