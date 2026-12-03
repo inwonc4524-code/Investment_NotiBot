@@ -1,6 +1,6 @@
 # 📰 투자 테마별 뉴스
 
-업데이트 12/03 12:16 · 최근 3일
+업데이트 12/03 16:06 · 최근 3일
 
 
 ## 🚨 미국 속보
@@ -22,10 +22,22 @@
 - 🔥3 [젠슨 황이 의회에 직면하면서 엔비디아 GTC가 흐려졌습니다.](https://www.axios.com/2026/11/30/nvidia-gtc-jensen-huang-congress-testimony) — 🇺🇸 미국 · Axios · 12/01 05:52
 - 🔥3 [애플, 뉴스 게시자를 활용하여 Siri AI의 응답 강화](https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/) — 🇺🇸 미국 · Reuters · 12/01 00:38
 - 🔥3 [엔비디아, 국가 안보, 수출 통제 규정 준수 프로그램 확장](https://www.wsj.com/business/nvidia-expands-national-security-export-controls-compliance-programs-36d546e7) — 🇺🇸 미국 · WSJ · 11/30 23:30
-- [속보: AI 수요 강세, 주식시장 변동성 지속될 가능성: BOJ 우에다](https://english.kyodonews.net/articles/-/93007) — 🇺🇸 미국 · Japan Wire by Kyodo News · 11/30 14:06
 
 ## 🌏 해외 속보
 
+- 🔥3 [코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'](https://www.hankyung.com/article/2026120377436) — 🇰🇷 한국 · 한국경제 · 12/03 15:40
+- 🔥4 [국산 AI반도체 검증·해외진출 지원…전남광주 검증센터 문 열어](https://www.asiae.co.kr/article/2026120315334834699) — 🇰🇷 한국 · 아시아경제 · 12/03 15:39
+- 🔥4 [(속보) 원·달러 환율, 4.9원 내린 1321.3원](https://biz.chosun.com/policy/policy_sub/2026/12/03/6QRYQ3ETANCMFD74WUB5A7LIEQ/) — 🇰🇷 한국 · Chosunbiz · 12/03 15:35
+- 🔥2 [(속보)코스닥, 23.93포인트(3.27%) 오른 756.13 마감](https://www.newsis.com/view/NISX20261203_0003894687) — 🇰🇷 한국 · 뉴시스 · 12/03 15:33
+- [(속보)'돌아온 외국인' 덕에 코스피, 6일째 랠리 3%대 급등 5518선](https://www.edaily.co.kr/News/Read?newsId=03608006645674912&mediaCodeNo=257) — 🇰🇷 한국 · 이데일리 · 12/03 15:32
+- [큐브(7112)：(2026년 12월기)2026년 11월도 직영점 월차 매출 속보 2026년 12월 3일(적시 공개) :닛케이 회사 정보 DIGITAL](https://www.nikkei.com/nkd/disclosure/tdnr/20261203591302/) — 🇯🇵 일본 · 日本経済新聞 · 12/03 15:30
+- 🔥3 [젠슨황 "앨리스황, 中우회 반출한다 생각 안해"](https://www.edaily.co.kr/News/Read?newsId=03594886645674912&mediaCodeNo=257) — 🇰🇷 한국 · 이데일리 · 12/03 15:29
+- 🔥3 [대만 주식은 791포인트 상승 마감, TSMC는 NT$5 마감](https://udn.com/news/story/7251/9917966) — 🇹🇼 대만 · UDN · 12/03 15:02
+- [(속보) 李대통령 국가 경제·안보 위협 해킹 맞서 사이버보안 장성 구축](https://biz.sbs.co.kr/article_hub/20000350625?division=NAVER) — 🇰🇷 한국 · SBS Biz · 12/03 14:30
+- 🔥3 [JP모간운용 "韓 반도체 초고수익 정상화…달러-원, 장기적으로 1,000원"](https://news.einfomax.co.kr/news/articleView.html?idxno=4447901) — 🇰🇷 한국 · 연합인포맥스 · 12/03 14:13
+- 🔥3 [SK, 반도체·AI·에너지에 조직 역량 집중…신규 임원 112명](https://zdnet.co.kr/view/?no=20261203134532) — 🇰🇷 한국 · 지디넷코리아 · 12/03 13:45
+- 🔥4 [SK스퀘어, AI·반도체 투자 중심 조직개편…SK하이닉스와 인력 교류](https://www.etnews.com/20261203000254) — 🇰🇷 한국 · 전자신문 · 12/03 13:45
+- 🔥2 ['반나절 익스프레스' 항셍 지수는 반나절 190포인트 하락한 22,472포인트로 마감했다. 항셍테크지수는 반나절 24포인트 하락한 3,515포인트로 마감했다. 강팡바이오텍 8% 이상 상승](https://www.aastocks.com/tc/stocks/news/aafn-news/NOW.1557850/2) — 🇭🇰 홍콩 · AAstocks · 12/03 13:12
 - [장중 플래시 보고서 - 화학 산업 주식은 2.04% 상승하여 총 거래액이 7억 9백만 달러로 강세를 보였습니다.](https://news.cnyes.com/news/id/6678971) — 🇹🇼 대만 · 鉅亨網 · 12/03 11:04
 - 🔥3 [코스피, 6거래일째 상승…2%대 상승으로 5400선 돌파 (fn오전시황)](https://www.fnnews.com/news/202612031059137671) — 🇰🇷 한국 · 파이낸셜뉴스 · 12/03 11:04
 - 🔥3 [항셍 지수 동향 | 홍콩 주식은 29포인트 상승했고 니오는 다시 2% 이상 하락했습니다.](https://m.hkej.com/landing/mobarticle2/id/4582483/%E6%81%92%E6%8C%87%E8%B5%B0%E5%8B%A2%E4%B8%A8%E6%B8%AF%E8%82%A1%E9%AB%98%E9%96%8B29%E9%BB%9E%20%E8%94%9A%E4%BE%86%E5%86%8D%E8%B7%8C%E9%80%BE2-) — 🇭🇰 홍콩 · 信報網站 · 12/03 10:38
@@ -72,7 +84,7 @@
 - 🔥4 [곽동신 한미반도체 회장, 자사주 100억 추가 매수](https://www.asiae.co.kr/article/2026120211533953851) — 🇰🇷 한국 · 아시아경제 · 12/02 11:53
 - 🔥3 [닛케이 평균 전당 연일 상승 1001엔고의 6만1357엔](https://www.nikkei.com/article/DGXZQOFL021LR0S6A201C2000000/) — 🇯🇵 일본 · 日本経済新聞 · 12/02 11:38
 - 🔥3 [불확실성 커진 반도체 시장…삼성전자·SK하이닉스, 탄력적 설비투자로 '방어막'](https://www.newsis.com/view/NISX20261202_0003892140) — 🇰🇷 한국 · 뉴시스 · 12/02 11:03
-- 🔥3 ['홍콩 주식' 항셍지수는 165포인트 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)와 화홍은 2% 이상 상승, 메이투안은 1% 하락](https://www.aastocks.com/tc/usq/quote/stock-news-content.aspx?symbol=BABA&id=NOW.1557552&source=AAFN) — 🇭🇰 홍콩 · AAstocks · 12/02 10:44
+- 🔥3 ['홍콩 주식' 항셍지수는 165포인트 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)와 화홍은 2% 이상 상승, 메이투안은 1% 하락](https://www.aastocks.com/tc/usq/quote/stock-news-content.aspx?symbol=BABA&id=NOW.1557552&source=AAFN) — 🇭🇰 홍콩 · AAstocks · 12/02 10:44
 - [항셍지수는 165포인트 하락 마감했다. 인터넷주와 금주가 저평가됐다. 반도체주가 강세를 보였다. 화홍홍 2.08% 상승하며 블루칩 1위 (09:25) - 20261202 - 실시간 금융뉴스](https://finance.mingpao.com/fin/instantf/20261202/1796175568913/%E6%81%92%E6%8C%87%E4%BD%8E%E9%96%8B165%E9%BB%9E-%E7%A7%91%E7%B6%B2%E8%82%A1-%E9%BB%83%E9%87%91%E8%82%A1%E6%8D%B1%E6%B2%BD-%E6%99%B6%E7%89%87%E8%82%A1%E5%BC%B7%E5%8B%A2-%E8%8F%AF%E8%99%B9%E5%AE%8F%E5%8A%9B%E5%8D%872-08-%E5%86%A0%E8%97%8D%E7%B1%8C) — 🇭🇰 홍콩 · 明報財經網 · 12/02 10:42
 - 🔥3 [엔달러 환율 160엔대 후반으로 상승…日당국 "필요시 단호 조치"](https://www.yna.co.kr/view/AKR20261202077000073) — 🇰🇷 한국 · 연합뉴스 · 12/02 10:37
 - [장중 요약 보고서 - Yaohua (2367) 주가가 상한가에 도달했습니다. 상한가는 NT$45.35이고 25,503계약이 거래되었습니다.](https://news.cnyes.com/news/id/6677816) — 🇹🇼 대만 · 鉅亨網 · 12/02 10:17
@@ -140,41 +152,33 @@
 - 🔥3 [증시 강세에 환율 1,320원대 하락…원·엔 19년만 최저 경신](https://news.sbs.co.kr/news/endPage.do?news_id=N1008870436) — 🇰🇷 한국 · SBS 뉴스 · 11/30 16:26
 - 🔥3 [3개의 주요 기관 투자자가 대만 주식을 NT$528억 8100만 더 많이 매입했습니다.](https://money.udn.com/money/story/5612/9910973?from=edn_related_storybottom) — 🇹🇼 대만 · 經濟日報 · 11/30 16:13
 - 🔥3 [김민석, 소부장 기업 찾아 "반도체 성과 공유·확산 고민"](https://www.yna.co.kr/view/AKR20261130135800001) — 🇰🇷 한국 · 연합뉴스 · 11/30 16:12
-- 🔥3 [(속보)원·달러 환율, 13.1원 내린 1324.8원 마감](https://www.newsis.com/view/NISX20261130_0003889167) — 🇰🇷 한국 · 뉴시스 · 11/30 15:44
-- [(속보) 코스피·코스닥, 증권시장안정 펀드 납입 소식에 급등 마감](https://www.ytn.co.kr/_cs/_ln_0102_202611301542157372_005.html) — 🇰🇷 한국 · YTN · 11/30 15:42
-- 🔥3 [닛케이 평균 종가 3일 연일 상승 1359엔고의 6만 70엔](https://www.nikkei.com/article/DGXZQOFL3008R0Q6A131C2000000/) — 🇯🇵 일본 · 日本経済新聞 · 11/30 15:40
-- 🔥3 [(대구) 대구시, 지역 반도체 기업 기술개발 연합 창립](https://m.ytn.co.kr/news_view.php?key=202611301535458404&s_mcd=0115) — 🇰🇷 한국 · YTN · 11/30 15:35
-- 🔥3 [한국은행·부산근현대역사관, '해시계, 바다와 도시를 잇다' 공동기획전](https://www.fnnews.com/news/202611301500473092) — 🇰🇷 한국 · 파이낸셜뉴스 · 11/30 15:10
-- 🔥3 [대만증시는 1,811.47포인트 상승한 41,119.55포인트에 마감했다. TSMC는 4.58% 상승한 NT$2,280에 마감 | AI 인간-기계 협업 | 증권](https://money.udn.com/money/story/12509/9910755?from=edn_newest_index) — 🇹🇼 대만 · 經濟日報 · 11/30 14:56
-- ['반나절 익스프레스' 항셍지수는 반나절 175포인트 상승한 22,870포인트로 마감했다. 항셍테크지수는 반나절 27포인트 상승한 3,665포인트로 마감했다. 샤오미그룹은 4% 이상 하락했다. 핑안(Ping An)은 4% 이상 상승했습니다.](https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1557160/latest-news/AAFN) — 🇭🇰 홍콩 · AAstocks · 11/30 13:12
-- 🔥2 [홍콩달러 제시금리 전반적으로 상승, 1개월 HIBOR 11개월 최고치 기록(11:18) - 20261130 - 실시간 금융뉴스](https://finance.mingpao.com/fin/instantf/20261130/1796008911224/%E6%B8%AF%E5%85%83%E6%8B%86%E6%81%AF%E5%85%A8%E7%B7%9A%E5%90%91%E4%B8%8A-1%E5%80%8B%E6%9C%88hibor%E8%A6%8B11%E5%80%8B%E6%9C%88%E9%AB%98) — 🇭🇰 홍콩 · 明報財經網 · 11/30 12:24
-- 🔥7 [(속보) 코스피 4%대 급등…매수 사이드카 발동](https://www.mk.co.kr/news/stock/12221563) — 🇰🇷 한국 · 매일경제 · 11/30 12:23
-- 🔥9 [한은, 녹색금융협의체 NGFS 부의장직 수임](https://www.dailian.co.kr/news/view/1721062/%ED%95%9C%EC%9D%80-%EB%85%B9%EC%83%89%EA%B8%88%EC%9C%B5%ED%98%91%EC%9D%98%EC%B2%B4-NGFS-%EB%B6%80%EC%9D%98%EC%9E%A5%EC%A7%81-2026) — 🇰🇷 한국 · 데일리안 · 11/30 12:03
-- 🔥3 [한은 “AI 호황에도 국내 산업·고용 파급효과 제한적”](https://news.kbs.co.kr/news/view.do?ncd=8725998) — 🇰🇷 한국 · KBS 뉴스 · 11/30 12:01
-- 🔥3 [AI 수출 4배 늘었는데 일자리는 20% 증가에 그쳐](https://www.edaily.co.kr/News/Read?newsId=02351766645650968&mediaCodeNo=257) — 🇰🇷 한국 · 이데일리 · 11/30 12:00
 
 ## 🇺🇸 미국 S&P500
 
 보유: TIGER 미국S&P500
 
+- 🔥8 [“中 우회 반출” 시인한 젠슨 황…나스닥 하락 (뉴욕증시)](https://www.mk.co.kr/news/world/12224740) — 🇰🇷 한국 · 매일경제 · 12/03 09:17
+- 🔥5 [AI 테마 주식 하락, 미국 주식 혼조 마감 | 글로벌 금융 | 글로벌](https://udn.com/news/story/6811/9916891) — 🇹🇼 대만 · UDN · 12/03 07:03
 - 🔥5 [월스트리트는 엇갈린 결말을 맞이했습니다. 엔비디아, 나스닥에 무게를 싣다](https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/) — 🇺🇸 미국 · Reuters · 12/03 06:18
-- 🔥4 [AI 테마 주식 하락, 미국 주식 혼조 마감 | 글로벌 금융 | 글로벌](https://udn.com/news/story/6811/9916891) — 🇹🇼 대만 · UDN · 12/03 07:03
-- 🔥3 [VIX 패닉 지수가 역사상 보기 드문 급락을 경험했습니다! 미국 증시는 계속해서 상승할 것으로 예상되는가?](https://ec.ltn.com.tw/article/breakingnews/5661461) — 🇹🇼 대만 · 自由財經 · 12/03 11:00 🆕
+- 🔥4 [기술주는 미국 증시가 마감된 후 일반적으로 하락했으며 세일즈포스는 9.7%, 서비스나우는 1.5% 하락했습니다.](https://news.cnyes.com/news/id/6678785) — 🇹🇼 대만 · 鉅亨網 · 12/03 08:02
+- 🔥4 [월스트리트의 대부분은 상승했지만 엔비디아의 하락은 미국 증시를 혼합 상태로 유지하는 데 도움이 됩니다.](https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c) — 🇺🇸 미국 · AP News · 12/02 22:55
+- 🔥3 [VIX 패닉 지수가 역사상 보기 드문 급락을 경험했습니다! 미국 증시는 계속해서 상승할 것으로 예상되는가?](https://ec.ltn.com.tw/article/breakingnews/5661461) — 🇹🇼 대만 · 自由財經 · 12/03 11:00
+- 🔥3 [미국 증시 마감/엔비디아 3% 하락, 나스닥 3연속 상승 마감, 의료주가 다우존스 322포인트 상승을 뒷받침](https://news.cnyes.com/news/id/6678805) — 🇹🇼 대만 · 鉅亨網 · 12/03 07:31
 - 🔥3 [미국 증시｜전일 다우지수는 약 400포인트 상승한 반면 나스닥지수는 200포인트 이상 하락했다.](https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417546/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%87%E6%9C%80%E6%96%B0%E7%B4%84%E5%8D%87400%E9%BB%9E-%E7%B4%8D%E6%8C%87%E6%97%A9%E6%AE%B5%E6%9B%BE%E8%B7%8C%E9%80%BE200%E9%BB%9E) — 🇭🇰 홍콩 · 香港01 · 12/03 06:04
 - 🔥3 [AI 주식 약세 반등, 미국 주식 S&P500 및 나스닥 하락세 | 글로벌 금융 | 글로벌](https://udn.com/news/story/6811/9916626) — 🇹🇼 대만 · UDN · 12/03 00:52
-- 🔥3 [월스트리트의 대부분은 상승했지만 엔비디아의 하락은 미국 증시를 혼합 상태로 유지하는 데 도움이 됩니다.](https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c) — 🇺🇸 미국 · AP News · 12/02 22:55
-- 🔥3 [월스트리트와 재계 지도자들은 버핏을 애도한다: '우리는 전설을 잃었다'](https://m.cnyes.com/news/id/6677871) — 🇹🇼 대만 · 鉅亨網 · 12/02 11:05
-- 🔥2 [미국 증시 움직임 한눈에…씽크풀, AI 투자정보 고도화](https://www.edaily.co.kr/News/Read?newsId=02774886645674912&mediaCodeNo=257) — 🇰🇷 한국 · 이데일리 · 12/03 11:30 🆕
-- 🔥2 [엔비디아 칩은 ASEAN 4개국에서 판매가 금지되었습니다. 월스트리트는 잠재적인 "해외 수익 노출"을 추정합니다. 수치는 충격적이다](https://ec.ltn.com.tw/article/breakingnews/5661370) — 🇹🇼 대만 · 自由財經 · 12/03 11:03 🆕
-- 🔥2 [미국 증시는 연말 추세에서 벗어날 것인가? Castle Securities는 3자간 매수가 이어질 것이라고 낙관하고 있으며 모두 역사상 10번째로 매수를 마감했습니다.](https://money.udn.com/money/story/123398/9916996) — 🇹🇼 대만 · 經濟日報 · 12/03 09:19 🆕
+- 🔥3 [클레드, 결산을 받고 시간외로 9%안=미국 개별 종목](https://s.kabutan.jp/news/n202612021237/) — 🇯🇵 일본 · 株探 · 12/02 22:49
+- 🔥2 [미국 증시가 요동치고 일부 강세 주식이 등장했습니다! 생명공학과 차이나넷콤(China Netcom)은 이러한 추세를 거스르고 5대 하이라이트로 떠올랐습니다.](https://wantrich.chinatimes.com/news/20261203900129-420201) — 🇹🇼 대만 · 旺得富理財網 · 12/03 13:02 🆕
+- 🔥2 [미국 증시 움직임 한눈에…씽크풀, AI 투자정보 고도화](https://www.edaily.co.kr/News/Read?newsId=02774886645674912&mediaCodeNo=257) — 🇰🇷 한국 · 이데일리 · 12/03 11:30
+- 🔥2 [엔비디아 칩은 ASEAN 4개국에서 판매가 금지되었습니다. 월스트리트는 잠재적인 "해외 수익 노출"을 추정합니다. 수치는 충격적이다](https://ec.ltn.com.tw/article/breakingnews/5661370) — 🇹🇼 대만 · 自由財經 · 12/03 11:03
+- 🔥2 [미국 증시는 연말 추세에서 벗어날 것인가? Castle Securities는 3자간 매수가 이어질 것이라고 낙관하고 있으며 모두 역사상 10번째로 매수를 마감했습니다.](https://money.udn.com/money/story/123398/9916996) — 🇹🇼 대만 · 經濟日報 · 12/03 09:19
 - 🔥2 ['미국 주식' 엔비디아와 인텔이 AI 주식과 필라델피아 반도체 지수에 압력을 가했다. 생명공학 주식이 호황을 누리고 있습니다 - 뉴스 콘텐츠 - 펀드](https://www.moneydj.com/funddj/ya/yp050000.djhtm?a=5A676D6F-A17F-4C9C-9AF2-C226E2F379ED) — 🇹🇼 대만 · MoneyDJ · 12/03 08:44
-- 🔥2 [기술주는 미국 증시가 마감된 후 일반적으로 하락했으며 세일즈포스는 9.7%, 서비스나우는 1.5% 하락했습니다.](https://news.cnyes.com/news/id/6678785) — 🇹🇼 대만 · 鉅亨網 · 12/03 08:02
 - 🔥2 [미국 주식 | AI 주식은 매도 압력을 받고 있으며, 나스닥 필라델피아 반도체 지수는 하락했고, 엔비디아는 3% 하락했으며, 다우존스는 추세를 거스르고 7연속 하락세를 기록했습니다.](https://www.ctee.com.tw/news/20261203700446-430702) — 🇹🇼 대만 · 工商時報 · 12/03 07:36
-- 🔥2 [미국 증시 마감/엔비디아 3% 하락, 나스닥 3연속 상승 마감, 의료주가 다우존스 322포인트 상승을 뒷받침](https://news.cnyes.com/news/id/6678805) — 🇹🇼 대만 · 鉅亨網 · 12/03 07:31
+- 🔥2 [칩 상승세 중단으로 아시아 증시 상승세: 시장 요약](https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates) — 🌍 세계 · Bloomberg.com · 12/03 07:03
 - 🔥2 [반도체→헬스케어 '순환매'…S&P·나스닥 4일만에 하락(월스트리트in)](https://www.edaily.co.kr/News/Read?newsId=01548166645674912&mediaCodeNo=257) — 🇰🇷 한국 · 이데일리 · 12/03 06:56
 - 🔥2 [나스닥 100은 마벨 Miss 이후 압력을 받아 칩으로 미끄러졌습니다.](https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss) — 🇺🇸 미국 · Bloomberg.com · 12/03 06:24
 - 🔥2 [주요 은행 보고서 | 노무라는 크리스마스를 앞두고 미국 증시가 상승할 것으로 예상하고 있으며, 변동성 펀드의 잠재적 매수액은 한 달 만에 474억 달러에 달할 것이라고 예상했습니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419039/%E5%A4%A7%E8%A1%8C%E5%A0%B1%E5%91%8A+%7C+%E9%87%8E%E6%9D%91%E6%96%99%E7%BE%8E%E8%82%A1%E8%BF%8E%E8%81%96%E8%AA%95%E5%8D%87%E6%B5%AA%EF%BC%8C%E6%B3%A2%E5%8B%95%E7%8E%87%E5%9F%BA%E9%87%91%E4%B8%80%E5%80%8B%E6%9C%88%E6%BD%9B%E5%9C%A8%E8%B2%B7%E7%9B%A4%E9%81%94474%E5%84%84%E7%BE%8E%E5%85%83) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 05:44
 - 🔥2 [(美특징주)로켓컴퍼니즈, S&P500지수 편입 기대감에 상승](https://www.edaily.co.kr/News/Read?newsId=01121766645674912&mediaCodeNo=257) — 🇰🇷 한국 · 이데일리 · 12/03 02:10
+- 🔥2 [미국 증시 동향 | Astera Labs는 12% 이상 하락했으며 관련 신탁 3곳은 약 7,740만 달러에 달하는 보유 지분을 줄일 계획입니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418991/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+Astera+Labs%E8%B7%8C%E9%80%BE12%25%EF%BC%8C%E4%B8%89%E9%97%9C%E9%80%A3%E4%BF%A1%E8%A8%97%E6%93%AC%E6%B8%9B%E6%8C%81%E6%B6%89%E7%B4%847740%E8%90%AC%E7%BE%8E%E5%85%83) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 01:14 🆕
 - 🔥2 [미국 주식 나스닥은 0.4% 하락세를 기록했고, 반도체주는 전반적으로 하락했으며, 샌디스크는 5% 이상 하락했습니다.](https://www.jiemian.com/article/15402130.html) — 🇨🇳 중국 · Jiemian.com · 12/02 23:37
 - 🔥2 [젠슨 황의 의회 청문회, 미국 증시가 엇갈리고 대만 주식은 밤새 거래에서 변동할 것으로 예상됨 | 선물시장 | 선물](https://money.udn.com/money/story/11112/9916473) — 🇹🇼 대만 · 經濟日報 · 12/02 22:04
 - 🔥2 [슈뢰더는 내년에도 글로벌 경제 성장이 회복세를 유지할 것으로 예상하며 미국 주식에 대해 낙관적입니다. 미국 선거 추적 - 특집](https://m.hkej.com/featuresmob/article/%E7%BE%8E%E5%9C%8B%E5%A4%A7%E9%81%B8%E9%81%B8%E6%83%85%E8%BF%BD%E8%B9%A4/883014644/%E6%96%BD%E7%BE%85%E5%BE%B7%E6%96%99%E6%98%8E%E5%B9%B4%E7%92%B0%E7%90%83%E7%B6%93%E6%BF%9F%E5%A2%9E%E9%95%B7%E4%BF%9D%E6%8C%81%E9%9F%8C%E6%80%A7+%E7%9D%87%E5%A5%BD%E7%BE%8E%E8%82%A1) — 🇭🇰 홍콩 · 信報網站 · 12/02 20:25
@@ -182,52 +186,58 @@
 - 🔥2 [미국 AI 및 반도체주는 시장이 열리기 전에 하락했습니다. 루멘텀은 거의 8% 하락했고, 샌디스크는 6% 이상 하락했으며, 3중 반도체 ETF는 10% 하락했으며, 비트코인은 60,000달러 미만으로 하락했습니다.](https://www.21jingji.com/article/20261202/herald/09ebf36f7bbd7608260dbf2844b6a944.html) — 🇨🇳 중국 · 21财经 · 12/02 19:22
 - 🔥2 [미국 증시는 한때 미친듯이 급등했다. Hu Caiping은 주식의 신 버핏을 애도했습니다. 오직 그와 함께만이 우리는 가장 강해질 수 있습니다.](https://stock.ltn.com.tw/article/y1nrmzf1gvhj) — 🇹🇼 대만 · 自由時報 · 12/02 16:50
 - 🔥2 [월스트리트 기술주와 AI주가 반등을 주도했고 일본 주식은 오늘 상승세로 마감했습니다 | 글로벌 금융 | 글로벌](https://udn.com/news/story/6811/9915749) — 🇹🇼 대만 · UDN · 12/02 16:05
-- 🔥2 [“연준 금리 0.5%p 인상? 과도한 걱정” KIC, 런던서 글로벌 채권시장 점검](https://www.edaily.co.kr/News/Read?newsId=03480086645674584&mediaCodeNo=257) — 🇰🇷 한국 · 이데일리 · 12/02 15:25
-- 🔥2 [NYSE와 나스닥, 새로운 전장은 '토큰화 주식' | The 월스트리트저널 출발](https://diamond.jp/articles/-/404846) — 🇯🇵 일본 · ダイヤモンド・オンライン · 12/02 15:21
-- 🔥2 [기술주가 하락하면서 매수 포인트가 생겼습니다. 블랙록은 다시 미국 주식에 대해 낙관적입니다.](https://www.ctee.com.tw/news/20261202701189-430702) — 🇹🇼 대만 · 工商時報 · 12/02 13:06
-- 🔥2 [대만 증시는 상승세를 보이며 1,600포인트 이상 변동했습니다. 법인: 미국 증시는 계속 상승했고, 대만 주식은 다시 인기를 얻었으며 반등이 계속되었습니다.](https://money.udn.com/money/story/5607/9915124) — 🇹🇼 대만 · 經濟日報 · 12/02 12:37
-- 🔥2 [매파적인 연방준비제도(연준) 베팅으로 달러가 상승하는 동안 아시아 주식은 반등했습니다.](https://www.straitstimes.com/business/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets) — 🇸🇬 싱가포르 · The Straits Times · 12/02 12:26
 - 🔥2 ["미국 주식" 뉴스: 젠슨 황은 황 Le가 공동 스파이라고 믿지 않으며 하원은 BAAJA를 통과하고 트럼프의 서명을 기다리고 있습니다.](https://wantrich.chinatimes.com/news/20261202900115-420201) — 🇹🇼 대만 · 旺得富理財網 · 12/02 12:03
-- 🔥2 ["미국 주식" 포커스 주식: 스페이스X의 미국 스펙트럼 인수 차단, 아마존은 새로운 AI 모델 Ergo 출시](https://www.ctee.com.tw/news/20261202701094-430701) — 🇹🇼 대만 · 工商時報 · 12/02 12:02
 - 🔥2 ["미국 주식" 분석: 필라델피아 반도체 지수(필라델피아 반도체 지수)는 3회 연속 적자를 기록했지만 투자자들은 여전히 기술주를 보유할 의향이 있습니다.](https://wantrich.chinatimes.com/news/20261202900111-420201) — 🇹🇼 대만 · 旺得富理財網 · 12/02 11:43
-- 🔥2 ['국제 산업'라오 황은 엔비디아와 화해하고 있습니까? 월스트리트 거물: AI는 많은 어려움에 직면해 있습니다.](https://wantrich.chinatimes.com/news/20261202900102-420201) — 🇹🇼 대만 · 旺得富理財網 · 12/02 11:28
-- 🔥2 [워런 버핏이 아내에게 남긴 유언…"현금 90%, S&P500 펀드에 넣어라"](https://www.news1.kr/world/general-world/6372876) — 🇰🇷 한국 · 뉴스1 · 12/02 09:14
-- 🔥2 [1일 미국 시장 다이제스트: 미국 증시는 연일 상승, AI·반도체주 매입 계속](https://kabutan.jp/news/marketnews/?b=n202612020131) — 🇯🇵 일본 · 株探 · 12/02 07:57
-- [씨티 "내년 S&P500지수 8300 간다…반도체주 추가 상승 여력"](https://www.news1.kr/world/international-economy/6374819) — 🇰🇷 한국 · 뉴스1 · 12/03 11:53 🆕
-- [씨티그룹은 연준이 지속적으로 금리를 인상할 것으로 기대하고 있습니다! 11월 미국 민간 부문 일자리 창출은 예상보다 낮았지만 JOLTS 일자리 창출은 2년여 만에 최고치를 기록했습니다.](https://news.cnyes.com/news/id/6679022) — 🇹🇼 대만 · 鉅亨網 · 12/03 11:50 🆕
-- ["미국 주식" 분석: 의회는 젠슨 황의 연설 부문에 불만을 품고 계속 순환할 것입니다.](https://wantrich.chinatimes.com/news/20261203900099-420201) — 🇹🇼 대만 · 旺得富理財網 · 12/03 11:36 🆕
-- [도전! 미국 주식 빅 테크뿐만 아니라 자본 시장의 대리거](https://www.nikkei.com/live/event/EVT261119004) — 🇯🇵 일본 · 日本経済新聞 · 12/03 11:34 🆕
-- [연준의 매파는 금을 억제할 것으로 예상되며, 금 가격은 더 하락할 수도 있습니다 - 뉴스 내용 - Funds](https://www.moneydj.com/funddj/ya/yp050000.djhtm?a={3906CEA7-2FDD-403B-919B-FC7EE3EDEC7E}) — 🇹🇼 대만 · MoneyDJ · 12/03 11:25 🆕
-- [JP모건 "내년에도 인플레 충격 지속…연준 금리정책 딜레마"](https://news.einfomax.co.kr/news/articleView.html?idxno=4447838) — 🇰🇷 한국 · 연합인포맥스 · 12/03 10:46 🆕
-- [아시아 주식은 소폭 상승, 원유 상승: 시장 마무리](https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/stocks-asia-post-modest-gains-oil-advances) — 🇸🇬 싱가포르 · The Business Times · 12/03 10:42 🆕
-- [국채금리 5%·유가 상승에도 뉴욕증시 괜찮네…"성장 기대"](https://www.mt.co.kr/world/2026/12/03/2026120309453199125) — 🇰🇷 한국 · 머니투데이 · 12/03 10:41 🆕
-- [씨티그룹, S&P500 지수 내년 말까지 12% 상승해 8,300까지 예상](https://www.bloomberg.com/news/articles/2026-12-03/citigroup-says-s-p-500-to-climb-12-by-end-of-next-year-to-8-300) — 🇺🇸 미국 · Bloomberg.com · 12/03 09:45 🆕
-- [9부: "인공 지능 + 도시 거버넌스" 시범 도시 건설을 수행합니다. 미국 증시 다우존스산업평균지수 7년 연속 상승 | 시장 전 정보](https://www.21jingji.com/article/20261203/herald/3fbe246c9797d3dee3687654f8284865.html) — 🇨🇳 중국 · 21财经 · 12/03 09:38 🆕
-- [美 연준, 금리 올리고 돈 푸나…국채 매입 재개설에 암호화폐 촉각](https://www.digitaltoday.co.kr/news/articleView.html?idxno=720205) — 🇰🇷 한국 · 디지털투데이 · 12/03 09:32 🆕
-- [“中 우회 반출” 시인한 젠슨 황…나스닥 하락 (뉴욕증시)](https://www.mk.co.kr/news/world/12224740) — 🇰🇷 한국 · 매일경제 · 12/03 09:17 🆕
+- [(미국 ETF 히든 챔피언) (96) '다우의 개' S&P500 확장판 SDOG](https://www.newspim.com/news/view/20261203001126) — 🇰🇷 한국 · 뉴스핌 · 12/03 15:56 🆕
+- [아시아 주식은 기술 부양을 얻었지만 이익은 약해 보입니다.](https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85) — 🇺🇸 미국 · WSJ · 12/03 15:15 🆕
+- [Xiaomo: '파워온' AI 데이터 센터가 점진적으로 구현되고 있으며 미국 주식 IPP 부문은 감정적 측면에서 계약 측면으로 이동했습니다.](https://www.aastocks.com/tc/usq/news/comment.aspx?source=GLH&id=GLH2792185L&catg=1) — 🇭🇰 홍콩 · AAstocks · 12/03 15:08 🆕
+- [미국의 실질금리는 0에 가깝습니다! 분석가들은 경고: 시장은 연준의 후속 긴축 여지를 과소평가하고 있으며 AI 강세장은 할인 압력에 직면해 있습니다.](https://news.cnyes.com/news/id/6678882) — 🇹🇼 대만 · 鉅亨網 · 12/03 14:20 🆕
+- [미 재무부는 내년에 1조 달러가 넘는 단기채를 발행할 것으로 예상되고, 월스트리트는 공급 과잉으로 자금조달 비용이 늘어날 것이라고 경고했다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419095/%E7%BE%8E%E8%B2%A1%E6%94%BF%E9%83%A8%E6%98%8E%E5%B9%B4%E6%96%99%E7%99%BC%E9%80%BE%E8%90%AC%E5%84%84%E7%9F%AD%E5%82%B5%EF%BC%8C%E8%8F%AF%E7%88%BE%E8%A1%97%E8%AD%A6%E5%91%8A%E4%BE%9B%E9%81%8E%E6%96%BC%E6%B1%82%E6%8E%A8%E9%AB%98%E8%9E%8D%E8%B3%87%E6%88%90%E6%9C%AC) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 13:55 🆕
+- [월가 "美 증시 12월 반등·내년 12% 상승"…S&P 8300 전망](https://www.mt.co.kr/world/2026/12/03/2026120311080599473) — 🇰🇷 한국 · 머니투데이 · 12/03 13:38 🆕
+- [블랙록 2027 투자 전망》미국 주식, AI 적용으로 수혜를 입을 유럽 금융주 및 신흥 시장 주식에 대한 투자 기회에 대해 낙관 - 재무 관리](https://www.ctee.com.tw/news/20261203701102-430402) — 🇹🇼 대만 · 工商時報 · 12/03 13:36 🆕
+- [SaaS 중단에 대한 월스트리트의 우려로 AI 소프트웨어 주식은 심각한 위기에 처해 있습니다.](https://www.21jingji.com/article/20261203/herald/28220b9f9a6663901104132ae4fbe5f0.html) — 🇨🇳 중국 · 21财经 · 12/03 13:33 🆕
+- [미국 증시 동향 | 메모리 대역폭에 병목 현상 발생, 테슬라가 AI4.5 자동차 칩 프로젝트 포기한 것으로 알려짐](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419096/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+%E8%A8%98%E6%86%B6%E9%AB%94%E9%A0%BB%E5%AF%AC%E9%81%87%E6%A8%BD%E9%A0%B8%EF%BC%8C%E7%89%B9%E6%96%AF%E6%8B%89%E6%93%9A%E5%A0%B1%E6%94%BE%E6%A3%84AI4.5%E8%BB%8A%E8%BC%89%E6%99%B6%E7%89%87%E9%A0%85%E7%9B%AE) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 13:06 🆕
+- [글로벌 자본은 어디로 흘러가나요? 미국 증시는 일주일 만에 233억 달러를 유치해 세계 1위에 올랐다.](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kRnhCNnJZVmdEbWlJSHhUOWRGS1Z3TlV1Yi1hbFhQNWpYME5yQ1FJT3BGOEVXX3lTQlJzbUJYbUZjengtQXk0NTN2R2l3dzdx0gFWQVVfeXFMT1ozVlJWNW0xOEVQUUdxTWlfaW02Y0ZoeXlEc1pJSkw3QlBJNW9Yd1BacXRrNC1KdmxacDFuUF8zc0g5SDJUOGIwYUw2RlRReEJSRHVGTFE?oc=5) — 🇹🇼 대만 · UDN · 12/03 12:45 🆕
+- [씨티 "내년 S&P500지수 8300 간다…반도체주 추가 상승 여력"](https://www.news1.kr/world/international-economy/6374819) — 🇰🇷 한국 · 뉴스1 · 12/03 11:53
+- [씨티그룹은 연준이 지속적으로 금리를 인상할 것으로 기대하고 있습니다! 11월 미국 민간 부문 일자리 창출은 예상보다 낮았지만 JOLTS 일자리 창출은 2년여 만에 최고치를 기록했습니다.](https://news.cnyes.com/news/id/6679022) — 🇹🇼 대만 · 鉅亨網 · 12/03 11:50
+- ["미국 주식" 분석: 의회는 젠슨 황의 연설 부문에 불만을 품고 계속 순환할 것입니다.](https://wantrich.chinatimes.com/news/20261203900099-420201) — 🇹🇼 대만 · 旺得富理財網 · 12/03 11:36
+- [도전! 미국 주식 빅 테크뿐만 아니라 자본 시장의 대리거](https://www.nikkei.com/live/event/EVT261119004) — 🇯🇵 일본 · 日本経済新聞 · 12/03 11:34
+- [연준의 매파는 금을 억제할 것으로 예상되며, 금 가격은 더 하락할 수도 있습니다 - 뉴스 내용 - Funds](https://www.moneydj.com/funddj/ya/yp050000.djhtm?a={3906CEA7-2FDD-403B-919B-FC7EE3EDEC7E}) — 🇹🇼 대만 · MoneyDJ · 12/03 11:25
+- [11월 미국 주식의 급격한 하락은 연말의 강세로 바뀌었습니다! Castle Securities: 체계적인 매도 압력이 반전되고 개인 투자자와 기업 매수가 준비되었습니다.](https://m.cnyes.com/news/id/6678896) — 🇹🇼 대만 · 鉅亨網 · 12/03 11:00 🆕
+- [JP모건 "내년에도 인플레 충격 지속…연준 금리정책 딜레마"](https://news.einfomax.co.kr/news/articleView.html?idxno=4447838) — 🇰🇷 한국 · 연합인포맥스 · 12/03 10:46
+- [주가는 6일 만에 상승했지만 엔비디아와 연준은 분위기를 우려하고 있습니다.](https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/) — 🇺🇸 미국 · Reuters · 12/03 10:44 🆕
+- [아시아 주식은 소폭 상승, 원유 상승: 시장 마무리](https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/stocks-asia-post-modest-gains-oil-advances) — 🇸🇬 싱가포르 · The Business Times · 12/03 10:42
+- [국채금리 5%·유가 상승에도 뉴욕증시 괜찮네…"성장 기대"](https://www.mt.co.kr/world/2026/12/03/2026120309453199125) — 🇰🇷 한국 · 머니투데이 · 12/03 10:41
+- [그가 떠난 날 월스트리트는 AI에게 연구보고서를 넘겼다. #버핏/가치투자/버크셔/장기주의](https://m.cnyes.com/news/id/6678890) — 🇹🇼 대만 · 鉅亨網 · 12/03 10:00 🆕
+- [씨티그룹, S&P500 지수 내년 말까지 12% 상승해 8,300까지 예상](https://www.bloomberg.com/news/articles/2026-12-03/citigroup-says-s-p-500-to-climb-12-by-end-of-next-year-to-8-300) — 🇺🇸 미국 · Bloomberg.com · 12/03 09:45
+- [9부: "인공 지능 + 도시 거버넌스" 시범 도시 건설을 수행합니다. 미국 증시 다우존스산업평균지수 7년 연속 상승 | 시장 전 정보](https://www.21jingji.com/article/20261203/herald/3fbe246c9797d3dee3687654f8284865.html) — 🇨🇳 중국 · 21财经 · 12/03 09:38
+- [美 연준, 금리 올리고 돈 푸나…국채 매입 재개설에 암호화폐 촉각](https://www.digitaltoday.co.kr/news/articleView.html?idxno=720205) — 🇰🇷 한국 · 디지털투데이 · 12/03 09:32
 - [미국 주가지수 선물은 소폭 하락세로 출발](https://www.jiemian.com/article/15402318.html) — 🇨🇳 중국 · Jiemian.com · 12/03 08:48
 - [뉴욕 다우, 7일 연속 321달러 오른 AI 관련에서 투자자금 옮기는 움직임](https://mainichi.jp/articles/20261203/kyd/00m/020/003000c) — 🇯🇵 일본 · 毎日新聞 · 12/03 08:40
 - [몽고DB, 3분기 호실적에도 19% 급락 (뉴욕증시 무버)](https://www.etoday.co.kr/news/view/2656147) — 🇰🇷 한국 · 이투데이 · 12/03 08:32
 - [(모닝포스트) 미국 AI 테마주 집단 하락. 젠슨 황의 최근 발언; 원유와 금 모두 강세; GigaDevice, Tianfu Communications 등이 포함된 FTSE Russell China 지수 시리즈 조정](https://www.cls.cn/detail/2551346) — 🇨🇳 중국 · 财联社 · 12/03 07:58
-- [연준이 다음 주에 금리를 인상할 것이라는 것은 기정사실인가요? 월스트리트의 상사들은 잇달아 경고했습니다. 이 움직임은 큰 실수일 수 있습니다!](https://www.cls.cn/detail/2551375) — 🇨🇳 중국 · 财联社 · 12/03 07:58 🆕
-- [아메리칸 이글 주가는 3분기 실적이 기대에 미치지 못한 후 하락](https://www.wsj.com/business/earnings/american-eagle-shares-fall-after-third-quarter-results-miss-expectations-de87ff20) — 🇺🇸 미국 · WSJ · 12/03 07:51 🆕
+- [연준이 다음 주에 금리를 인상할 것이라는 것은 기정사실인가요? 월스트리트의 상사들은 잇달아 경고했습니다. 이 움직임은 큰 실수일 수 있습니다!](https://www.cls.cn/detail/2551375) — 🇨🇳 중국 · 财联社 · 12/03 07:58
+- [아메리칸 이글 주가는 3분기 실적이 기대에 미치지 못한 후 하락](https://www.wsj.com/business/earnings/american-eagle-shares-fall-after-third-quarter-results-miss-expectations-de87ff20) — 🇺🇸 미국 · WSJ · 12/03 07:51
 - [기술 하락으로 인해 주식이 혼합되어 다른 곳에서 이익을 얻었습니다.](https://www.theedgesingapore.com/news/highlight/stocks-mixed-tech-drop-spurs-gains-elsewhere) — 🇸🇬 싱가포르 · The Edge Singapore · 12/03 07:43
 - [미국의 세 가지 주요 주가지수는 개별적으로 발전해 왔습니다. 다우지수는 7일 연속 상승해 지난해 5월 이후 최장 기록을 세웠다.](https://news.tvb.com/tc/1209786-%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B8%E5%80%8B%E5%88%A5%E7%99%BC%E5%B1%95%E9%81%93%E6%8C%87%E9%80%A3%E5%8D%87%E4%B8%83%E6%97%A5%E5%89%B5%E5%8E%BB%E5%B9%B45%E6%9C%88%E4%BB%A5%E4%BE%86%E6%9C%80%E9%95%B7%E7%B4%80%E9%8C%84) — 🇭🇰 홍콩 · TVB · 12/03 07:32
 - [미국 증시 동향 | 애플 아이폰 듀오, 수리 부품 공급 부족해 화면 터지는 문제 계속돼](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419056/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+%E8%98%8B%E6%9E%9CiPhone+Duo%E6%93%9A%E5%A0%B1%E7%B6%AD%E4%BF%AE%E9%9B%B6%E4%BB%B6%E7%9F%AD%E7%BC%BA%EF%BC%8C%E5%B1%8F%E5%B9%95%E7%88%86%E8%A3%82%E5%95%8F%E9%A1%8C%E6%9C%AA%E6%81%AF?topic=%E9%87%8D%E9%BB%9E%E6%96%B0%E8%81%9E) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 07:24
+- [(채권/외환) 미 국채 수익률 상승·달러 5거래일째 강세…유가 상승에 연준 긴축 전망 강화](https://www.newspim.com/news/view/20261203000032) — 🇰🇷 한국 · 뉴스핌 · 12/03 07:24 🆕
 - [시장은 여전히 연준이 다음 주 금리를 인상하기를 기다리고 있으며, 거래자들은 내년 말 이전에 금리 인하에 큰 베팅을 했습니다.](https://news.cnyes.com/news/id/6678125) — 🇹🇼 대만 · 鉅亨網 · 12/03 07:22
+- [미국 증시는 7일 연일 상승, 헬스케어나 소비 관련으로 매입(아침의 재료 체크)](https://moneyworld.jp/news/detail?id=224143) — 🇯🇵 일본 · QUICK Money World · 12/03 07:20 🆕
 - [유럽 증시는 방어력 강화로 2주 최고치로 마감](https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-two-week-high-defence-boost) — 🇸🇬 싱가포르 · The Business Times · 12/03 07:05
-- [칩 상승세 중단으로 아시아 증시 상승세: 시장 요약](https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates) — 🌍 세계 · Bloomberg.com · 12/03 07:03
-- [더 강한 달러가 결과에 영향을 미치면서 세일즈포스 주가 하락](https://www.wsj.com/business/earnings/salesforce-lifts-guidance-logs-higher-revenue-as-ai-product-adoption-accelerates-2e18d379) — 🇺🇸 미국 · WSJ · 12/03 06:54 🆕
+- [더 강한 달러가 결과에 영향을 미치면서 세일즈포스 주가 하락](https://www.wsj.com/business/earnings/salesforce-lifts-guidance-logs-higher-revenue-as-ai-product-adoption-accelerates-2e18d379) — 🇺🇸 미국 · WSJ · 12/03 06:54
 - [미국 증시 마감》AI 주식은 매도 압력이 심합니다! 필라델피아 반도체 지수는 2.59% 하락, TSMC ADR은 2% 이상 하락](https://ec.ltn.com.tw/article/breakingnews/5661334) — 🇹🇼 대만 · 自由財經 · 12/03 06:41
 - [버핏이 죽기 전 마지막 경고: 미국 증시는 카지노로 변했고, 언제 시장에 진입할 수 있는 가장 좋은 기회인지 가르쳐준다.](https://www.stheadline.com/realtime-world/3643728/%E5%B7%B4%E8%8F%B2%E7%89%B9%E7%94%9F%E5%89%8D%E6%9C%80%E5%BE%8C%E8%AD%A6%E5%91%8A%E7%BE%8E%E8%82%A1%E6%B7%AA%E7%82%BA%E8%B3%AD%E5%A0%B4-%E6%95%99%E8%B7%AF%E4%BD%95%E6%99%82%E6%89%8D%E6%98%AF%E5%85%A5%E5%B8%82%E8%89%AF%E6%A9%9F) — 🇭🇰 홍콩 · 星島頭條 · 12/03 06:34
 - [미국 증시=거리, 엔비디아 하락이 나스닥 압박](https://www.reuters.com/jp/markets/world-indices/66CB3DSMWJMIHP67QZ4P4JVJEU-2026-12-02/) — 🇯🇵 일본 · Reuters · 12/03 06:30
-- [세일즈포스 주식은 부진한 수익 및 수익 예측으로 인해 10% 하락했습니다.](https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html) — 🇺🇸 미국 · CNBC · 12/03 06:03 🆕
+- [2026년 12월 2일 수요일 미국 주요 주가 지수의 흐름](https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e) — 🇺🇸 미국 · AP News · 12/03 06:25 🆕
+- [세일즈포스 주식은 부진한 수익 및 수익 예측으로 인해 10% 하락했습니다.](https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html) — 🇺🇸 미국 · CNBC · 12/03 06:03
 - [부패를 거대 기업으로 변화시켰습니다. '주식의 신' 버핏이 세상을 떠났다. 버크셔해서웨이의 실적은 30년 만에 S&P를 훨씬 능가했다. 빌 게이츠와 오바마가 월스트리트에 경의를 표했습니다 - 20261203 - 경제](https://news.mingpao.com/pns/%E7%B6%93%E6%BF%9F/article/20261203/s00004/1796234900305/%E5%8C%96%E8%85%90%E6%9C%BD%E6%88%90%E5%B7%A8%E4%BC%81-%E3%80%8C%E8%82%A1%E7%A5%9E%E3%80%8D%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%80%9D%E4%B8%96-%E5%B7%B4%E9%83%A130%E5%B9%B4%E8%A1%A8%E7%8F%BE%E9%81%A0%E5%8B%9D%E6%A8%99%E6%99%AE-%E8%93%8B%E8%8C%A8%E5%A5%A7%E5%B7%B4%E9%A6%AC%E8%8F%AF%E7%88%BE%E8%A1%97%E8%87%B4%E6%84%8F) — 🇭🇰 홍콩 · 明報新聞網 · 12/03 05:30
 - [미국 증시 동향 | 미국 법무부: 엔비디아 비칩 불법 환적 사건 조사 대상](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419037/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+%E7%BE%8E%E5%8F%B8%E6%B3%95%E9%83%A8%3A%E8%8B%B1%E5%81%89%E9%81%94%E9%9D%9E%E6%99%B6%E7%89%87%E9%9D%9E%E6%B3%95%E8%BD%89%E9%81%8B%E6%A1%88%E8%AA%BF%E6%9F%A5%E7%9B%AE%E6%A8%99?topic=%E9%87%8D%E9%BB%9E%E6%96%B0%E8%81%9E) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 05:28
 - [미국 증시 동향 | 인텔, 트럼프 행정부에 자사주 10% 무상 양도, 주주소송에서 강압적 거래 내막 드러난다](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419036/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E8%8B%B1%E7%89%B9%E7%88%BE%E7%84%A1%E5%84%9F%E8%BD%89%E8%AE%9310%25%E8%82%A1%E6%AC%8A%E4%BA%88%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%EF%BC%8C%E8%82%A1%E6%9D%B1%E8%A8%B4%E8%A8%9F%E6%8F%AD%E8%84%85%E8%BF%AB%E4%BA%A4%E6%98%93%E5%85%A7%E5%B9%95) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 05:20
-- [나스닥의 연승이 위험에 처한 이유 - 그리고 Modelo 양조업체의 멋진 업데이트](https://www.cnbc.com/investingclub/2026/12/02/why-the-nasdaqs-win-streak-is-risk-plus-a-nice-update-from-the-modelo-brewer.html) — 🇺🇸 미국 · CNBC · 12/03 05:16 🆕
+- [나스닥의 연승이 위험에 처한 이유 - 그리고 Modelo 양조업체의 멋진 업데이트](https://www.cnbc.com/investingclub/2026/12/02/why-the-nasdaqs-win-streak-is-risk-plus-a-nice-update-from-the-modelo-brewer.html) — 🇺🇸 미국 · CNBC · 12/03 05:16
 - [미국 주식 거래 지연 | 미국 3대 주가지수는 대체로 상승세를 보였고, 다우지수는 399포인트 상승했다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419033/%E7%BE%8E%E8%82%A1%E5%B0%BE%E7%9B%A4+%7C+%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B8%E6%99%AE%E9%81%8D%E5%90%91%E4%B8%8A%EF%BC%8C%E9%81%93%E6%8C%87%E5%8D%87399%E9%BB%9E) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 05:02
 - [미국 증시 밤샘 직전, 나스닥 거래시간 연장](https://www.yicai.com/news/103465154.html) — 🇨🇳 중국 · 第一财经 · 12/03 04:44
+- [엔비디아, 미 상원의원이 회계처리를 문제시=미국 개별 종목](https://s.kabutan.jp/news/n202612030043/) — 🇯🇵 일본 · 株探 · 12/03 04:43 🆕
 - [미국 주식 결과 | 메이시스(Macy's) 동일 매장 매출이 6분기 연속 증가해 연간 이익 전망치 상향](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419028/%E7%BE%8E%E8%82%A1%E6%A5%AD%E7%B8%BE%7C%E6%A2%85%E8%A5%BF%E7%99%BE%E8%B2%A8%E5%90%8C%E5%BA%97%E9%8A%B7%E5%94%AE%E9%80%A3%E5%A2%9E%E5%85%AD%E5%AD%A3%EF%BC%8C%E4%B8%8A%E8%AA%BF%E5%85%A8%E5%B9%B4%E7%9B%88%E5%88%A9%E9%A0%90%E6%B8%AC) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 04:30
 - [블랙록이 갑자기 미국 주식에 대해 강세를 보였습니다! 미국 주식을 비중확대로 업그레이드하고 AI 기술주는 조정 후 레이아웃 기회를 환영합니다.](https://news.cnyes.com/news/print/6677970) — 🇹🇼 대만 · 鉅亨網 · 12/03 04:27
 - [AMUNDI S&P500 BUYBACK UCITS ET (BYBU.NX) 계절별 수익률 차트 - 야후 파이낸스](https://ca.finance.yahoo.com/quote/BYBU.NX/seasonality/) — 🇺🇸 미국 · Yahoo! Finance Canada · 12/03 04:25
@@ -235,17 +245,21 @@
 - [미국 증시 동향 | 혼다 인도산 전기 SUV 글로벌 데뷔, 아시아와 유럽으로 수출 시장 확대 계획](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419025/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+%E6%9C%AC%E7%94%B0%E5%8D%B0%E5%BA%A6%E7%94%A2%E9%9B%BB%E5%8B%95SUV%E5%85%A8%E7%90%83%E9%A6%96%E7%99%BC%EF%BC%8C%E6%93%AC%E6%8B%93%E4%BA%9E%E6%B4%B2%E5%8F%8A%E6%AD%90%E6%B4%B2%E5%87%BA%E5%8F%A3%E5%B8%82%E5%A0%B4) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 04:12
 - [미국 증시 동향 | 마이크론 테크놀로지의 주가는 올해 3배 가까이 올랐고, 시장은 메모리 가격 지지에 주목하고 있다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419024/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E7%BE%8E%E5%85%89%E7%A7%91%E6%8A%80%E8%82%A1%E5%83%B9%E5%B9%B4%E5%85%A7%E9%A3%86%E8%BF%91%E5%85%A9%E5%80%8D%EF%BC%8C%E5%B8%82%E5%A0%B4%E9%97%9C%E6%B3%A8%E8%A8%98%E6%86%B6%E9%AB%94%E5%83%B9%E6%A0%BC%E6%94%AF%E6%92%90%E5%8A%9B) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 04:10
 - [연준이 의도적으로 AI 거품을 터뜨리고 있는 걸까? 전 블랙록 관리자는 세 가지 관찰을 제공합니다.](https://news.cnyes.com/news/id/6678728) — 🇹🇼 대만 · 鉅亨網 · 12/03 04:01
-- [미국 증시 동향 | AI 파이낸싱은 구조화된 거래로 전환하고 스페이스X 및 코어위브는 헤징을 위해 SPV 채권을 발행합니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419023/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+AI%E8%9E%8D%E8%B3%87%E8%BD%89%E5%90%91%E7%B5%90%E6%A7%8B%E6%80%A7%E4%BA%A4%E6%98%93%EF%BC%8CSpaceX%E8%88%87CoreWeave%E7%99%BC%E8%A1%8CSPV%E5%82%B5%E5%88%B8%E9%81%BF%E9%9A%AA) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 04:00 🆕
+- [미국 증시 동향 | AI 파이낸싱은 구조화된 거래로 전환하고 스페이스X 및 코어위브는 헤징을 위해 SPV 채권을 발행합니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419023/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+AI%E8%9E%8D%E8%B3%87%E8%BD%89%E5%90%91%E7%B5%90%E6%A7%8B%E6%80%A7%E4%BA%A4%E6%98%93%EF%BC%8CSpaceX%E8%88%87CoreWeave%E7%99%BC%E8%A1%8CSPV%E5%82%B5%E5%88%B8%E9%81%BF%E9%9A%AA) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 04:00
 - [시장에서는 연준이 내년 말에 금리를 인하하기 위해 급격한 방향으로 전환할 것이라는 점에 베팅하고 있으며 SOFR 옵션 포지션은 270,000랏으로 급등합니다.](https://money.udn.com/money/story/5599/9916628) — 🇹🇼 대만 · 經濟日報 · 12/03 03:59
 - [GitLab 미국 증시는 23% 상승했습니다.](https://www.yicai.com/news/103465202.html) — 🇨🇳 중국 · 第一财经 · 12/03 03:52
-- [미국 주식의 변화 | IREN은 9% 이상 급등했고, B.Riley는 매수 투자의견을 유지했습니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419019/%E7%BE%8E%E8%82%A1%E7%95%B0%E5%8B%95%7CIREN%E6%80%A5%E5%8D%87%E9%80%BE9%25%EF%BC%8C%E7%8D%B2B.+Riley%E7%B6%AD%E6%8C%81%E8%B2%B7%E5%85%A5%E8%A9%95%E7%B4%9A) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 03:40 🆕
-- [보잉이 7일 연일 상승 대형 수주 잇따라 실적 회복 기대가 높아진다 = 미국 개별 종목](https://s.kabutan.jp/news/n202612030037/) — 🇯🇵 일본 · 株探 · 12/03 03:40 🆕
+- [미국 주식의 변화 | IREN은 9% 이상 급등했고, B.Riley는 매수 투자의견을 유지했습니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419019/%E7%BE%8E%E8%82%A1%E7%95%B0%E5%8B%95%7CIREN%E6%80%A5%E5%8D%87%E9%80%BE9%25%EF%BC%8C%E7%8D%B2B.+Riley%E7%B6%AD%E6%8C%81%E8%B2%B7%E5%85%A5%E8%A9%95%E7%B4%9A) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 03:40
+- [보잉이 7일 연일 상승 대형 수주 잇따라 실적 회복 기대가 높아진다 = 미국 개별 종목](https://s.kabutan.jp/news/n202612030037/) — 🇯🇵 일본 · 株探 · 12/03 03:40
 - [엔비디아가 아닌 월마트가 이 S&P500 ETF에서 가장 큰 지분을 보유하고 있습니다. 매출을 기준으로 회사에 가중치를 부여합니다.](https://finance.yahoo.com/markets/stocks/articles/walmart-not-nvidia-biggest-holding-183358653.html) — 🇺🇸 미국 · Yahoo Finance · 12/03 03:33
-- [미국 증시 동향 | Total Energy, Enerparc의 독일 태양광 자산 인수](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419017/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+%E9%81%93%E9%81%94%E7%88%BE%E8%83%BD%E6%BA%90%E6%94%B6%E8%B3%BCEnerparc%E5%BE%B7%E5%9C%8B%E5%A4%AA%E9%99%BD%E8%83%BD%E8%B3%87%E7%94%A2) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 03:25 🆕
-- [업데이트: 의회 증언 이후 엔비디아의 주가는 하락했으며 미국 증시는 중기적으로 엇갈린 흐름을 보였습니다.](https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1557742/latest-news/AAFN) — 🇭🇰 홍콩 · AAstocks · 12/03 03:24 🆕
-- [미국 증시는 엄청난 가치가 있으며 "M"은 마이크로소프트를 위해 예약되어 있다는 소문이 있지만 결국 Macy 's로 끝났습니다.](https://www.stheadline.com/investment/3643725/%E7%BE%8E%E8%82%A1%E4%B8%80%E5%AD%97%E5%8D%83%E9%87%91-M%E5%82%B3%E9%A0%90%E7%95%99%E5%BE%AE%E8%BB%9F-%E6%9C%80%E7%B5%82%E8%8A%B1%E8%90%BDMacys) — 🇭🇰 홍콩 · 星島頭條 · 12/03 02:58 🆕
+- [미국 증시 동향 | Total Energy, Enerparc의 독일 태양광 자산 인수](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419017/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+%E9%81%93%E9%81%94%E7%88%BE%E8%83%BD%E6%BA%90%E6%94%B6%E8%B3%BCEnerparc%E5%BE%B7%E5%9C%8B%E5%A4%AA%E9%99%BD%E8%83%BD%E8%B3%87%E7%94%A2) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 03:25
+- [업데이트: 의회 증언 이후 엔비디아의 주가는 하락했으며 미국 증시는 중기적으로 엇갈린 흐름을 보였습니다.](https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1557742/latest-news/AAFN) — 🇭🇰 홍콩 · AAstocks · 12/03 03:24
+- [S&P500 Engle 8% VT TCA 지수((^SPETC8T) 대화형 주식 차트](https://uk.finance.yahoo.com/quote/%5ESPETC8T/chart/) — 🇺🇸 미국 · Yahoo Finance UK · 12/03 03:13 🆕
+- [미국 증시는 엄청난 가치가 있으며 "M"은 마이크로소프트를 위해 예약되어 있다는 소문이 있지만 결국 Macy 's로 끝났습니다.](https://www.stheadline.com/investment/3643725/%E7%BE%8E%E8%82%A1%E4%B8%80%E5%AD%97%E5%8D%83%E9%87%91-M%E5%82%B3%E9%A0%90%E7%95%99%E5%BE%AE%E8%BB%9F-%E6%9C%80%E7%B5%82%E8%8A%B1%E8%90%BDMacys) — 🇭🇰 홍콩 · 星島頭條 · 12/03 02:58
 - ['굴뚝주' 중심 런던 FTSE100, S&P500 추월…AI 결핍의 역설](https://www.fnnews.com/news/202612030220436679) — 🇰🇷 한국 · 파이낸셜뉴스 · 12/03 02:47
-- [미국 증시 동향 | 브로드컴 12% 이상 하락, 구글의 2027년 AI칩 주문 감소 우려](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419011/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E5%8D%9A%E9%80%9A%E6%8C%AB%E9%80%BE12%25%EF%BC%8C%E8%B0%B7%E6%AD%8C%E5%89%8A%E6%B8%9B2027%E5%B9%B4AI%E6%99%B6%E7%89%87%E8%A8%82%E5%96%AE%E6%83%B9%E6%86%82%E6%85%AE) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 02:45 🆕
+- [미국 증시 동향 | 브로드컴 12% 이상 하락, 구글의 2027년 AI칩 주문 감소 우려](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419011/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E5%8D%9A%E9%80%9A%E6%8C%AB%E9%80%BE12%25%EF%BC%8C%E8%B0%B7%E6%AD%8C%E5%89%8A%E6%B8%9B2027%E5%B9%B4AI%E6%99%B6%E7%89%87%E8%A8%82%E5%96%AE%E6%83%B9%E6%86%82%E6%85%AE) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 02:45
+- [로버트 라이히 전 미국 노동장관: '트럼프는 국가안보보다 주식시장과 자신의 부를 우선시한다'](https://www.lemonde.fr/en/opinion/article/2026/12/02/robert-reich-former-us-labor-secretary-trump-put-the-stock-market-and-presumably-his-own-wealth-ahead-of-national-security_6793868_23.html) — 🇺🇸 미국 · Le Monde.fr · 12/03 02:30 🆕
+- [미국 증시 동향 | 엔비디아의 AI 왕국은 투자자들이 새로운 클라우드 고객의 견고성에 의문을 제기하면서 2027년 스트레스 테스트에 직면해 있습니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419008/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+%E8%8B%B1%E5%81%89%E9%81%94AI%E7%8E%8B%E5%9C%8B%E9%9D%A2%E8%87%A82027%E5%B9%B4%E5%A3%93%E5%8A%9B%E6%B8%AC%E8%A9%A6%EF%BC%8C%E6%8A%95%E8%B3%87%E8%80%85%E8%B3%AA%E7%96%91%E6%96%B0%E9%9B%B2%E7%AB%AF%E5%AE%A2%E6%88%B6%E7%A9%A9%E5%81%A5%E6%80%A7) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 02:25 🆕
+- [미국 증시 동향 | 젠슨 황은 엔비디아 GTC 워싱턴 컨퍼런스에 깜짝 등장하여 회사의 리더십 위치로 복귀하게 되어 기쁘다고 말했습니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/419005/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+%E9%BB%83%E4%BB%81%E5%8B%B3%E7%AA%81%E7%8F%BE%E8%BA%AB%E8%8B%B1%E5%81%89%E9%81%94GTC%E8%8F%AF%E7%9B%9B%E9%A0%93%E5%A4%A7%E6%9C%83%EF%BC%8C%E7%A8%B1%E9%87%8D%E8%BF%94%E5%85%AC%E5%8F%B8%E9%A0%98%E5%B0%8E%E5%B4%97%E4%BD%8D%E6%84%9F%E9%AB%98%E8%88%88?topic=%E9%87%8D%E9%BB%9E%E6%96%B0%E8%81%9E) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 02:14 🆕
 - [나스닥 100은 엔비디아의 황에 대한 조사로 인해 기술 이름이 손상되었습니다.](https://www.theedgesingapore.com/news/us-stocks/nasdaq-100-falls-scrutiny-nvidias-huang-hurts-tech-names) — 🇸🇬 싱가포르 · The Edge Singapore · 12/03 02:04
 - [RKT 주식, 다가오는 S&P500 편입에 대한 3주 연속 상승세 주목](https://finance.yahoo.com/markets/stocks/articles/rkt-stock-eyes-third-straight-162749319.html) — 🇺🇸 미국 · Yahoo Finance · 12/03 01:27
 - [기술자들에게는 주식 시장의 지지선 상승이 취약해 보입니다.](https://www.bloomberg.com/news/articles/2026-12-02/stock-market-s-rally-above-support-looks-fragile-to-technicians) — 🇺🇸 미국 · Bloomberg.com · 12/03 01:07
@@ -254,7 +268,7 @@
 - [다우 평균은 7일 연일 상승인 반면, 나스닥은 하락 AI관련주 매입 일복=미국주 초반](https://s.kabutan.jp/news/n202612030010/) — 🇯🇵 일본 · 株探 · 12/03 00:36
 - [미국 증시는 밤새도록 잠을 이루지 못할 것입니다. 화웨이는 Hongmeng의 60,000명 직원의 임금을 인상했습니다. BYD는 시속 120km의 L3 테스트 라이센스를 획득했습니다. NATO 국가들은 러시아 주변에서 집중적인 군사 훈련을 실시하고 있습니다 | 매일 밤 참가하세요](https://www.nbd.com.cn/articles/2026-12-02/4666375.html) — 🇨🇳 중국 · 每日经济新闻 · 12/03 00:09
 - [AI 반등이 어지러워지면서 S&P500, 나스닥이 하락세로 출발, 연준이 초점을 맞추고 있음](https://www.businesstimes.com.sg/companies-markets/sp-500-nasdaq-open-lower-ai-rebound-fizzles-fed-focus) — 🇸🇬 싱가포르 · The Business Times · 12/03 00:07
-- [클레드, 결산을 받고 시간외로 9%안=미국 개별 종목](https://s.kabutan.jp/news/n202612021237/) — 🇯🇵 일본 · 株探 · 12/02 22:49
+- [반도체 약세 압박 나스닥으로 다우 및 S&P500 선물 상승](https://uk.finance.yahoo.com/news/dow-p-500-futures-advance-141614956.html) — 🇺🇸 미국 · Yahoo Finance UK · 12/02 23:16 🆕
 - [미국 나스닥 선물 개장 전 하락세, 광통신 및 저장 개념 대폭 하락 | 오늘 밤 무엇을 볼까](https://www.cls.cn/detail/2551165) — 🇨🇳 중국 · 财联社 · 12/02 22:19
 - [아직 금리가 정점에 도달하지 않았나요? 93명의 경제학자들은 연준이 다음 주 금리를 인상하는 데 올인하고 있으며 내년에도 다시 금리를 인상할 가능성이 높습니다.](https://news.cnyes.com/news/id/6678517) — 🇹🇼 대만 · 鉅亨網 · 12/02 22:00
 - [미국에서 인기 있는 중국 기업 미국 상장주는 시장 개장 전에 혼조세를 보였으며 샤오펑 Group은 4% 이상 하락했습니다. - 36Kr](https://36kr.com/newsflashes/4095081103245830) — 🇨🇳 중국 · 36kr · 12/02 21:57
@@ -299,81 +313,37 @@
 - [엔비디아는 2.70% 상승, 앤트로픽은 4.05% 상승, 미국 증시는 12월 좋은 출발을 보였으며 나스닥은 1.31% 상승했으며 반도체주는 호황을 누리고 국제 유가는 급등했습니다.](https://m.yicai.com/news/103463389.html) — 🇨🇳 중국 · 第一财经 · 12/02 15:56
 - [미국 증시의 저장 부문이 제단에서 떨어졌다. 초저밸류에이션은 저가 매수 기회인가, 순환의 함정인가?](https://www.cls.cn/detail/2550721) — 🇨🇳 중국 · 财联社 · 12/02 15:45
 - [주요 월스트리트 은행이 뺨을 맞았습니까? 중간선거를 '매수 포인트'로 자랑한 직후 시장은 폭락했다.](https://www.cls.cn/detail/2527215) — 🇨🇳 중국 · 财联社 · 12/02 15:09
-- [워렌 버핏 씨 서거 ◆3일 긴급 재방송 ◆"월가" - 이 시리즈의 출시 정보 - 영상의 세기 나비 효과](https://www.nhk.jp/g/ts/9N81M92LXV/blog/bl/pP7BrpMNMz/bp/pp9bVAm1yD/) — 🇯🇵 일본 · NHK · 12/02 14:40
-- [10년 만기 미국 국채 금리가 5%로 돌아왔지만 미국 증시는 여전히 상승](https://m.cnyes.com/news/id/6677739) — 🇹🇼 대만 · 鉅亨網 · 12/02 14:30
-- [Jiaze, Lianjun, Huaxingguang... 월스트리트의 초점이 CPO에서 NPO로 이동하고 세 공장은 새로운 비즈니스 기회를 환영합니다.](https://smart.businessweekly.com.tw/Reading/IndepArticle.aspx?id=6025054) — 🇹🇼 대만 · Smart自學網 · 12/02 14:16
 - [뱅크오브아메리카는 AI 거품 위험을 경고합니다! 샤오모는 '반도체 피크 이론'을 반박한다? 미국 '블랙 프라이데이' 온라인 소비 사상 최고 기록 | 20261130월스트리트에서 루자쭈이까지](https://www.yicai.com/video/103459758.html) — 🇨🇳 중국 · 第一财经 · 12/02 14:12
-- ['요금 인하 거래'에 대한 엄청난 포지션 베팅: 트레이더들은 연준이 실수할 것이라고 베팅하고 있습니까?](https://www.cls.cn/detail/2550603) — 🇨🇳 중국 · 财联社 · 12/02 13:33
 - [기술주 '엄청난 충격' 이후 블랙록이 다시 한번 미국 주식에 대한 등급을 높였습니다!](https://www.cls.cn/detail/2550692) — 🇨🇳 중국 · 财联社 · 12/02 13:33
 - [버핏과 작별한 후에도 여전히 가치투자를 고수할 가치가 있는가? 미국 주식, 23시간 거래 시대가 곧 시작됩니다! 앤트로픽 주가가 최고치를 경신했습니다 | 20261202월스트리트에서 루자쭈이까지](https://www.yicai.com/video/103464022.html) — 🇨🇳 중국 · 第一财经 · 12/02 13:06
 - ["연준 워시 의장, 2011년 유럽의 큰 실수 답습 말라"](https://news.einfomax.co.kr/news/articleView.html?idxno=4447667) — 🇰🇷 한국 · 연합인포맥스 · 12/02 13:02
-- [Breakingviews - COMMENTARY: 칼럼 : 버핏 씨, 월가 비판하면서 위기 구한 거성](https://www.reuters.com/jp/opinion/breakingviews/X3LQFC3JYVKK3KTVUWRZR46YMI-2026-12-02/) — 🇯🇵 일본 · Reuters · 12/02 13:00
-- ['주식의 신' 버핏을 애도하다! 월스트리트는 버핏의 투자 지혜를 칭찬하고, 기술 커뮤니티는 그의 귀중한 선의를 회상합니다.](https://m.cnyes.com/news/id/6677934) — 🇹🇼 대만 · 鉅亨網 · 12/02 12:25
-- [(월스트리트 원음) 뱅크 오브 아메리카(뱅크오브아메리카) CEO가 버핏을 회상하다: 어떻게 50억 달러 투자가 하루 만에 마무리됐는가](https://database.caixin.com/2026-12-02/102510852.html) — 🇨🇳 중국 · 财新数据 · 12/02 12:25
-- [NYSE와 나스닥 경쟁이 새로운 전장으로 이동합니다: 토큰화된 주식](https://www.wsj.com/finance/stocks/nyse-and-nasdaq-rivalry-shifts-to-a-new-battleground-tokenized-stocks-7a7911e7) — 🇺🇸 미국 · WSJ · 12/02 12:00
-- [AI 상승세로 아시아 주식 상승, 국채 하락: 시장 요약](https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates) — 🇺🇸 미국 · Bloomberg.com · 12/02 11:43
 - [미국 인플레이션이 정점에 도달했는가? Apollo Chief는 "보고서를 찢었습니다": 연준이 다음 주 금리 인상에 실수를 할 수도 있습니다!](https://www.cls.cn/detail/2550394) — 🇨🇳 중국 · 财联社 · 12/02 11:36
-- [인도 주식은 높은 원유 가격으로 하락하고 미국 수익률은 심리를 약화시킵니다.](https://www.reuters.com/world/india/indian-shares-set-muted-start-higher-crude-us-yields-weigh-2026-12-02/) — 🇺🇸 미국 · Reuters · 12/02 11:36
-- [S&P500 선물, 숨고르기에 약보합…美국채금리↑](https://news.einfomax.co.kr/news/articleView.html?idxno=4447644) — 🇰🇷 한국 · 연합인포맥스 · 12/02 11:24
-- [11월의 하락폭은 더 깊고, 12월의 상승폭은 더 심해질 것인가? 50년간의 데이터를 통해 미국 증시가 반격할 수 있는 기회 발견 - 국제](https://www.ctee.com.tw/news/20261202700779-430702) — 🇹🇼 대만 · 工商時報 · 12/02 11:23
-- [NY엔 하락, 일시 160엔대 FRB 금리 인상 페이스 가속의 견해 퍼짐](https://mainichi.jp/articles/20261202/kyd/00m/020/019000c) — 🇯🇵 일본 · 毎日新聞 · 12/02 10:55
-- ["미국 주식 스캔"은 황 늙은이에게 안전합니까? 필라델피아 반도체 지수 4.7% 반등, AI주 급등 - OTC 주식 상장](https://wantrich.chinatimes.com/news/20261202900077-420101) — 🇹🇼 대만 · 旺得富理財網 · 12/02 10:32
-- [시장이 열리기 전에 꼭 읽어야 할 내용 | U.S. 주식은 높게 마감했고 반도체주는 전반적으로 상승했습니다. Huaqin Technology는 AI 컴퓨팅 파워 프로젝트에 투자하기 위해 자금을 조달할 계획입니다.](https://www.yicai.com/news/103463423.html) — 🇨🇳 중국 · 第一财经 · 12/02 10:23
 - [나스닥은 젠슨 황의 워싱턴 증언 이후 하락했습니다.](https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1) — 🌍 세계 · Financial Times · 12/02 10:19
-- [AI 수요 재개로 아시아 증시 반등](https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410) — 🌍 세계 · Financial Times · 12/02 10:19
-- [Celebras Systems, 블룸에너지 해외 시장 전망 및 미국 주식 픽업 (12월 2일)](https://www.nikkei.com/prime/veritas/article/DGXZQOKC021EH0S6A201C2000000) — 🇯🇵 일본 · 日本経済新聞 · 12/02 10:15
-- [버핏도 상속 재산의 90%를 미국 주식에 걸었습니다! 009813과 기존 S&P500의 차이점은 무엇입니까? 미국 주식 버전 0050 이해](https://udn.com/news/story/123006/9914638) — 🇹🇼 대만 · UDN · 12/02 10:08
-- [버핏은 마지막 인터뷰에서 주식시장이 '카지노'로 변하고 있다고 경고했다.](https://www.cnbc.com/2026/12/01/warren-buffett-market-warning-before-death.html) — 🇺🇸 미국 · CNBC · 12/02 10:01
-- [연준의 금리 인상 기대감이 폭발했다! 10년 만기 미국 국채수익률이 다시 5%를 넘어섰다.](https://www.cls.cn/detail/2550251) — 🇨🇳 중국 · 财联社 · 12/02 09:51
-- [미국 주식의 첨단 제조업 부문 종합 상승, 인텔 5.64% 상승 | 미국 증시 마감 리뷰](https://www.21jingji.com/article/20261202/herald/5a484dce7cf3881532ab4d18b8b8df1e.html) — 🇨🇳 중국 · 21财经 · 12/02 09:24
-- [하나증권 "앤트로픽 이달 나스닥100 편입시 수급 블랙홀 우려"](https://www.yna.co.kr/amp/view/AKR20261202039100008) — 🇰🇷 한국 · 연합뉴스 · 12/02 09:07
-- [버핏 사망, 후계자 아벨: 역사는 역사상 가장 위대한 투자자를 기억할 것입니다 | 미국 증시 동향 | 국제](https://money.udn.com/money/story/123398/9914517) — 🇹🇼 대만 · 經濟日報 · 12/02 09:00
-- [미국 반도체, 스토리지, 광통신 주식이 모두 상승했습니다! AMD는 8% 이상 상승했고, 코히런트는 9% 이상 상승했으며, 마이크론은 거의 6% 상승했습니다. 브렌트유는 94달러 위로 올랐고 금은 하락했습니다.](https://www.nbd.com.cn/articles/2026-12-02/4665167.html) — 🇨🇳 중국 · 每日经济新闻 · 12/02 08:34
-- [11월 한국 인플레이션 완화](https://www.wsj.com/economy/south-koreas-inflation-eases-in-november-fa517104) — 🇺🇸 미국 · WSJ · 12/02 08:32
-- [Xtrackers S&P500 Scored & Screened UCITS ETF 1C (XZSP.DE) 계절별 수익률 차트 - 야후 파이낸스](https://ca.finance.yahoo.com/quote/XZSP.DE/seasonality/) — 🇺🇸 미국 · Yahoo! Finance Canada · 12/02 08:23
-- [Goldman은 분석가들이 대체 에너지 이름에 대해 272%의 상승 여력을 보고 있기 때문에 주요 글로벌 주식 선택에 은행 베팅을 추가합니다.](https://www.cnbc.com/2026/12/01/goldman-sachs-key-stock-picks-december.html) — 🇺🇸 미국 · CNBC · 12/02 08:00
-- [AI 투자 붐 부활로 채권 손실이 가속화되면서 주가 상승](https://www.theedgesingapore.com/news/highlight/stocks-climb-ai-trade-revival-spurs-bond-losses) — 🇸🇬 싱가포르 · The Edge Singapore · 12/02 07:17
-- [인기 있는 중국 개념 주식은 엇갈린 이익과 손실을 보였으며 나스닥 Golden Dragon China 지수는 0.03% 하락했습니다.](https://www.yicai.com/news/103463372.html) — 🇨🇳 중국 · 第一财经 · 12/02 06:45
-- [주식 상승세, 시장이 바닥을 느끼면서 엔비디아 상승: 오늘의 주식 시장](https://www.kiplinger.com/investing/stocks/stocks-rally-nvidia-rises-as-markets-feel-for-a-bottom-stock-market-today) — 🌍 세계 · Kiplinger · 12/02 06:08
-- [미국 증시 동향 | 모건스탠리 지수의 강세장의 새로운 단계가 시작될 것입니다. 순환주와 AI 수혜주 보유를 늘리는 것이 좋습니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418848/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E5%A4%A7%E6%91%A9%E6%8C%87%E7%89%9B%E5%B8%82%E6%96%B0%E9%9A%8E%E6%AE%B5%E5%B0%87%E5%95%9F%E5%8B%95%EF%BC%8C%E5%BB%BA%E8%AD%B0%E5%A2%9E%E6%8C%81%E5%91%A8%E6%9C%9F%E8%82%A1%E5%8F%8AAI%E5%8F%97%E6%83%A0%E8%82%A1) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 05:20
-- [미국 증시 동향 | 엔비디아 CEO 젠슨 황은 황 레(황 Le)의 스파이 신원을 모른다고 부인하고 혼외 관계가 회사에 해를 끼쳤다고 인정했습니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418846/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E8%8B%B1%E5%81%89%E9%81%94CEO%E9%BB%83%E4%BB%81%E5%8B%B3%E5%90%A6%E8%AA%8D%E7%9F%A5%E6%82%89%E9%BB%83%E6%A8%82%E9%96%93%E8%AB%9C%E8%BA%AB%E4%BB%BD%EF%BC%8C%E6%89%BF%E8%AA%8D%E5%A9%9A%E5%A4%96%E6%83%85%E6%90%8D%E5%AE%B3%E5%85%AC%E5%8F%B8?topic=%E9%87%8D%E9%BB%9E%E6%96%B0%E8%81%9E) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 05:10
-- [디즈니 주가는 한때 불가능했던 이정표에 가까워지고 있습니다.](https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html) — 🇺🇸 미국 · CNBC · 12/02 04:27
 - [마이크로소프트가 역행안함 아마존의 업무용 소프트웨어 진입과 유럽 클라우드 사업에 대한 규제 강화에 대한 우려=미국 개별 종목](https://s.kabutan.jp/news/n202612020051/) — 🇯🇵 일본 · 株探 · 12/02 04:24
-- [미국 증시 기업공개(IPO) | 오픈AI의 200억 달러 자금 조달은 아직 완료되지 않았으며 가치는 1조 2500억 달러로 떨어졌습니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418836/%E7%BE%8E%E8%82%A1IPO+%7C+OpenAI+200%E5%84%84%E7%BE%8E%E5%85%83%E8%9E%8D%E8%B3%87%E4%BB%8D%E6%9C%AA%E5%AE%8C%E6%88%90%EF%BC%8C%E4%BC%B0%E5%80%BC%E9%99%8D%E8%87%B31.25%E8%90%AC%E5%84%84%E7%BE%8E%E5%85%83) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 04:10
-- [미국 증시 동향 | 미국 국채 금리는 미국 달러를 뒷받침하고, AI 붐과 연준 정책 위험이 시장 초점을 지배합니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418834/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E7%BE%8E%E5%82%B5%E6%81%AF%E6%94%AF%E6%92%90%E7%BE%8E%E5%85%83%EF%BC%8CAI%E7%86%B1%E6%BD%AE%E8%88%87%E8%81%AF%E5%84%B2%E5%B1%80%E6%94%BF%E7%AD%96%E9%A2%A8%E9%9A%AA%E4%B8%BB%E5%B0%8E%E5%B8%82%E5%A0%B4%E7%84%A6%E9%BB%9E) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 04:00
-- [미국 증시 동향 │ AI 주식 카니발 뒤에 숨겨진 우려, 월스트리트는 낮은 이익 기대치와 조달 비용 상승을 걱정](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418832/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7CAI%E8%82%A1%E7%8B%82%E6%AD%A1%E8%83%8C%E5%BE%8C%E8%97%8F%E9%9A%B1%E6%86%82%EF%BC%8C%E8%8F%AF%E7%88%BE%E8%A1%97%E6%86%82%E7%9B%88%E5%88%A9%E9%A0%90%E6%9C%9F%E4%B8%8B%E8%AA%BF%E5%8F%8A%E8%9E%8D%E8%B3%87%E6%88%90%E6%9C%AC%E6%94%80%E5%8D%87) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 03:50
-- [미국 증시 동향 | SK하이닉스는 구체적인 계획이나 결정은 없다며 연내 미국에 D램 공장을 지을 것이라는 사실을 부인했다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418830/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+SK%E6%B5%B7%E5%8A%9B%E5%A3%AB%E5%90%A6%E8%AA%8D%E5%B9%B4%E5%85%A7%E8%B5%B4%E7%BE%8E%E5%BB%BADRAM%E5%BB%A0%EF%BC%8C%E7%A8%B1%E6%9C%AA%E6%9C%89%E5%85%B7%E9%AB%94%E8%A8%88%E5%8A%83%E5%8F%8A%E6%B1%BA%E5%AE%9A) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 03:40
-- [미국 증시 동향 | S&P500 지수는 연간 상승세를 반납했으며 AI 주식의 높은 평가로 인해 붕괴 위험에 대한 시장 우려가 촉발되었습니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418829/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E6%A8%99%E6%8C%87%E5%9B%9E%E5%90%90%E5%85%A8%E5%B9%B4%E6%BC%B2%E5%B9%85%EF%BC%8CAI%E8%82%A1%E9%AB%98%E4%BC%B0%E5%80%BC%E8%A7%B8%E7%99%BC%E5%B8%82%E5%A0%B4%E6%86%82%E5%B4%A9%E7%9B%A4%E9%A2%A8%E9%9A%AA) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 03:30
-- [미국 증시 동향 | 아크인베스트먼트는 최근 스페이스X 지분을 늘렸는데 주가가 고점 대비 40% 이상 하락했다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418828/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E6%96%B9%E8%88%9F%E6%8A%95%E8%B3%87%E9%80%A3%E6%97%A5%E5%A2%9E%E6%8C%81SpaceX%EF%BC%8C%E8%82%A1%E5%83%B9%E8%BC%83%E9%AB%98%E4%BD%8D%E6%8A%98%E8%AE%93%E9%80%BE%E5%9B%9B%E6%88%90) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 03:20
-- [미국 증시 동향 | 닷컴 거품이 꺼진 지 26년 후, 인공지능 투자자들은 세 가지 주요 교훈을 배워야 합니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418825/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E7%A7%91%E7%B6%B2%E6%B3%A1%E6%B2%AB%E7%88%86%E7%A0%B426%E5%B9%B4%EF%BC%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%8A%95%E8%B3%87%E8%80%85%E6%87%89%E6%B1%B2%E5%8F%96%E4%B8%89%E5%A4%A7%E6%95%99%E8%A8%93) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 03:10
-- [미국 증시 동향 | 연준은 미국 주식 투자자들에게 강력한 신호를 보내고 있으며 AI 경제적 이익은 시장 충격과 공존합니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418824/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E8%81%AF%E5%84%B2%E5%B1%80%E5%90%91%E7%BE%8E%E8%82%A1%E6%8A%95%E8%B3%87%E8%80%85%E7%99%BC%E5%87%BA%E5%BC%B7%E7%83%88%E8%A8%8A%E8%99%9F%EF%BC%8CAI%E7%B6%93%E6%BF%9F%E6%95%88%E7%9B%8A%E8%88%87%E5%B8%82%E5%A0%B4%E9%9C%87%E7%9B%AA%E4%B8%A6%E5%AD%98) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 02:55
-- [미국 증시 동향 | 넷플릭스, 워너 브라더스에서 고위 임원 영입해 새로운 영화 사업부 모색](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418822/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91+%7C+Netflix%E6%8B%9B%E6%94%AC%E8%8F%AF%E7%B4%8D%E5%85%84%E5%BC%9F%E6%8E%A2%E7%B4%A2%E8%B3%87%E6%B7%B1%E9%AB%98%E5%B1%A4%EF%BC%8C%E7%B5%84%E5%BB%BA%E6%96%B0%E9%9B%BB%E5%BD%B1%E9%83%A8%E9%96%80) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 02:45
-- [페덱스, 보잉제화물기 16기를 구입 노후화한 기재의 갱신=미국 개별 종목](https://kabutan.jp/news/marketnews/?b=n202612020034) — 🇯🇵 일본 · 株探 · 12/02 02:17
-- [미국 증시 동향 | 2027년 Renaissance Technology의 상위 5대 보유 종목이 공개되며 마이크론, 알파벳 및 AMD가 포함됩니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418816/%E7%BE%8E%E8%82%A1%E5%8B%95%E5%90%91%7C%E6%96%87%E8%97%9D%E5%BE%A9%E8%88%88%E7%A7%91%E6%8A%802027%E5%B9%B4%E4%BA%94%E5%A4%A7%E6%8C%81%E8%82%A1%E6%9B%9D%E5%85%89%EF%BC%8C%E7%BE%8E%E5%85%89%E3%80%81Alphabet%E5%8F%8AAMD%E5%85%A5%E5%88%97) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 02:05
-- [S&P500(SPX)은 3개월 연속 하락세를 보일 것으로 보이나 연준 금리 인상 가능성이 95%에 달해 상승세를 위협합니다.](https://finance.yahoo.com/markets/stocks/articles/p-500-spx-looks-snap-142015908.html) — 🇺🇸 미국 · Yahoo Finance · 12/01 23:20
-- [빅테크는 잊어버리세요. S&P500의 헤비급 기업 3곳은 퇴직자에게 계속해서 배당금을 지급하고 있습니다.](https://finance.yahoo.com/markets/stocks/articles/forget-big-tech-3-p-134739998.html) — 🇺🇸 미국 · Yahoo Finance · 12/01 22:47
-- [Tech Chaos, 2022년 이후 최고의 월스트리트 옵션 베팅 제공](https://www.bloomberg.com/news/articles/2026-12-01/tech-chaos-gives-hot-wall-street-options-bet-best-run-since-2022) — 🇺🇸 미국 · Bloomberg.com · 12/01 22:42
-- [월스트리트 전문가에 따르면 지금 매수해야 할 5개 주식](https://www.kiplinger.com/investing/wall-street-experts-top-stocks-to-buy-now) — 🌍 세계 · Kiplinger · 12/01 22:30
-- [미국 증시는 내년에 "큰 반등"을 볼 수 있을까요? Societe Generale: 3월은 금리인상 종점, AI 투자 본선 전환 필요!](https://m.cls.cn/detail/2550437) — 🇨🇳 중국 · 财联社电报 · 12/01 20:14
-- [미국 주식의 AI 스토리지 부문은 지난 금요일 마이크론 테크놀로지가 7.60% 상승하는 등 큰 폭으로 상승했다. 미국 증시 마감 리뷰](https://m.21jingji.com/article/20261130/herald/e6e9b1f31b57d68a3552e8a20ad389c1_zaker.html) — 🇨🇳 중국 · 21财经 · 12/01 19:23
 
 ## 🧬 나스닥 바이오
 
 보유: TIGER 미국나스닥바이오
 
+- 🔥3 [강팡생물이 다시 5% 이상 상승했습니다! 이워시, 3단계서 K드럭 정면승부, 모건스탠리: 해외 유망주에 대한 자신감 회복 희망! 홍콩 스톡커넥트 혁신신약 ETF China Universal (159570) 지수는 추세를 거스르고 거의 1% 상승했습니다.](https://www.jiemian.com/article/15400067.html) — 🇨🇳 중국 · Jiemian.com · 12/02 16:13
 - 🔥2 [펠리벤처캐피탈 법률설명회/내년 상반기 상장 신청, 글로벌 회복 사업 기회 포착 위해 바이오 6대 분야 집중](https://money.udn.com/money/story/5612/9915845) — 🇹🇼 대만 · 經濟日報 · 12/02 16:35
 - 🔥2 [혁신적인 의약품은 혁신에 작별을 고합니다: 식품의약국(FDA)은 "진정한 최초"를 목표로 주요 혁신 프로젝트 카탈로그를 구축할 계획입니다.](https://www.21jingji.com/article/20261201/herald/e648c89fe87831be3a5436c6daca45c9.html) — 🇨🇳 중국 · 21财经 · 12/01 15:06
 - 🔥2 [Genting Xinyao(01952.HK)의 in vivo CAR-T 제품인 EVM18003 주사제가 FDA로부터 임상시험 승인을 받았습니다.](https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1557310/latest-news/AAFN) — 🇭🇰 홍콩 · AAstocks · 12/01 10:14
 - 🔥2 [CICC: 글로벌 출시와 상업화에 초점을 맞춘 혁신의약품 산업의 추세는 분명하다](https://m.36kr.com/newsflashes/4092900752917001) — 🇨🇳 중국 · 36Kr · 11/30 17:00
-- 🔥2 [낮은 평가와 높은 수익률을 모두 고려해 법인은 이 바이오텍 주식의 목표주가를 높였다.](https://money.udn.com/money/story/11074/9910716) — 🇹🇼 대만 · 經濟日報 · 11/30 14:33
-- ['FDA 심사자료' 해외 공유…K-바이오 진출 탄력?](https://www.newsis.com/view/NISX20261203_0003894115) — 🇰🇷 한국 · 뉴시스 · 12/03 11:29 🆕
-- [아케소의 해외 협력 파이프라인은 긍정적인 진전을 이루었으며 홍콩 혁신신약 ETF Boshi(520690) 추적 지수가 상승하며 2% 이상 상승했습니다.](https://m.jiemian.com/article/15403047.html) — 🇨🇳 중국 · Jiemian.com · 12/03 10:35 🆕
-- [하이난 자유무역항 1년 폐쇄 | 두 도시 이야기에서 혁신적인 약품은 “Made in Hainan”입니다](http://www.hi.chinanews.com.cn/hnnew/2026-12-03/749850.html) — 🇨🇳 중국 · 中国新闻网 · 12/03 10:32 🆕
-- [홍콩 주식 변동 | 해외 지도 작성 시 낮은 가치 평가, 생명공학 주식 종합 시가 상승, Yaojie Ankang 8% 이상 상승](https://www.aastocks.com/tc/stocks/news/aafn-con/GLH2791682L/popular-news/GLH) — 🇭🇰 홍콩 · AAstocks · 12/03 10:31 🆕
-- [징타이테크놀로지(Jingtai Technology)가 자체 개발한 혁신신약 KQTD-126, 중국 IND 신청](https://www.jiemian.com/article/15402695.html) — 🇨🇳 중국 · Jiemian.com · 12/03 10:13 🆕
-- [Bezos는 GRAIL(GRAL) 출시를 도왔습니다. 암 혈액 검사가 FDA 승인을 받을 수 있을까요?](https://finance.yahoo.com/healthcare/articles/bezos-helped-launch-grail-gral-005910023.html) — 🇺🇸 미국 · Yahoo Finance · 12/03 09:59 🆕
+- [중국물류구매연합회: 2026년 제약산업의 전반적인 발전은 안정될 것이다](https://www.jiemian.com/article/15404202.html) — 🇨🇳 중국 · Jiemian.com · 12/03 14:22 🆕
+- [독일-영국 바이오텍의 악성 복수 신약, 인간 임상 1상 승인](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMYTk5UEp5WVFOZld0YjNvd29xcG8tSzFPZDdENW5WczBaaWRLdFpiUzhZcjVFaWRGcDBiWWtVTmV6WFBtQVg1dkp4R0pSdFRMQlJ0OUlVUGJOUdIBX0FVX3lxTE96WkF1MnNtR2E3V2cwTWdKM202bndVUmlLSlJVSWpWa1h5aUViMTVnWnlXN2JjZ2hjckVzUkE2c2pzYkdnRU9OZ25rQnZ0VUFxUjdUaXNVZG1TdXc2dmRj?oc=5) — 🇹🇼 대만 · 經濟日報 · 12/03 13:20 🆕
+- [mRNA 종양 백신 기술은 획기적인 발전을 이루었으며 백신 ETF Harvest(562860)는 백신 R&D, 생산 및 생명공학 산업 체인의 원클릭 레이아웃을 갖추고 있습니다.](https://www.jiemian.com/article/15403712.html) — 🇨🇳 중국 · Jiemian.com · 12/03 12:04 🆕
+- [최근에는 글로벌 제약 블록버스터 거래가 집중적으로 이루어지고 있으며, 항셍 Medical ETF Harvest(159557)는 홍콩 주식 의료 부문에 중점을 두고 있습니다.](https://www.jiemian.com/article/15403699.html) — 🇨🇳 중국 · Jiemian.com · 12/03 11:57 🆕
+- ['FDA 심사자료' 해외 공유…K-바이오 진출 탄력?](https://www.newsis.com/view/NISX20261203_0003894115) — 🇰🇷 한국 · 뉴시스 · 12/03 11:29
+- [홍콩 주식의 의약품 개념이 전체적으로 강화되고 있습니다. 기관: 홍콩 주식에서 혁신적인 제약 산업 체인의 가치가 계속해서 공개되고 있습니다 | 홍콩 주식의 변화](https://www.21jingji.com/article/20261203/herald/02d676b2611c1b35134656c10a989cfb.html) — 🇨🇳 중국 · 21财经 · 12/03 11:25 🆕
+- [의료보험 카탈로그 확대와 혁신신약의 해외 도입 가속화가 가속화되고 있다. 해당 세션에서는 Southern Fund의 저비용 혁신 신약 ETF Southern(159858)이 활성화되었습니다.](https://www.jiemian.com/article/15403260.html) — 🇨🇳 중국 · Jiemian.com · 12/03 11:21 🆕
+- [아케소의 해외 협력 파이프라인은 긍정적인 진전을 이루었으며 홍콩 혁신신약 ETF Boshi(520690) 추적 지수가 상승하며 2% 이상 상승했습니다.](https://m.jiemian.com/article/15403047.html) — 🇨🇳 중국 · Jiemian.com · 12/03 10:35
+- [하이난 자유무역항 1년 폐쇄 | 두 도시 이야기에서 혁신적인 약품은 “Made in Hainan”입니다](http://www.hi.chinanews.com.cn/hnnew/2026-12-03/749850.html) — 🇨🇳 중국 · 中国新闻网 · 12/03 10:32
+- [홍콩 주식 변동 | 해외 지도 작성 시 낮은 가치 평가, 생명공학 주식 종합 시가 상승, Yaojie Ankang 8% 이상 상승](https://www.aastocks.com/tc/stocks/news/aafn-con/GLH2791682L/popular-news/GLH) — 🇭🇰 홍콩 · AAstocks · 12/03 10:31
+- [징타이테크놀로지(Jingtai Technology)가 자체 개발한 혁신신약 KQTD-126, 중국 IND 신청](https://www.jiemian.com/article/15402695.html) — 🇨🇳 중국 · Jiemian.com · 12/03 10:13
+- [Bezos는 GRAIL(GRAL) 출시를 도왔습니다. 암 혈액 검사가 FDA 승인을 받을 수 있을까요?](https://finance.yahoo.com/healthcare/articles/bezos-helped-launch-grail-gral-005910023.html) — 🇺🇸 미국 · Yahoo Finance · 12/03 09:59
 - [Boston Scientific, SEISMIQ™ 4CE 관상동맥 혈관내 쇄석술 카테터에 대한 FDA 승인 획득](https://markets.ft.com/data/announce/detail?dockey=600-202612021811PR_NEWS_USPRX____NE04684-1) — 🌍 세계 · Financial Times · 12/03 08:11
-- [성인 제2형 당뇨병을 위한 유일한 경구용 GLP-1 펩타이드인 노보의 Ozempic® 알약이 이제 더 높은 25mg 용량으로 FDA 승인을 받았습니다 – 회사 발표 - FT.com](https://markets.ft.com/data/announce/detail?dockey=1330-1001316645en-55GPSBG3VTF3SL5OPQ672141SK) — 🌍 세계 · Financial Times · 12/03 07:07 🆕
+- [성인 제2형 당뇨병을 위한 유일한 경구용 GLP-1 펩타이드인 노보의 Ozempic® 알약이 이제 더 높은 25mg 용량으로 FDA 승인을 받았습니다 – 회사 발표 - FT.com](https://markets.ft.com/data/announce/detail?dockey=1330-1001316645en-55GPSBG3VTF3SL5OPQ672141SK) — 🌍 세계 · Financial Times · 12/03 07:07
 - [(GAM) 서밋 테라퓨틱스 ① FDA 승인 거절 열흘 만에 V자 반등](https://www.newspim.com/news/view/20261203000018) — 🇰🇷 한국 · 뉴스핌 · 12/03 01:04
 - [Illumina는 일라이릴리의 Retevmo®에 대한 동반 진단 도구로서 TruSight™ 종합 종양학에 대한 FDA 확대 승인을 확보했습니다 – 회사 발표 - FT.com](https://markets.ft.com/data/announce/detail?dockey=600-202612020915PR_NEWS_USPRX____LA09968-1) — 🌍 세계 · Financial Times · 12/02 23:15
 - [SPDR S&P Biotech ETF(XBI) 옵션 체인](https://uk.finance.yahoo.com/quote/XBI/options/?date=1823558400&straddle=false&type=all) — 🇺🇸 미국 · Yahoo Finance UK · 12/02 19:59
@@ -382,11 +352,10 @@
 - [18:01:07 (정책 및 해외진출 공동지원으로 혁신의약품 부문 가치회복 지원, 홍콩증권연계 혁신의약품 ETF 이팡다(E Fund)(159316) 투자기회 주목)](https://www.cls.cn/detail/2550908) — 🇨🇳 중국 · 财联社 · 12/02 19:01
 - [Ascletis는 미국에서 ASC36_37i FDC에 대한 1상 임상 연구를 시작했다고 발표했습니다. 아밀린 수용체, GLP-1R, GIPR, GCGR을 표적으로 하는 4타겟 효능제 펩타이드가 비만 치료를 위해 월 1회~분기 1회라는 업계 최초의 기술이 될 것으로 기대된다.](https://money.udn.com/money/story/123828/9916162) — 🇹🇼 대만 · 經濟日報 · 12/02 19:00
 - [Qure AI, 폐, 심장 위험을 평가하는 AI 도구에 대해 미국 FDA 승인 획득](https://health.economictimes.indiatimes.com/amp/news/diagnostics/qure-ai-secures-us-fda-nod-for-ai-tools-assessing-lung-heart-risks/136365668) — 🇺🇸 미국 · ET HealthWorld · 12/02 17:14
-- [강팡생물이 다시 5% 이상 상승했습니다! 이워시, 3단계서 K드럭 정면승부, 모건스탠리: 해외 유망주에 대한 자신감 회복 희망! 홍콩 스톡커넥트 혁신신약 ETF China Universal (159570) 지수는 추세를 거스르고 거의 1% 상승했습니다.](https://www.jiemian.com/article/15400067.html) — 🇨🇳 중국 · Jiemian.com · 12/02 16:13
 - [진첸제약(Jinchen Pharmaceutical)과 광저우중의약대학 동관병원(Dongguan Hospital)이 공식적으로 제제 R&D 및 전환에 관한 협력 협약을 체결하고 공동 제약 연구 기지 개소식을 거행했습니다.](https://money.udn.com/money/story/123828/9915413) — 🇹🇼 대만 · 經濟日報 · 12/02 14:00
 - [Abbott Laboratories(ABT)는 새로운 FDA 승인을 받은 후 가격이 저렴합니까?](https://finance.yahoo.com/healthcare/articles/abbott-laboratories-abt-cheap-fda-191058843.html) — 🇺🇸 미국 · Yahoo Finance · 12/02 04:10
-- [주목해야 할 생명공학 주식 및 제약 산업 뉴스](https://www.investors.com/news/technology/biotech-and-pharma-industry-and-stock-news-merk-bristol-myers-amgn-gilead/) — 🇺🇸 미국 · Investor's Business Daily · 12/02 02:30
 - [Azurity Pharmaceuticals는 대장 수술 후 수술 부위 감염을 줄이기 위해 BACFENSSI®(독시사이클린 하이드클레이트)에 대한 FDA 승인을 발표했습니다.](https://finance.yahoo.com/healthcare/articles/azurity-pharmaceuticals-announces-fda-approval-173000069.html) — 🇺🇸 미국 · Yahoo Finance · 12/02 02:30
+- [주목해야 할 생명공학 주식 및 제약 산업 뉴스](https://www.investors.com/news/technology/biotech-and-pharma-industry-and-stock-news-merk-bristol-myers-amgn-gilead/) — 🇺🇸 미국 · Investor's Business Daily · 12/02 02:30
 - [Sinopharm, 혁신적인 약물의 수익화 가속화 | 홍콩경제신문](https://invest.hket.com/article/4234175/%E4%B8%AD%E7%94%9F%E8%A3%BD%E8%97%A5%E5%8A%A0%E9%80%9F%E5%89%B5%E6%96%B0%E8%97%A5%E8%AE%8A%E7%8F%BE?mtc=70013) — 🇭🇰 홍콩 · 香港經濟日報HKET · 12/02 01:14
 - [Abbott, 뇌졸중 위험이 있는 심방세동 환자를 치료하기 위한 차세대 Amulet™ 360 장치에 대한 FDA 승인 획득 – 회사 발표 - FT.com](https://markets.ft.com/data/announce/detail?dockey=600-202612010900PR_NEWS_USPRX____NY08882-1) — 🌍 세계 · Financial Times · 12/01 23:00
 - [존슨 앤 존슨(JNJ)은 FDA 승인이 논쟁을 불러일으키면서 공정 가치보다 42% 낮을 수 있습니다.](https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-could-42-130844146.html) — 🇺🇸 미국 · Yahoo Finance · 12/01 22:08
@@ -416,9 +385,6 @@
 - [Anke Bio: 회사의 혁신적인 주사제 AK2405가 약물 임상 시험 승인을 받았습니다.](https://www.jiemian.com/article/15392254.html) — 🇨🇳 중국 · Jiemian.com · 11/30 20:57
 - [Haoding은 이익을 위해 새로운 약물을 추가합니다! 자회사 보툴리눔 톡신 신약 3상 성공, 주가 상한가](https://money.udn.com/money/story/11074/9912234) — 🇹🇼 대만 · 經濟日報 · 11/30 17:00
 - [Tonghua Jinma 선형 밀봉 보드, 현지 혁신 제약 회사는 어떻게 장기적인 가치를 실현할 수 있습니까?](https://www.21jingji.com/article/20261130/herald/b53d295ffbc8a984c5a15ce0c30e465d.html) — 🇨🇳 중국 · 21财经 · 11/30 16:22
-- [머스크가 설립한 뇌-컴퓨터 인터페이스 회사 뉴럴링크(Neuralink)는 미국 FDA의 승인을 받았으며 ALS 환자를 대상으로 핵심 임상시험을 실시할 예정이다. 마비된 참가자들은 이미 자신의 생각을 통해 "GTA 6"을 플레이했습니다.](https://www.nbd.com.cn/articles/2026-11-27/4660505.html) — 🇨🇳 중국 · 每日经济新闻 · 11/30 15:54
-- [루핀, 항생제 달바반신(Dalbavancin)에 대해 FDA 승인 획득](https://pharma.economictimes.indiatimes.com/amp/news/drug-approvals-and-launches/lupin-gets-fda-nod-for-antibiotic-dalbavancin/136283324) — 🇺🇸 미국 · ETPharma · 11/30 14:41
-- [InnoCheng Jianhua의 소아 고형종양 적응증 승인! 글로벌 3상 등록 완료, Ascentage Pharmaceuticals 18% 급등, Science and Technology Innovation Drug ETF China Universal(589120) 지수가 거의 2% 상승하여 이틀 연속 상승에 영향을 미쳤습니다.](https://www.jiemian.com/article/15389502.html) — 🇨🇳 중국 · Jiemian.com · 11/30 13:21
 
 ## 🔋 2차전지
 
@@ -428,11 +394,10 @@
 - 🔥6 [에코프로비엠 유증에 10월 주식발행 4배 이상↑…올 들어 최대](https://www.yna.co.kr/amp/view/AKR20261130161100002) — 🇰🇷 한국 · 연합뉴스 · 12/01 06:00
 - 🔥6 [Jin Liancheng, 이중 엔진 레이아웃 납축 배터리 및 리튬 배터리 재활용 사업 기회인 Mingren 인수를 위해 100% 주식 교환 발표](https://udn.com/news/story/7241/9911530?from=udn-ch1_breaknews-1-0-news) — 🇹🇼 대만 · UDN · 11/30 20:56
 - 🔥5 [반도체·이차전지부터 설탕·커피까지…내년 88개 품목 할당관세](https://stock.mk.co.kr/news/view/1209579) — 🇰🇷 한국 · 매일경제 마켓 · 12/02 08:30
+- 🔥3 [베이징: 전고체 배터리 등 새로운 배터리 기술의 연구 개발을 촉진하고 실증 적용을 촉진합니다.](https://www.jiemian.com/article/15401773.html) — 🇨🇳 중국 · Jiemian.com · 12/02 20:42
 - 🔥3 [iM증권 "LG에너지솔루션 목표주가 하향, 글로벌 증시 하락 반영"](https://www.businesspost.co.kr/BP?command=article_view&num=453340) — 🇰🇷 한국 · 비즈니스포스트 · 12/01 10:15
-- 🔥3 ['차이나 뉴스' 텐센트, CATL 등 대표단, 중국전국공상민영기업연합회 기초연구 강화 심포지엄 참석](https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=china&newsid=20261130755) — 🇭🇰 홍콩 · etnet 經濟通 · 11/30 14:46
-- 🔥2 [CATL(300750.SZ)은 어제 거의 7억 위안을 들여 A주 329억7800만주를 재매입했습니다.](https://www.aastocks.com/tc/stocks/news/aafn-news/NOW.1557763/2) — 🇭🇰 홍콩 · AAstocks · 12/03 09:49 🆕
+- 🔥2 [CATL(300750.SZ)은 어제 거의 7억 위안을 들여 A주 329억7800만주를 재매입했습니다.](https://www.aastocks.com/tc/stocks/news/aafn-news/NOW.1557763/2) — 🇭🇰 홍콩 · AAstocks · 12/03 09:49
 - 🔥2 [(속보) '국내생산 세액공제에 전기차 포함' 법안 본회의 통과](https://www.hankyung.com/article/2026120257657) — 🇰🇷 한국 · 한국경제 · 12/02 21:35
-- 🔥2 [베이징: 전고체 배터리 등 새로운 배터리 기술의 연구 개발을 촉진하고 실증 적용을 촉진합니다.](https://www.jiemian.com/article/15401773.html) — 🇨🇳 중국 · Jiemian.com · 12/02 20:42
 - 🔥2 [DHL Supply Chain, 인도 전역에 EV, 배터리 물류 네트워크 출시](https://manufacturing.economictimes.indiatimes.com/news/industry/dhl-supply-chain-launches-ev-battery-logistics-network-across-india/136364591) — 🇺🇸 미국 · ET Manufacturing · 12/02 16:45
 - 🔥2 [“나라 지킨 헌신에 보답”… 포스코퓨처엠, 참전유공자 10명에 맞춤정장 선물](https://www.etoday.co.kr/news/view/2655953?trc=right_categori_news) — 🇰🇷 한국 · 이투데이 · 12/02 15:49
 - 🔥2 [CATL 특허 전쟁은 선완다를 겨냥하고, 배터리 업계 관심 게임은 심화](https://companies.caixin.com/2026-12-02/102510897.html) — 🇨🇳 중국 · 财新 · 12/02 12:56
@@ -444,18 +409,22 @@
 - 🔥2 [(모닝 리포트) "LG에너지솔루션, 북미 ESS 성장 수혜 지속…매수 유지"](https://www.newspim.com/news/view/20261201000041) — 🇰🇷 한국 · 뉴스핌 · 12/01 08:14
 - 🔥2 [LG엔솔, 中 신규 법인 세우고 ESS 영토 확장 |](https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4447296) — 🇰🇷 한국 · 연합인포맥스 · 11/30 18:59
 - 🔥2 [철도청 및 기타 부서: 2027년까지 에너지 저장 리튬 배터리 철도 운송 채널이 효과적으로 개방되고 전력 리튬 배터리 철도 운송 규모가 대폭 확대됩니다.](https://www.jiemian.com/article/15391480.html) — 🇨🇳 중국 · Jiemian.com · 11/30 18:05
-- 🔥2 [중국전국공상연합회에서는 텐센트, CATL, Shandong Weiqiao 등이 참석한 가운데 민간기업 심포지엄을 개최했습니다.](https://www.thepaper.cn/newsDetail_forward_34591938) — 🇨🇳 중국 · ThePaper.cn · 11/30 14:48
-- [전고체전지 국가표준사업, 폴리불화물 다중한계업! 양산을 앞두고 촉매 집약적](https://m.jiemian.com/article/15403462.html) — 🇨🇳 중국 · Jiemian.com · 12/03 11:45 🆕
-- [(금요아침) 이차전지와 에너지 하베스팅, 그리고 겨울철 안전접지의 삼중주](https://www.electimes.com/news/articleView.html?idxno=375517) — 🇰🇷 한국 · 전기신문 · 12/03 11:39 🆕
-- [화학 ETF 펑화(159870)의 기초 지수는 전자 특수 가스, 리튬 배터리 소재, 토목 폭발 개념이 시장을 주도하면서 1.3% 이상 상승했습니다.](https://m.jiemian.com/article/15403499.html) — 🇨🇳 중국 · Jiemian.com · 12/03 11:33 🆕
-- ['A-Share Focus' CATLA 주가는 먼저 상승했다가 하락해 어제 약 7억 위안의 주식을 매입했습니다.](http://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=china&newsid=20261203826) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 11:29 🆕
-- [리튬전고체 배터리 및 배터리팩 안전기술규격 국가표준 제정회의 개최 예정](https://m.jiemian.com/article/15403038.html) — 🇨🇳 중국 · Jiemian.com · 12/03 10:45 🆕
-- [CATL(03750)은 거래가격 323.2달러, 자본투자 1632만 달러에 50,500주를 대규모로 매도했다.](https://www.aastocks.com/tc/stocks/news/aamm-news/AAT26120336/1) — 🇭🇰 홍콩 · AAstocks · 12/03 10:42 🆕
-- [코스피, 외국인 매수에 5390선 돌파…전선·2차전지株 강세](http://www.jemin.com/news/articleView.html?idxno=849524) — 🇰🇷 한국 · 제민일보 · 12/03 10:22 🆕
-- ["Lun Tan Zhongshi"BYD는 최근 몇 년 동안 새로운 최저치를 기록했습니다. 매수 19885/매도 19616에 주목하세요](https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261203104) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 10:17 🆕
-- [CITIC 증권: 2027년 리튬 가격 예측 범위를 70,000~100,000위안/톤으로 하향 조정](https://www.aastocks.com/tc/stocks/news/aafn-con/GLH2791507L/latest-news/GLH) — 🇭🇰 홍콩 · AAstocks · 12/03 09:20 🆕
-- [앤비티에스, 무음극 리튬메탈 배터리 상용화 속도…청주 생산시설 구축](https://www.etnews.com/20261203000027) — 🇰🇷 한국 · 전자신문 · 12/03 09:14 🆕
-- [배터리 빌려 타면‥국산 전기차 얼마나 싸질까?](https://imnews.imbc.com/replay/2026/nwtoday/article/6870528_37012.html) — 🇰🇷 한국 · MBC 뉴스 · 12/03 06:54 🆕
+- [유엔은 글로벌 배터리 모니터링의 첫 번째 버전을 출시했습니다. 대만의 1인당 폐배터리 양은 세계 평균보다 높습니다.](https://news.ltn.com.tw/news/life/breakingnews/5661865) — 🇹🇼 대만 · 自由時報 · 12/03 15:43 🆕
+- [KIST 전북분원·전북대, 12월 17일 기술상담회…탄소복합·이차전지 유망기술 20건 소개](https://www.etnews.com/20261203000347) — 🇰🇷 한국 · 전자신문 · 12/03 15:05 🆕
+- [이동채 에코프로 창업주 “내년 흑자 유지 최우선 과제”](https://www.etnews.com/20261203000239) — 🇰🇷 한국 · 전자신문 · 12/03 13:35 🆕
+- [리튬 전고체 배터리 및 배터리 팩의 안전 기술 규격에 관한 국가 표준 발족회의가 다음 주 목요일에 개최될 것으로 전해졌다.](https://www.aastocks.com/tc/stocks/news/aafn-news/NOW.1557854/2) — 🇭🇰 홍콩 · AAstocks · 12/03 13:17 🆕
+- [BYD 아이 오브 더 갓(Eye of the God)이란? 측면주차, 창고외 원격제어, 토지시장충돌 전액보상|산업종합|산업경제](https://udn.com/news/story/7241/9915741) — 🇹🇼 대만 · UDN · 12/03 13:00 🆕
+- [전고체전지 국가표준사업, 폴리불화물 다중한계업! 양산을 앞두고 촉매 집약적](https://m.jiemian.com/article/15403462.html) — 🇨🇳 중국 · Jiemian.com · 12/03 11:45
+- [(금요아침) 이차전지와 에너지 하베스팅, 그리고 겨울철 안전접지의 삼중주](https://www.electimes.com/news/articleView.html?idxno=375517) — 🇰🇷 한국 · 전기신문 · 12/03 11:39
+- [화학 ETF 펑화(159870)의 기초 지수는 전자 특수 가스, 리튬 배터리 소재, 토목 폭발 개념이 시장을 주도하면서 1.3% 이상 상승했습니다.](https://m.jiemian.com/article/15403499.html) — 🇨🇳 중국 · Jiemian.com · 12/03 11:33
+- ['A-Share Focus' CATLA 주가는 먼저 상승했다가 하락해 어제 약 7억 위안의 주식을 매입했습니다.](http://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=china&newsid=20261203826) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 11:29
+- [리튬전고체 배터리 및 배터리팩 안전기술규격 국가표준 제정회의 개최 예정](https://m.jiemian.com/article/15403038.html) — 🇨🇳 중국 · Jiemian.com · 12/03 10:45
+- [CATL(03750)은 거래가격 323.2달러, 자본투자 1632만 달러에 50,500주를 대규모로 매도했다.](https://www.aastocks.com/tc/stocks/news/aamm-news/AAT26120336/1) — 🇭🇰 홍콩 · AAstocks · 12/03 10:42
+- [코스피, 외국인 매수에 5390선 돌파…전선·2차전지株 강세](http://www.jemin.com/news/articleView.html?idxno=849524) — 🇰🇷 한국 · 제민일보 · 12/03 10:22
+- ["Lun Tan Zhongshi"BYD는 최근 몇 년 동안 새로운 최저치를 기록했습니다. 매수 19885/매도 19616에 주목하세요](https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261203104) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 10:17
+- [CITIC 증권: 2027년 리튬 가격 예측 범위를 70,000~100,000위안/톤으로 하향 조정](https://www.aastocks.com/tc/stocks/news/aafn-con/GLH2791507L/latest-news/GLH) — 🇭🇰 홍콩 · AAstocks · 12/03 09:20
+- [앤비티에스, 무음극 리튬메탈 배터리 상용화 속도…청주 생산시설 구축](https://www.etnews.com/20261203000027) — 🇰🇷 한국 · 전자신문 · 12/03 09:14
+- [배터리 빌려 타면‥국산 전기차 얼마나 싸질까?](https://imnews.imbc.com/replay/2026/nwtoday/article/6870528_37012.html) — 🇰🇷 한국 · MBC 뉴스 · 12/03 06:54
 - [초등학생을 위한 과학: 시립대 교수, 고성능 배터리 연구 - 20261203 - 교육](https://news.mingpao.com/pns/%E6%95%99%E8%82%B2/article/20261203/s00011/1796227577708/%E5%B0%8F%E5%AD%B8%E7%94%9F%E7%9A%84%E7%A7%91%E5%AD%B8-%E5%9F%8E%E5%A4%A7%E6%95%99%E6%8E%88%E7%A0%94-%E9%AB%98%E6%80%A7%E8%83%BD%E9%9B%BB%E6%B1%A0) — 🇭🇰 홍콩 · 明報新聞網 · 12/03 05:30
 - [항셍지수는 실적 부진으로 137포인트 하락세를 이어갔다. 자동차주가 하락세를 주도했다. BYD는 7% 하락했다.](https://www.stheadline.com/daily-finance/3643670/%E6%81%92%E6%8C%87%E4%B9%8F%E5%8A%9B%E7%BA%8C%E6%8C%AB137%E9%BB%9E-%E8%BB%8A%E8%82%A1%E9%A0%98%E8%B7%8C%E6%AF%94%E4%BA%9E%E8%BF%AA%E6%8F%927) — 🇭🇰 홍콩 · 星島頭條 · 12/03 04:00
 - [Voltaiq 전문가들은 AI, 빠른 EV 배터리 개발 속도를 따라가기 위한 민첩한 엔지니어링 핵심이라고 말합니다.](https://auto.economictimes.indiatimes.com/news/industry/ai-agile-engineering-key-to-keeping-pace-with-faster-ev-battery-development-say-voltaiq-experts/136383206) — 🇺🇸 미국 · ET Auto · 12/03 03:29
@@ -463,7 +432,7 @@
 - [혼다는 미국 계획을 폐기한 후 EV 성장을 위해 인도로 눈을 돌립니다.](https://www.reuters.com/business/autos-transportation/honda-turns-india-ev-growth-after-scrapping-us-plans-2026-12-02/) — 🇺🇸 미국 · Reuters · 12/03 01:31
 - [토요타의 전기 하이랜더는 미국에서 생산된 EV 배터리를 사용하여 315마일의 주행 거리를 제공합니다.](https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/?extended-comments=1) — 🇺🇸 미국 · Electrek · 12/03 00:25
 - [CATL은 약 7억 위안을 들여 A주 329만8000주를 재매입하는 등 다시 조치를 취했다. 약 68억 위안이 환매돼 취소될 예정이다.](https://www.stcn.com/live/video-detail/27216.html) — 🇨🇳 중국 · 证券时报网 · 12/02 23:39
-- [BYD의 중국 첫 픽업트럭이 출시됐다.](https://www.yicai.com/news/103464949.html) — 🇨🇳 중국 · 第一财经 · 12/02 23:04 🆕
+- [BYD의 중국 첫 픽업트럭이 출시됐다.](https://www.yicai.com/news/103464949.html) — 🇨🇳 중국 · 第一财经 · 12/02 23:04
 - [테슬라, 11월 중국산 전기차 판매량 전년 동기 대비 1.1% 감소](https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/) — 🇺🇸 미국 · Reuters · 12/02 21:43
 - [CATL: 2615만9300주를 환매해 총 자금 68억1000만 위안을 사용했다.](https://news.cnyes.com/news/id/6678458) — 🇹🇼 대만 · 鉅亨網 · 12/02 21:07
 - [CATL은 중고차 딜러를 상대로 소송을 제기하여 라이벌을 표적으로 삼을 것으로 보입니다.](https://www.caixinglobal.com/2026-12-02/catl-looks-to-be-targeting-rival-with-lawsuit-against-used-car-dealer-102511061.html) — 🇺🇸 미국 · Caixin Global · 12/02 19:35
@@ -471,7 +440,7 @@
 - [브라질의 배터리 추진은 재생에너지 과잉 문제를 해결하지 못할 것입니다](https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-battery-push-won-t-solve-its-excess-renewables-problem) — 🇺🇸 미국 · Bloomberg.com · 12/02 19:00
 - [한국메탈실리콘, 韓·濠 기업과 '실리콘 코팅 분리막' 공동 개발](https://www.mt.co.kr/industry/2026/12/02/2026120216352727961) — 🇰🇷 한국 · 머니투데이 · 12/02 18:02
 - [LG엔솔, 日 혼다용 각형 배터리 투자 본격화](https://www.thelec.kr/news/articleView.html?idxno=66249) — 🇰🇷 한국 · 디일렉 · 12/02 17:22
-- [(홍콩 주식 마감) 항셍 지수 137포인트 하락, BYD 약 7% 하락, 즈푸AI 약 6% 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지) 및 Huahong이 추세를 뒤집고 상승(지속 업데이트)](https://inews.hket.com/article/4234335/%E3%80%90%E6%B8%AF%E8%82%A1%E6%94%B6%E5%B8%82%E3%80%91%E6%81%92%E6%8C%87%E8%B7%8C137%E9%BB%9E%E3%80%80%E6%AF%94%E4%BA%9E%E8%BF%AA%E8%B7%8C%E8%BF%917-%E3%80%80%E6%99%BA%E8%AD%9C%E8%B7%8C%E8%BF%916-%E3%80%80%E4%B8%AD%E8%8A%AF%E3%80%81%E8%8F%AF%E8%99%B9%E9%80%86%E5%B8%82%E5%8D%87%EF%BC%88%E4%B8%8D%E6%96%B7%E6%9B%B4%E6%96%B0%EF%BC%89?mtc=20023) — 🇭🇰 홍콩 · 香港經濟日報HKET · 12/02 17:13
+- [(홍콩 주식 마감) 항셍 지수 137포인트 하락, BYD 약 7% 하락, 즈푸AI 약 6% 하락, SMIC(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지)(중신궈지) 및 Huahong이 추세를 뒤집고 상승(지속 업데이트)](https://inews.hket.com/article/4234335/%E3%80%90%E6%B8%AF%E8%82%A1%E6%94%B6%E5%B8%82%E3%80%91%E6%81%92%E6%8C%87%E8%B7%8C137%E9%BB%9E%E3%80%80%E6%AF%94%E4%BA%9E%E8%BF%AA%E8%B7%8C%E8%BF%917-%E3%80%80%E6%99%BA%E8%AD%9C%E8%B7%8C%E8%BF%916-%E3%80%80%E4%B8%AD%E8%8A%AF%E3%80%81%E8%8F%AF%E8%99%B9%E9%80%86%E5%B8%82%E5%8D%87%EF%BC%88%E4%B8%8D%E6%96%B7%E6%9B%B4%E6%96%B0%EF%BC%89?mtc=20023) — 🇭🇰 홍콩 · 香港經濟日報HKET · 12/02 17:13
 - [전국 동력 배터리 10개 중 1개는 리양에서 생산되지만, 이 배터리의 가격은 리양이 아니다.](https://www.21jingji.com/article/20261202/herald/c643b0e17d7e95698dc7c47d49454db8.html) — 🇨🇳 중국 · 21财经 · 12/02 16:03
 - [글로벌 점유율 반토막 난 2차전지...증권가가 꼽은 반등 재료는](https://www.hankyung.com/article/202612024617i) — 🇰🇷 한국 · 한국경제 · 12/02 15:55
 - [수디벨로퍼스, 엔비디아 인셉션 선정… 이차전지 사용 기반 장비 통합 관제](https://www.dt.co.kr/article/12098533) — 🇰🇷 한국 · www.dt.co.kr · 12/02 15:26
@@ -500,10 +469,6 @@
 - [CATL, Amperex TestAnalytic Center에 글로벌 배터리 테스트 통합](https://www.electrive.com/2026/12/01/catl-consolidates-global-battery-testing-under-amperex-testanalysis-centre/) — 🇺🇸 미국 · electrive.com · 12/01 23:02
 - [BYD의 신에너지차 판매량은 첫 11개월 동안 전년 동기 대비 1.44% 감소했습니다.](https://www.jiemian.com/article/15396592.html) — 🇨🇳 중국 · Jiemian.com · 12/01 20:35
 - [Zhijie의 200,000번째 차량이 조립 라인에서 출시되고 Hongmeng Zhixing이 차세대 고래 배터리 플랫폼 출시 | 주간 자동차 뉴스](https://www.yicai.com/news/103462706.html) — 🇨🇳 중국 · 第一财经 · 12/01 19:43
-- [에코프로비엠, 악재는 끝나가지만 이미 너무 떨어진 듯…목표가 48%↓-다올](https://www.mt.co.kr/stock/2026/11/30/2026113008593747571) — 🇰🇷 한국 · 머니투데이 · 12/01 18:56
-- ["상하이/선전 증권 후계" CATL, 심천 증권 후계에서 활발히 거래되는 상위 10개 주식 중 1위를 차지](https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261201510) — 🇭🇰 홍콩 · etnet 經濟通 · 12/01 18:45
-- [광저우선물거래소: 탄산리튬선물 지정 배송창고 조정](https://www.yicai.com/news/103462570.html) — 🇨🇳 중국 · 第一财经 · 12/01 18:21
-- [리튬 이온 전지를 소방서에서 회수 오사카시 “곤란하면 반입해” (오사카부)](https://www.asahi.com/articles/ASVD122W7VD1PTIL004M.html) — 🇯🇵 일본 · 朝日新聞 · 12/01 18:13
 
 ## ⚡ 전고체배터리·ESS
 
@@ -511,24 +476,29 @@
 
 - 🔥4 [엔플로우, 휴머노이드용 배터리소재 양산 추진](https://biz.heraldcorp.com/article/10956398) — 🇰🇷 한국 · 헤럴드경제 · 12/02 10:50
 - 🔥3 [(특징주) 엠플러스, 정부 전고체 배터리 초격차 기술 집중 지원…글로벌 고객사 수주 부각에 상승세](https://www.etoday.co.kr/news/view/2655770) — 🇰🇷 한국 · 이투데이 · 12/02 11:12
+- 🔥3 ["삼성SDI, 전기차 배터리 넘어 ESS로…내년 영업익 1.7兆" iM증권](https://www.fnnews.com/news/202612011130321392) — 🇰🇷 한국 · 파이낸셜뉴스 · 12/02 05:29
 - 🔥2 [글로벌 에너지 저장 배터리 팩 가격은 23% 상승했습니다. 내년에는 비용절감 여지가 얼마나 될까요?](https://m.yicai.com/news/103464675.html) — 🇨🇳 중국 · 第一财经 · 12/02 20:11
-- 🔥2 ["삼성SDI, 전기차 배터리 넘어 ESS로…내년 영업익 1.7兆" iM증권](https://www.fnnews.com/news/202612011130321392) — 🇰🇷 한국 · 파이낸셜뉴스 · 12/02 05:29
 - 🔥2 [삼성SDI, 소듐 배터리 수명 18배 늘렸다…국제 학술지 논문 게재](https://www.sedaily.com/article/20121173) — 🇰🇷 한국 · 서울경제 · 12/01 12:12
 - 🔥2 [Dunhuang Guoshengxingmou 에너지 저장 발전소가 완공되어 전력망에 연결되었습니다.](http://www.gs.xinhuanet.com/20261201/524bbe2590e141bc94be2ad7f78a2097/c.html) — 🇨🇳 중국 · 新华网-甘肃 · 12/01 10:02
 - 🔥2 [보도자료 : Sustech가 애그리 게이터를 담당하는 쿠라다시, 츠지 · 혼고 스마트 자산이 공동으로 운영하는 계통용 축전소가 사이타마에서 본격 운전 개시 (PR TIMES)](https://mainichi.jp/articles/20261130/pr2/00m/020/965000c) — 🇯🇵 일본 · 毎日新聞 · 11/30 16:23
-- [금융 혁신은 새로운 에너지 저장 능력을 강화합니다. 산업은행 상하이 지점, 상하이 주 전력망 측에서 최초의 민간 에너지 저장 프로젝트 대출 체결](https://www.jiemian.com/article/15403587.html) — 🇨🇳 중국 · Jiemian.com · 12/03 12:09 🆕
-- [Yuanxin Energy Storage (09621) 주가는 5.247% 상승했으며 현재 가격은 HK$27.68입니다.](https://www.aastocks.com/tc/stocks/news/aamm-news/AAR261203425/1) — 🇭🇰 홍콩 · AAstocks · 12/03 11:16 🆕
-- [삼성SDI, LFP 배터리 기반 ESS 솔루션 미국 첫 출하](https://www.koreaherald.com/article/10957886) — 🇺🇸 미국 · The Korea Herald · 12/03 11:12 🆕
-- [홍콩 주식 변동 | Guoxia 기술은 시장 초기에 10% 이상 상승하여 Kelin Electric과 협력하여 마이크로그리드 및 에너지 저장 트랙을 배치했습니다.](https://www.aastocks.com/tc/stocks/news/glh-news/GLH2791707L/1) — 🇭🇰 홍콩 · AAstocks · 12/03 10:40 🆕
-- [닛창 그룹(3440)：도호쿠 클린 에너지 39합동회사 이와테현 야와타히라시에서 태양광 발전 설비와 축전지 설비를 일체화한 발전소의 건설에 착수 2026년 12월 3일(적시 공개) ：닛케이 회사 정보](https://www.nikkei.com/nkd/disclosure/tdnr/20261203591092/) — 🇯🇵 일본 · 日本経済新聞 · 12/03 10:30 🆕
-- [Haichen: 장기 에너지 저장 트랙의 역행적 혁신](http://jjckb.xinhuanet.com/20261203/a1dcd96496ff480aaf842e5cdde44fa2/c.html) — 🇨🇳 중국 · 经济参考报 · 12/03 09:43 🆕
+- [13:09:56 (전고체전지 국가표준사업 신설, 배터리 ETF 이팡다(E Fund)(159175) 기초지수 반나절 만에 0.9% 상승)](https://www.cls.cn/detail/2551707) — 🇨🇳 중국 · 财联社 · 12/03 14:09 🆕
+- [비하인드 에너지저장 보조금 정책 출시 1년 만에 국내 배터리셀 제조사 제안 - 기업정보](https://www.ctee.com.tw/news/20261203700879-431202) — 🇹🇼 대만 · 工商時報 · 12/03 13:31 🆕
+- [베이징의 녹색 및 저탄소 산업의 총 규모는 수조에 달할 것입니다! 전고체 배터리 상승, Zizhu Hi-Tech 상한가](https://www.21jingji.com/article/20261203/herald/3c337eba814d256d91f167a06a1d333e.html) — 🇨🇳 중국 · 21财经 · 12/03 12:38 🆕
+- [사업계획을 한 번만의 평가로 끝낼 수 없다. 전력망용 배터리(ESS)의 채산을 안건마다 매월 확인하는 계속 분석 서비스 「BALEEN Track」의 안내를 개시](https://news.google.com/rss/articles/CBMia0FVX3lxTE8wU1BMbUt0SUlsMTBHcGNvVjRHS01iOU5fSnpGNkM5ZmVtWjBHNDNBZVItSFZmSXVBdHhjMldxSjhmMHNaYVFnekxJeGFoUk56d0VNYmkwZHl1RFFKTnBhRVIwc2JIdzlBRUJr?oc=5) — 🇯🇵 일본 · 時事ドットコム · 12/03 12:16 🆕
+- [금융 혁신은 새로운 에너지 저장 능력을 강화합니다. 산업은행 상하이 지점, 상하이 주 전력망 측에서 최초의 민간 에너지 저장 프로젝트 대출 체결](https://www.jiemian.com/article/15403587.html) — 🇨🇳 중국 · Jiemian.com · 12/03 12:09
+- [Yuanxin Energy Storage (09621) 주가는 5.247% 상승했으며 현재 가격은 HK$27.68입니다.](https://www.aastocks.com/tc/stocks/news/aamm-news/AAR261203425/1) — 🇭🇰 홍콩 · AAstocks · 12/03 11:16
+- [삼성SDI, LFP 배터리 기반 ESS 솔루션 미국 첫 출하](https://www.koreaherald.com/article/10957886) — 🇺🇸 미국 · The Korea Herald · 12/03 11:12
+- [홍콩 주식 변동 | Guoxia 기술은 시장 초기에 10% 이상 상승하여 Kelin Electric과 협력하여 마이크로그리드 및 에너지 저장 트랙을 배치했습니다.](https://www.aastocks.com/tc/stocks/news/glh-news/GLH2791707L/1) — 🇭🇰 홍콩 · AAstocks · 12/03 10:40
+- [닛창 그룹(3440)：도호쿠 클린 에너지 39합동회사 이와테현 야와타히라시에서 태양광 발전 설비와 축전지 설비를 일체화한 발전소의 건설에 착수 2026년 12월 3일(적시 공개) ：닛케이 회사 정보](https://www.nikkei.com/nkd/disclosure/tdnr/20261203591092/) — 🇯🇵 일본 · 日本経済新聞 · 12/03 10:30
+- [Haichen: 장기 에너지 저장 트랙의 역행적 혁신](http://jjckb.xinhuanet.com/20261203/a1dcd96496ff480aaf842e5cdde44fa2/c.html) — 🇨🇳 중국 · 经济参考报 · 12/03 09:43
 - [셰플러가 5MPa 가압의 차재 전 고체 전지 모듈을 공개, 휴머노이드용도 : 전동화](https://monoist.itmedia.co.jp/mn/articles/2612/03/news047.html) — 🇯🇵 일본 · MONOist · 12/03 06:30
 - [데이터 센터와 축전지 시설 정비를 우에다시가 규제에 무질서한 개발이나 소음 방지 목적](https://www.shinmai.co.jp/news/article/gf01dc7ve84qj6e1ga87jac0) — 🇯🇵 일본 · 信濃毎日新聞デジタル · 12/03 06:03
 - [BTM 에너지 저장 장치의 연간 목표는 35%에 불과합니다 - 산업 특별 이슈 - Industrial and Commercial Times](https://www.chinatimes.com/newspapers/20261203000389-260210) — 🇹🇼 대만 · 中時新聞網 · 12/03 05:10
 - [110-kV 변전소에 배터리 에너지 저장 시스템 적용](https://www.powermag.com/application-of-battery-energy-storage-systems-in-110-kv-substations/) — 🇺🇸 미국 · POWER Magazine · 12/03 00:39
 - [관찰│에너지 저장 산업의 경쟁은 '스택'에서 추가 기술 혁신으로 전환되었습니다. 지형을 변화시키는 변수는 무엇인가?](https://www.thepaper.cn/newsDetail_forward_34609793) — 🇨🇳 중국 · ThePaper.cn · 12/02 23:45
 - [관세와 공급망 현지화로 인해 비용이 상승하고, 북미 지역의 배터리 팩 가격이 세계에서 가장 많이 상승합니다.](https://www.thepaper.cn/newsDetail_forward_34610216) — 🇨🇳 중국 · ThePaper.cn · 12/02 23:03
-- [베이징, 수소에너지·전고체전지·페로브스카이트 관련 문서 발행…](https://jnzstatic.cs.com.cn/zzb/htmlInfo/139820.html) — 🇨🇳 중국 · 中国证券报 · 12/02 21:11 🆕
+- [혼잡한 독립형 에너지 저장 산업에서 '최초의 금 단지'를 만든 사람은 누구입니까?](https://www.jiemian.com/article/15298691.html) — 🇨🇳 중국 · Jiemian.com · 12/02 22:57 🆕
+- [베이징, 수소에너지·전고체전지·페로브스카이트 관련 문서 발행…](https://jnzstatic.cs.com.cn/zzb/htmlInfo/139820.html) — 🇨🇳 중국 · 中国证券报 · 12/02 21:11
 - [Kelin Electric, Guoxia Technology와 손잡고 'AI+' 에너지 저장의 모든 시나리오에서 협력 심화](https://www.21jingji.com/article/20261202/herald/17acd33332d0b5e69963059f85d612ac.html) — 🇨🇳 중국 · 21财经 · 12/02 20:35
 - [축전지 시설 신고, 지노시의 경관심 “이의 없음” 답신](https://www.shinmai.co.jp/news/article/gf01dc7vpdkqj6e1ga87jbu0) — 🇯🇵 일본 · 信濃毎日新聞デジタル · 12/02 20:34
 - [글로벌 에너지 저장 배터리 팩 가격 23% 상승](https://www.aastocks.com/tc/stocks/news/aafn-con/GLH2790544L/latest-news/GLH) — 🇭🇰 홍콩 · AAstocks · 12/02 20:22
@@ -536,6 +506,7 @@
 - [국가발전개혁위원회의 가격, 비용, 인증 센터는 에너지 저장 산업에 대한 연구를 수행하기 위해 중국 화학 및 물리 전력 공급 산업 협회의 에너지 저장 응용 분과로 이동했습니다.](https://www.jiemian.com/article/15401545.html) — 🇨🇳 중국 · Jiemian.com · 12/02 19:36
 - [총 투자액이 6억 위안을 초과합니다! 카슈가르 경제개발구 대규모 독립 에너지 저장 프로젝트 개시](http://www.xj.chinanews.com.cn/ziyuan/2026-12-02/detail-ihfnqrwy4022800.shtml) — 🇨🇳 중국 · 中新网·新疆 · 12/02 19:27
 - [Shanxi의 장남: 에너지 신산업의 클러스터 발전을 돕기 위해 에너지 저장 프로젝트가 가동됩니다.](http://www.sx.chinanews.com.cn/news/2026/1202/253002.html) — 🇨🇳 중국 · 山西新闻网 · 12/02 19:05
+- [차세대 배터리 격전지 바다…中잰걸음, 韓 신중 모드](https://www.edaily.co.kr/News/Read?newsId=04319766645674584&mediaCodeNo=257) — 🇰🇷 한국 · 이데일리 · 12/02 18:13 🆕
 - [팩토리얼, 전고체전지 주요 파트너 또 확보](https://www.electrive.com/2026/12/02/factorial-secures-another-major-partner-for-solid-state-batteries/) — 🌍 세계 · electrive.com · 12/02 18:09
 - [일본 에너지 저장 장치의 막대한 이익 시대가 끝났고 대만 제조업체에 대한 압력이 강화되었습니다! 수익 감소, 정보 보안 bp 상승, 이중 압력 등장](https://www.wealth.com.tw/articles/31384cd8-6863-4c4d-a177-f01865eba7b5) — 🇹🇼 대만 · 財訊 · 12/02 18:00
 - [그리드 안정성이 이사회의 우선순위가 되면서 배터리 에너지 저장 시장은 2034년까지 1,610억 달러로 4배 증가 | 포춘 비즈니스 인사이트](https://finance.yahoo.com/energy/articles/battery-energy-storage-market-quadruple-080000854.html) — 🇺🇸 미국 · Yahoo Finance · 12/02 17:00
@@ -585,6 +556,7 @@
 - 🔥16 [두산에너빌리티 500MW급 고양창릉복합발전소 건설 수주, 계약금액 5418억](https://www.businesspost.co.kr/BP?command=article_view&num=453314) — 🇰🇷 한국 · 비즈니스포스트 · 11/30 19:44
 - 🔥13 [“5년 새 전력기기 대미 수출 4배…美 변전·송전 수입시장서 韓 2위”](https://biz.heraldcorp.com/article/10955999) — 🇰🇷 한국 · 헤럴드경제 · 12/02 07:24
 - 🔥4 [(특징주) 美 에너지 인프라 인허가 개혁법안 통과…전선·전력기기株 강세](https://www.newspim.com/news/view/20261202000302) — 🇰🇷 한국 · 뉴스핌 · 12/02 09:50
+- 🔥2 [AI 전력 수요가 증가하고, 글로벌 전력망이 오래된 전력망을 새로운 전력망으로 대체하고 있으며, 중발전 그룹은 중장기 전망에 대해 낙관하고 있습니다.](https://money.udn.com/money/amp/story/5607/9917421) — 🇹🇼 대만 · 經濟日報 · 12/03 12:18 🆕
 - 🔥2 [다올證 “美송전망 건설 지연 위험↓, 초고압 변압기 수요 확대…효성중공업 최선호주”](https://www.popcornnews.net/news/articleView.html?idxno=142525) — 🇰🇷 한국 · 팝콘뉴스 · 12/03 08:01
 - 🔥2 [에너지 서밋 포럼/관리자 Gong Mingxin: AI 시대의 컴퓨팅 파워는 국가의 힘이며 향후 10년 내에 전원 공급이 준비됩니다.](https://udn.com/news/story/7238/9916712) — 🇹🇼 대만 · UDN · 12/03 05:27
 - 🔥2 [에너지 서밋 포럼/대만 전력 총책임자 Kuo Tianhe: 4개 당사자가 협력하여 '통합 전력망' 구축](https://udn.com/news/story/7238/9916537) — 🇹🇼 대만 · UDN · 12/03 04:50
@@ -599,12 +571,17 @@
 - 🔥2 [특징주, 두산에너빌리티-데이터센터 테마 상승세에 4.2% ↑](https://stock.mk.co.kr/news/view/1208821) — 🇰🇷 한국 · 매일경제 마켓 · 12/01 09:57
 - 🔥2 [화타이증권: 전력망 투자의 실질적인 성장을 위한 '15차 5개년 계획' 계획은 분명하며 UHV는 방어 및 성장 속성을 모두 갖추고 있습니다.](https://m.yicai.com/news/103461066.html) — 🇨🇳 중국 · 第一财经 · 12/01 09:00
 - 🔥2 [중국 본토, 국가 통합 전력거래 시장 완성을 앞두고 있어 AI 데이터센터 경쟁력 제고 기대 | 글로벌 금융 | 글로벌](https://udn.com/news/story/6811/9912070) — 🇹🇼 대만 · UDN · 12/01 08:09
-- [미국 AI 데이터 센터 속도 저하, TECO는 변압기, 배전반 및 동남아시아 AIDC로 전환](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlId=1&id=0000776897_OEV7W6EQL2M7TC6IX3NGR) — 🇹🇼 대만 · DIGITIMES · 12/03 11:45 🆕
-- [구글은 조지아에 데이터 센터를 구축하는 데 HK$1326억을 지출했습니다. 새 주지사의 "유예"에 맞서 전력망 비용 자체를 지불하겠다는 약속 | 홍콩경제신문](https://inews.hket.com/article/4235016/google-17b-georgia-data-center-googl) — 🇭🇰 홍콩 · 香港經濟日報HKET · 12/03 11:15 🆕
-- [AI 전력 수요 급증…미국, 에너지 인허가 대수술 (ESG 뉴스 5)](https://magazine.hankyung.com/business/article/202612036800b) — 🇰🇷 한국 · 한경매거진 · 12/03 11:04 🆕
-- [도쿄전력이 외부 자본을 과반 받아들이고](https://www.nikkei.com/article/DGXZQOUC241090U6A121C2000000/) — 🇯🇵 일본 · 日本経済新聞 · 12/03 11:00 🆕
-- [내년 국방예산 72조6559억 확정, 사상 첫 '70조 시대' 열고 핵잠·KF-21·AI 전력 본격화](https://www.fnnews.com/news/202612030950571896) — 🇰🇷 한국 · 파이낸셜뉴스 · 12/03 10:07 🆕
-- [고수익 공공주 전략｜5~10%로 전력주와 물주를 모아라! 입장료는 1000위안 정도로 저렴해 4대 부문 핵심지표를 해체했다.](https://wealth.hket.com/article/4234594/%E9%AB%98%E6%81%AF%E5%85%AC%E7%94%A8%E8%82%A1%E6%94%BB%E7%95%A5%EF%BD%9C%E9%9B%BB%E5%8A%9B%E8%82%A1%E3%80%81%E6%B0%B4%E5%8B%99%E8%82%A15%E5%8E%98%E8%87%B310%E5%8E%98%E5%90%88%E9%9B%86%EF%BC%81%E5%85%A5%E5%A0%B4%E8%B2%BB%E4%BD%8E%E8%87%B3%E5%8D%83%E5%85%83%E3%80%80%E6%8B%86%E8%A7%A34%E5%A4%A7%E6%9D%BF%E5%A1%8A%E6%A0%B8%E5%BF%83%E6%8C%87%E6%A8%99?mtc=b0027) — 🇭🇰 홍콩 · 香港經濟日報HKET · 12/03 09:30 🆕
+- [코스피 6거래일 연속 상승...5,500선 회복·전력기기주 급등](https://www.m-economynews.com/news/article.html?no=73950) — 🇰🇷 한국 · M이코노미뉴스 · 12/03 15:56 🆕
+- [효성중공업, 글로벌 송배전 시설 확충에 변압기 사업 관심](http://www.jemin.com/news/articleView.html?idxno=849553) — 🇰🇷 한국 · 제민일보 · 12/03 13:55 🆕
+- [후루카와 전기공업주가 일시 11.9% 높은 구글의 데이터센터 대형 투자 받음](https://www.nikkei.com/article/DGXZQOFL033UB0T01C26A2000000/) — 🇯🇵 일본 · 日本経済新聞 · 12/03 13:39 🆕
+- [(장중수급포착) 효성중공업, 외국인 6일 연속 순매수행진... 주가 +12.62%](https://www.newspim.com/news/view/20261203000877) — 🇰🇷 한국 · 뉴스핌 · 12/03 13:30 🆕
+- [미국 AI 데이터 센터 속도 저하, TECO는 변압기, 배전반 및 동남아시아 AIDC로 전환](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlId=1&id=0000776897_OEV7W6EQL2M7TC6IX3NGR) — 🇹🇼 대만 · DIGITIMES · 12/03 11:45
+- [구글은 조지아에 데이터 센터를 구축하는 데 HK$1326억을 지출했습니다. 새 주지사의 "유예"에 맞서 전력망 비용 자체를 지불하겠다는 약속 | 홍콩경제신문](https://inews.hket.com/article/4235016/google-17b-georgia-data-center-googl) — 🇭🇰 홍콩 · 香港經濟日報HKET · 12/03 11:15
+- [AI 전력 수요 급증…미국, 에너지 인허가 대수술 (ESG 뉴스 5)](https://magazine.hankyung.com/business/article/202612036800b) — 🇰🇷 한국 · 한경매거진 · 12/03 11:04
+- [도쿄전력이 외부 자본을 과반 받아들이고](https://www.nikkei.com/article/DGXZQOUC241090U6A121C2000000/) — 🇯🇵 일본 · 日本経済新聞 · 12/03 11:00
+- [내년 국방예산 72조6559억 확정, 사상 첫 '70조 시대' 열고 핵잠·KF-21·AI 전력 본격화](https://www.fnnews.com/news/202612030950571896) — 🇰🇷 한국 · 파이낸셜뉴스 · 12/03 10:07
+- [키움증권 "HD현대일렉트릭 변압기 증설효과 내년 하반기 본격화, 2028년까지 실적 급증 전망"](https://www.businesspost.co.kr/BP?command=article_view&num=453560) — 🇰🇷 한국 · 비즈니스포스트 · 12/03 09:57 🆕
+- [고수익 공공주 전략｜5~10%로 전력주와 물주를 모아라! 입장료는 1000위안 정도로 저렴해 4대 부문 핵심지표를 해체했다.](https://wealth.hket.com/article/4234594/%E9%AB%98%E6%81%AF%E5%85%AC%E7%94%A8%E8%82%A1%E6%94%BB%E7%95%A5%EF%BD%9C%E9%9B%BB%E5%8A%9B%E8%82%A1%E3%80%81%E6%B0%B4%E5%8B%99%E8%82%A15%E5%8E%98%E8%87%B310%E5%8E%98%E5%90%88%E9%9B%86%EF%BC%81%E5%85%A5%E5%A0%B4%E8%B2%BB%E4%BD%8E%E8%87%B3%E5%8D%83%E5%85%83%E3%80%80%E6%8B%86%E8%A7%A34%E5%A4%A7%E6%9D%BF%E5%A1%8A%E6%A0%B8%E5%BF%83%E6%8C%87%E6%A8%99?mtc=b0027) — 🇭🇰 홍콩 · 香港經濟日報HKET · 12/03 09:30
 - [급등하는 전력株...美 데이터센터 리스크 완화에 인허가 법안 통과로 투자 확대 기대도](https://www.chosun.com/economy/money/2026/12/03/63ZGNJJKFVAFLNVQFTHBYIWQT4/) — 🇰🇷 한국 · 조선일보 · 12/03 08:43
 - [(오늘의 증권가 콜) 전력기기 목표주가 희비 교차 ... LS일렉트릭 美 데이터센터 수주, HD현대일렉트릭 '밸류 하향'](https://www.hankyung.com/article/202612036104i) — 🇰🇷 한국 · 한국경제 · 12/03 08:21
 - [코스텍시스, RF 사업 다변화·신사업 육성…"AI 전력반도체·유리기판 사업 확대"](https://www.etoday.co.kr/news/view/2656114) — 🇰🇷 한국 · 이투데이 · 12/03 07:52
@@ -656,12 +633,6 @@
 - [2027년 신에너지 게임 2/데이터 센터, 전력 소비 지도 재작성 대만의 전력망이 큰 시험에 직면하다 | 심층보고서 | 특별주제](https://money.udn.com/money/story/124480/9913094) — 🇹🇼 대만 · 經濟日報 · 12/01 15:17
 - [지멘스에너지, 사우디에서 송전망 사업 수주 현지 공장 확장](https://jp.mobile.reuters.com/jp/world/europe/UUHFSRGCWFOYPBX2RMHGHHS44Q-2026-12-01/) — 🇯🇵 일본 · Reuters · 12/01 14:12
 - [드라이브 Gao Liben 상한가! 스페이스X와 Pelosi가 모두 베팅하고 있는 이 다크호스 AI 파워 주식의 유래는 무엇입니까? | 외신분석 | 국제](https://money.udn.com/money/story/122381/9912890?from=edn_VIP_index_side) — 🇹🇼 대만 · 經濟日報 · 12/01 14:03
-- [머스크·오라클도 꽂힌 연료전지…LS, AI 전력 부품 시장 정조준](https://www.sedaily.com/article/20121199) — 🇰🇷 한국 · 서울경제 · 12/01 13:34
-- [다동전력(Dadong Electric Power)은 수백억 건의 주문을 보호하고 미국 전력망을 공격하고 자사주 매입을 시작합니다.](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=776597) — 🇹🇼 대만 · DIGITIMES · 12/01 11:18
-- [(주요 은행의 의견) Robeco Priscilla Wu : AI 테마 초점이 칩에서 전기로 확장됩니다](https://inews.hket.com/article/4233677/%E3%80%90%E5%A4%A7%E8%A1%8C%E7%9C%8B%E6%B3%95%E3%80%91%E8%8D%B7%E5%AF%B6%E8%83%A1%E6%85%A7%E5%AB%BB%EF%BC%9AAI%E4%B8%BB%E9%A1%8C%E9%97%9C%E6%B3%A8%E9%BB%9E%E3%80%80%E7%94%B1%E8%8A%AF%E7%89%87%E5%BB%B6%E4%BC%B8%E8%87%B3%E9%9B%BB%E5%8A%9B?mtc=20038) — 🇭🇰 홍콩 · 香港經濟日報HKET · 12/01 10:32
-- [미국 연료전지 선두주 주가는 첫 이틀 동안 거의 40% 급등했다. SOFC는 AI 전원 공급 장치의 주류로 업그레이드될 것으로 예상됩니다.](https://www.cls.cn/detail/2550203) — 🇨🇳 중국 · 财联社 · 12/01 10:14
-- [중국 갤럭시증권: 전력망 장비 부문은 AIDC, 전력 장비, 액체 냉각이라는 세 가지 주요 방향에 중점을 두고 있습니다.](https://www.yicai.com/news/103461091.html) — 🇨🇳 중국 · 第一财经 · 12/01 10:13
-- [전력망 장비│인도 TMC, 초고압 변압기 공장 건립 자금 조달 계획, 단일 장치 용량이 약 70% 증가](https://news.cnyes.com/news/id/6676476) — 🇹🇼 대만 · 鉅亨網 · 12/01 09:30
 
 ## 🤖 로봇
 
@@ -676,10 +647,12 @@
 - 🔥3 [연간 생산량은 100,000을 초과할 것으로 예상됩니다. 중국 휴머노이드 로봇의 자신감은?](https://www.jiemian.com/video/AGUCMghmB2QBPVVl.html) — 🇨🇳 중국 · Jiemian.com · 12/01 18:31
 - 🔥3 ["Dahang" Daiwa: 유비테크 (09880.HK) Walker S3는 이전 세대보다 가격이 20~30% 저렴합니다.](https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1557391/latest-news/AAFN) — 🇭🇰 홍콩 · AAstocks · 12/01 13:15
 - 🔥3 [알프스 알파인, 야스카와 전기와 섬세한 파지를 실현하는 로봇 핸드용 촉각 센서의 공동 개발을 추진(Digital PR Platform)](https://mainichi.jp/articles/20261201/pls/00m/020/260000c) — 🇯🇵 일본 · 毎日新聞 · 12/01 10:01
-- 🔥2 [현대모비스 ‘CES 2027’서 휴머노이드 손 공개](https://www.joongang.co.kr/article/25484242) — 🇰🇷 한국 · 중앙일보 · 12/03 11:00 🆕
+- 🔥2 [딘타이펑은 내야에서 로봇을 활용합니다! 음식을 제공하는 것이 아니라 "하는 것"에 관한 것입니다. 그 뒤에 숨겨진 새로운 가치 평가는 놀랍습니다.](https://ec.ltn.com.tw/article/breakingnews/5661390) — 🇹🇼 대만 · 自由財經 · 12/03 12:14 🆕
+- 🔥2 [현대모비스 ‘CES 2027’서 휴머노이드 손 공개](https://www.joongang.co.kr/article/25484242) — 🇰🇷 한국 · 중앙일보 · 12/03 11:00
 - 🔥2 [보도자료: (일본발·성력화공장으로의 첫걸음) 「피지컬 AI」가 일본공장에 온다! 펀치 공업과 로봇 뱅크의 공동 창립으로 기존 공장을 일체 개축하지 않고 절력화를 목표로 하는 협업 프로젝트가 시동(PR TIMES)](https://mainichi.jp/articles/20261202/pr1/00m/020/283000c) — 🇯🇵 일본 · 毎日新聞 · 12/02 17:23
 - 🔥2 [삼성전자 휴머노이드에 '2개의 심장'…쉴새없이 일한다](https://www.thelec.kr/news/articleView.html?idxno=66253) — 🇰🇷 한국 · 디일렉 · 12/02 16:53
 - 🔥2 [IEI는 내년 수주 가시성이 높으며 AMD와 협력하여 휴머노이드 로봇을 목표로 하고 있습니다.](https://stock.ltn.com.tw/article/mzw5v6nbppkj) — 🇹🇼 대만 · 自由時報 · 12/02 16:49
+- 🔥2 [휴머노이드 로봇의 가치를 가늠하는 잣대를 바꿔야 할 때다](https://www.21jingji.com/article/20261202/herald/0e7379485aa0df13cff1e567718a5459.html) — 🇨🇳 중국 · 21财经 · 12/02 16:28
 - 🔥2 [항셍테크지수 주요 업그레이드 통합 ETN 020033으로 AI 컴퓨팅 성능 및 로봇 분야의 새로운 비즈니스 기회 포착](https://money.udn.com/money/story/5618/9914912) — 🇹🇼 대만 · 經濟日報 · 12/02 11:50
 - 🔥2 [배민 로봇, 99.2% 홀로 달렸다…“휴머노이드·드론 아우르는 플랫폼 구축”](https://biz.heraldcorp.com/article/10956095) — 🇰🇷 한국 · 헤럴드경제 · 12/02 08:44
 - 🔥2 [시의 로봇 연석은 트럼프에게 중국이 카드를 가지고 있음을 보여줍니다](https://www.bloomberg.com/news/articles/2026-12-01/xi-s-robot-curbs-show-trump-that-china-has-more-cards-to-play) — 🇺🇸 미국 · Bloomberg.com · 12/01 20:20
@@ -688,19 +661,29 @@
 - 🔥2 ['본토 산업' Xiaopeng 그룹: 로봇 사업 수익, 3~5년 내 자동차 추월할 수도](https://wantrich.chinatimes.com/news/20261201900113-420201) — 🇹🇼 대만 · 旺得富理財網 · 12/01 11:08
 - 🔥2 [(특징주) 에이엘로봇, 美 휴머노이드 시장 진출 추진·로봇주 강세에 13%대 급등](https://www.widedaily.com/news/articleView.html?idxno=305178) — 🇰🇷 한국 · 와이드경제 · 12/01 10:48
 - 🔥2 [휴머노이드 로봇 산업 체인의 상장 기업은 기술 연구 및 개발을 증가시킵니다.](https://www.jiemian.com/article/15392973.html) — 🇨🇳 중국 · Jiemian.com · 12/01 08:55
-- [심천 로봇 매장은 슈퍼마켓을 방문하는 것과 같으며 음식 배달이 일상 생활에 완전히 통합되어 있습니다.](https://news.tvbs.com.tw/tech/4060020) — 🇹🇼 대만 · TVBS新聞 · 12/03 12:00 🆕
-- ["과도한 감정 교류 제한"…中서 로봇 윤리설계 표준 추진](https://www.newsis.com/view/NISX20261203_0003893987) — 🇰🇷 한국 · 뉴시스 · 12/03 11:57 🆕
-- [(오늘 이 종목) 휴머노이드 OEM 진출 '삼현' · 덜 오른 반도체주 '이오테크닉스'](https://www.mt.co.kr/stock/2026/12/03/2026120311297073874) — 🇰🇷 한국 · 머니투데이 · 12/03 11:40 🆕
-- ["터미네이터"에 찬사를 보냅니다! 은퇴한 AI 로봇이 용광로에 뛰어든 모습 아놀드가 직접 버튼을 눌러 작별인사](https://def.ltn.com.tw/amp/article/breakingnews/5661440) — 🇹🇼 대만 · 自由軍武頻道 · 12/03 10:28 🆕
-- [(골든 리서치 리포트 컴퍼니 | 순이익 3년 만에 3배! 지능형 제조 장비 분야의 리더는 단말기, 컴퓨팅 성능, 휴머노이드 로봇의 삼중 공명을 환영합니다.](https://www.yicai.com/vip/news/103464417.html) — 🇨🇳 중국 · 第一财经 · 12/03 10:12 🆕
-- [(로봇 키맨 ②) '최연소 임원' 송시용 LG전자 전무, 그룹 미래 먹거리 책임진다](https://www.seoulfn.com/news/articleView.html?idxno=644639) — 🇰🇷 한국 · 서울파이낸스 · 12/03 10:00 🆕
-- ["중국 규정" 중국 본토는 사용자가 감정적 의존성을 갖도록 유도하는 것을 금지하는 휴머노이드 로봇의 윤리적 설계에 대한 국가 표준을 제정할 계획입니다.](https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261203750) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 09:58 🆕
-- [의수의 기술을 휴머노이드에 이탈리아 BionIT Labs：electronica 2026](https://eetimes.itmedia.co.jp/ee/articles/2612/03/news011.html) — 🇯🇵 일본 · EE Times Japan · 12/03 09:30 🆕
-- [CITIC 건설투자: 12월에는 물리AI와 로봇이 새로운 촉매제를 가져올 것으로 예상되며, 유동성 개선을 기대하며 롱매수 추천](https://www.yicai.com/news/103465351.html) — 🇨🇳 중국 · 第一财经 · 12/03 09:05 🆕
-- ["휴머노이드 해킹은 웹보다 샤레가 되지 않는다" 일본 로봇 벤처가 일부러 독자적인 칩을 만든 이유](https://www.itmedia.co.jp/news/article/2612/03/2000003652/) — 🇯🇵 일본 · ITmedia · 12/03 08:30 🆕
+- [Fanak (6954) : 자기 주식 취득 상황에 관한 공지 2026년 12월 3일 (적시 공개) : 닛케이 회사 정보 DIGITAL](https://www.nikkei.com/nkd/disclosure/tdnr/20261203591152/) — 🇯🇵 일본 · 日本経済新聞 · 12/03 15:30 🆕
+- [Xiaopeng Group의 휴머노이드 로봇의 가격은 30만 위안이 넘고 이윤율은 약 50%입니다.](https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=china&newsid=20261203754) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 15:22 🆕
+- [車 넘어 휴머노이드 넘본다…中 부품사들 '로봇' 제2 먹거리](https://www.news1.kr/industry/auto-industry/6375066) — 🇰🇷 한국 · 뉴스1 · 12/03 15:08 🆕
+- [日 브이스톤, 피지컬 AI 대응 바퀴형 휴머노이드 로봇 '에어제로' 출시](https://www.irobotnews.com/news/articleView.html?idxno=49929) — 🇰🇷 한국 · 로봇신문 · 12/03 14:09 🆕
+- ['급등락주' 루오시 로봇(03752)은 한때 20% 이상 상승해 50일선을 돌파해 현재 46.62위안에 거래되고 있다.](https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261203878) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 14:05 🆕
+- [야스카와 전기가 카메라 내장의 양팔 AI 로봇, 양손을 사용하는 복잡 작업을 자동화에: 산업용 로봇](https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html) — 🇯🇵 일본 · MONOist · 12/03 14:00 🆕
+- [휴머노이드 로봇, 중국 주하이 에어쇼에서 공개 | 양안 뉴스 | 양안](https://udn.com/news/story/7331/9917310) — 🇹🇼 대만 · UDN · 12/03 13:35 🆕
+- [로봇, 대규모 운영 및 유지보수 시대 진입: ToDesk 원격제어 엔터프라이즈 버전으로 관리 문제 해결](https://www.jiemian.com/article/15402668.html) — 🇨🇳 중국 · Jiemian.com · 12/03 12:41 🆕
+- [심천 로봇 매장은 슈퍼마켓을 방문하는 것과 같으며 음식 배달이 일상 생활에 완전히 통합되어 있습니다.](https://news.tvbs.com.tw/tech/4060020) — 🇹🇼 대만 · TVBS新聞 · 12/03 12:00
+- ["과도한 감정 교류 제한"…中서 로봇 윤리설계 표준 추진](https://www.newsis.com/view/NISX20261203_0003893987) — 🇰🇷 한국 · 뉴시스 · 12/03 11:57
+- [Global Transmission은 대만 해협 양쪽에서 동시에 생산을 확대하고 있습니다. 휴머노이드 팔을 갖춘 신제품 출시 예정 - 뉴스](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e83ddc21-76bc-42c7-892c-2f144b303208) — 🇹🇼 대만 · MoneyDJ · 12/03 11:53 🆕
+- [(오늘 이 종목) 휴머노이드 OEM 진출 '삼현' · 덜 오른 반도체주 '이오테크닉스'](https://www.mt.co.kr/stock/2026/12/03/2026120311297073874) — 🇰🇷 한국 · 머니투데이 · 12/03 11:40
+- ["터미네이터"에 찬사를 보냅니다! 은퇴한 AI 로봇이 용광로에 뛰어든 모습 아놀드가 직접 버튼을 눌러 작별인사](https://def.ltn.com.tw/amp/article/breakingnews/5661440) — 🇹🇼 대만 · 自由軍武頻道 · 12/03 10:28
+- [(골든 리서치 리포트 컴퍼니 | 순이익 3년 만에 3배! 지능형 제조 장비 분야의 리더는 단말기, 컴퓨팅 성능, 휴머노이드 로봇의 삼중 공명을 환영합니다.](https://www.yicai.com/vip/news/103464417.html) — 🇨🇳 중국 · 第一财经 · 12/03 10:12
+- [(로봇 키맨 ②) '최연소 임원' 송시용 LG전자 전무, 그룹 미래 먹거리 책임진다](https://www.seoulfn.com/news/articleView.html?idxno=644639) — 🇰🇷 한국 · 서울파이낸스 · 12/03 10:00
+- ["중국 규정" 중국 본토는 사용자가 감정적 의존성을 갖도록 유도하는 것을 금지하는 휴머노이드 로봇의 윤리적 설계에 대한 국가 표준을 제정할 계획입니다.](https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=latest&newsid=20261203750) — 🇭🇰 홍콩 · etnet 經濟通 · 12/03 09:58
+- [의수의 기술을 휴머노이드에 이탈리아 BionIT Labs：electronica 2026](https://eetimes.itmedia.co.jp/ee/articles/2612/03/news011.html) — 🇯🇵 일본 · EE Times Japan · 12/03 09:30
+- [“이제 대구하면 로봇 아이가”… 휴머노이드 핵심기지로 뛴다(로컬인사이드)](https://www.munhwa.com/article/11635890) — 🇰🇷 한국 · 문화일보 · 12/03 09:24 🆕
+- [CITIC 건설투자: 12월에는 물리AI와 로봇이 새로운 촉매제를 가져올 것으로 예상되며, 유동성 개선을 기대하며 롱매수 추천](https://www.yicai.com/news/103465351.html) — 🇨🇳 중국 · 第一财经 · 12/03 09:05
+- ["휴머노이드 해킹은 웹보다 샤레가 되지 않는다" 일본 로봇 벤처가 일부러 독자적인 칩을 만든 이유](https://www.itmedia.co.jp/news/article/2612/03/2000003652/) — 🇯🇵 일본 · ITmedia · 12/03 08:30
 - [(시판 전 마이다스: 휴머노이드 로봇이 다시 촉매작용을 받습니다. 반도체 세라믹 거대 기업은 생산 확대를 위해 막대한 돈을 지출합니다. 창신메모리(CXMT)는 이 회사를 9억에 매각합니다.](https://www.yicai.com/vip/news/103465304.html) — 🇨🇳 중국 · 第一财经 · 12/03 08:13
 - [(Biz 포커스) 삼성전자, CES 앞두고 단독행사 '더 퍼스트 룩' 개최…DX 비전·휴머노이드 첫 공개](https://www.newsian.co.kr/news/articleView.html?idxno=102529) — 🇰🇷 한국 · 뉴시안 · 12/03 08:10
-- [중국 로봇 회사인 로보테라(Robotera), 대규모 휴머노이드 출시를 주도하는 물류 허브를 확인하다](https://www.bloomberg.com/news/articles/2026-12-02/chinese-robot-firm-robotera-sees-logistics-hubs-driving-mass-humanoid-rollout) — 🇺🇸 미국 · Bloomberg.com · 12/03 06:00 🆕
+- [중국 로봇 회사인 로보테라(Robotera), 대규모 휴머노이드 출시를 주도하는 물류 허브를 확인하다](https://www.bloomberg.com/news/articles/2026-12-02/chinese-robot-firm-robotera-sees-logistics-hubs-driving-mass-humanoid-rollout) — 🇺🇸 미국 · Bloomberg.com · 12/03 06:00
 - [사람 대신 로봇 보낸다...우주 휴머노이드 과제는(김창영의 실리콘밸리 룩)](https://www.sedaily.com/article/20121791) — 🇰🇷 한국 · 서울경제 · 12/03 05:43
 - [주요국 방산업계, 군용 휴머노이드 개발 경쟁…독일·우크라이나·프랑스 가세](https://www.g-enews.com/article/Global-Biz/2026/12/20261203031838851620990b2dc5_1) — 🇰🇷 한국 · 글로벌이코노믹 · 12/03 03:21
 - [승률은 0.0181%! 유니트리는 오늘 신제품을 출시했으며 로봇 산업 체인은 가치 평가의 닻을 열었습니다.](https://www.cls.cn/detail/2450388) — 🇨🇳 중국 · 财联社 · 12/03 00:48
@@ -709,7 +692,6 @@
 - [일본 자동화 미래의 중심에 사람을 두다](https://partners.wsj.com/next-era-leaders/putting-people-at-the-center-of-japans-automation-future/) — 🇺🇸 미국 · WSJ · 12/02 16:58
 - [인사, 화낙](https://www.nikkei.com/article/DGXZTSJC30201_S6A201C2000000/) — 🇯🇵 일본 · 日本経済新聞 · 12/02 16:40
 - [애플은 자율 휴머노이드 로봇 제어 시스템인 HALO를 공개했으며, 물리적 AI의 구현이 가속화될 것으로 예상됩니다.](https://www.cls.cn/detail/2528403) — 🇨🇳 중국 · 财联社 · 12/02 16:38
-- [휴머노이드 로봇의 가치를 가늠하는 잣대를 바꿔야 할 때다](https://www.21jingji.com/article/20261202/herald/0e7379485aa0df13cff1e567718a5459.html) — 🇨🇳 중국 · 21财经 · 12/02 16:28
 - [(포토) 솔트룩스 휴머노이드 데이터 학습 솔루션은](https://www.etnews.com/20261202000468) — 🇰🇷 한국 · 전자신문 · 12/02 16:23
 - [모델과 데이터는 빠르게 발전하고 있지만 로봇은 실행단계에 머물러 있다. 로봇ETF인베스코(159559)는 무엇에 베팅하는가?](https://www.jiemian.com/article/15400122.html) — 🇨🇳 중국 · Jiemian.com · 12/02 16:13
 - [유니트리 Wang Xingxing의 방문은 시장의 주목을 끌었으며 Changhong은 4거래일 만에 3개의 제한 보드를 얻었습니다.](https://m.jiemian.com/article/15399255.html) — 🇨🇳 중국 · Jiemian.com · 12/02 15:57
@@ -733,14 +715,3 @@
 - [야스카와 전기, 경영 인력 육성](https://business.nikkei.com/atcl/gen/19/00961/) — 🇯🇵 일본 · 日経ビジネス電子版 · 12/02 06:39
 - [즈위안로봇 가치 두 달 만에 수백억 달러 상승했지만 홍콩 주식 기업공개(IPO)는 아직 성과가 없다.](https://m.36kr.com/p/4095006092657413) — 🇨🇳 중국 · 36Kr · 12/02 06:02
 - [파낙 창업가, 야스카와 전기도 큰 주목하는 코우미 "피지컬 AI"의 굉장한 ... 춤추는 로봇이 아니라 공장에서 일하는 현실 시선의 싸움 방법](https://toyokeizai.net/articles/-/966378?display=b) — 🇯🇵 일본 · 東洋経済オンライン · 12/02 06:00
-- [업계에 충격을! 중국, 경고 없이 로봇 수출 통제 대만 국가4족로봇팀](https://money.udn.com/money/story/5612/9914206?form=udn_ch2_common3_cate) — 🇹🇼 대만 · 經濟日報 · 12/02 04:33
-- [중국 수출 긴축, 로봇주 폭락, 유니트리 A 주가 8% 하락, 씨티그룹: 유비테크의 영향은 통제 가능](https://www.hkej.com/dailynews/finnews/article/4580324/%E4%B8%AD%E5%9C%8B%E6%94%B6%E7%B7%8A%E5%87%BA%E5%8F%A3+%E6%A9%9F%E6%A2%B0%E4%BA%BA%E8%82%A1%E5%B4%A9%E5%9C%8D) — 🇭🇰 홍콩 · 信報網站 · 12/02 02:52
-- [Proception은 Pro-1 로봇을 통해 손을 먼저 접근합니다.](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/) — 🌍 세계 · The Robot Report · 12/02 02:17
-- [글로벌 뉴스｜본토는 중량 및 환경 운영 기준을 명시하여 휴머노이드 로봇 및 관련 기술의 수출을 제한합니다.](https://www.etnet.com.hk/www/tc/us-stocks/news-article/418804/%E7%92%B0%E7%90%83%E5%8B%95%E6%85%8B%7C%E5%85%A7%E5%9C%B0%E9%99%90%E5%88%B6%E4%BA%BA%E5%BD%A2%E6%A9%9F%E6%A2%B0%E4%BA%BA%E5%8F%8A%E7%9B%B8%E9%97%9C%E6%8A%80%E8%A1%93%E5%87%BA%E5%8F%A3%EF%BC%8C%E5%88%97%E6%98%8E%E9%87%8D%E9%87%8F%E5%8F%8A%E7%92%B0%E5%A2%83%E6%93%8D%E4%BD%9C%E6%A8%99%E6%BA%96) — 🇭🇰 홍콩 · etnet 經濟通 · 12/02 01:15
-- [중국 본토가 카드 로봇 공급망에 조치를 취합니까? 테슬라 옵티머스가 가장 먼저 맞을까? 새로운 금지 조치의 영향 분석 | 본토 정치 및 경제 | 양안](https://money.udn.com/money/story/5603/9914268) — 🇹🇼 대만 · 經濟日報 · 12/02 00:33
-- [中 소비자용 휴머노이드 생태계 조성...프라임봇, IP 창작 대회 열렸다](https://www.irobotnews.com/news/articleView.html?idxno=49896) — 🇰🇷 한국 · 로봇신문 · 12/02 00:03
-- [中 유니트리, 둥펑-화웨이와 맞손...휴머노이드를 車 판매에 투입](https://www.irobotnews.com/news/articleView.html?idxno=49898) — 🇰🇷 한국 · 로봇신문 · 12/02 00:01
-- [유니트리 Wang Xingxing: 가정용 로봇은 미래에 다른 산업을 능가할 것으로 예상됩니다 | 본토 주식 관점 | 양안](https://money.udn.com/money/story/5604/9914074?form=udn_ch2_common3_cate) — 🇹🇼 대만 · 經濟日報 · 12/01 23:05
-- [Yijing Automobile과 유니트리는 자동차와 임바디드 AI를 통합하는 새로운 생태계를 공동 개발하기 위해 전략적 협력을 체결했습니다.](http://www.news.cn/auto/20261201/306b227906a445d09b023432b3db1993/c.html) — 🇨🇳 중국 · 新华网 · 12/01 19:57
-- [퀄컴, 일본에서 로봇 개발 거점 시동 피지컬 AI 지원](https://www.nikkei.com/article/DGXZQOUC0148H0R01C26A2000000/) — 🇯🇵 일본 · 日本経済新聞 · 12/01 18:47
-- [휴머노이드 로봇 완성 기계 제조업체는 집단적 압력을 받고 있습니다. 업계 개편이 다가오고 있다. 핵심 문제점과 돌파구 경로에 대한 심층 분석.](https://eu.36kr.com/zh/p/4094288126870019) — 🇨🇳 중국 · 36Kr · 12/01 18:39
