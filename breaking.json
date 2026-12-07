@@ -1315,6 +1315,51 @@
 "run": "breaking",
 "added": 1796649991,
 "pv": "cd009b1f"
+},
+{
+"key": "nasdaqfuturesfall1afterteslaspacexmergercalledoffnvidiapressuredagainliveupdates",
+"keys": [
+"nasdaqfuturesfall1afterteslaspacexmergercalledoffnvidiapressuredagainliveupdates",
+"teslasharesplungeaspotentialspacexmergeriscalledoff",
+"potentialspacexandteslamergeriscalledoffanditsrealbadnewsforevmaker"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Nasdaq futures fall 1% after Tesla-SpaceX merger called off, Nvidia pressured again: Live updates",
+"show": "테슬라-스페이스X 합병이 취소된 후 나스닥 선물은 1% 하락했고 엔비디아는 다시 압력을 받았습니다: 실시간 업데이트",
+"source": "CNBC",
+"src_url": "https://www.cnbc.com",
+"sum": "트레이더들은 2027년 금리 경로에 대한 새로운 신호를 주시하고 있습니다.",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
+"url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+"pub": 1796649748.0,
+"time": "12/07 22:22",
+"run": "breaking",
+"added": 1796650705,
+"pv": "cd009b1f"
+},
+{
+"key": "속보lg엔솔글로벌생산시설15곳중10곳생산재개",
+"keys": [
+"속보lg엔솔글로벌생산시설15곳중10곳생산재개"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] LG엔솔 \"글로벌 생산시설 15곳 중 10곳 생산 재개\"",
+"show": "[속보] LG엔솔 \"글로벌 생산시설 15곳 중 10곳 생산 재개\"",
+"source": "한국경제",
+"src_url": "https://www.hankyung.com",
+"sum": "AI 추천 뉴스 [속보] LG엔솔 \"글로벌 생산시설 15곳 중 10곳 생산 재개\" [속보] LG엔솔 \"글로벌 생산시설 15곳 중 10곳 생산 재개\" 고정삼 한경닷컴 기자 jsk@hankyung.com",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5Qk1tVWIzY2drN1psbWxNc2t4X2JBcUxFbmtfOTJYUzVRTVRrZXBtU3otMXAzWnNqSk5hdVJqaHppV1B6YXByTm00OHlqLTBqWVRQUjRvdDM5Zw?oc=5",
+"url": "https://www.hankyung.com/article/2026120752037",
+"pub": 1796650255.0,
+"time": "12/07 22:30",
+"run": "breaking",
+"added": 1796650713
 }
 ],
 "seen": {
@@ -1562,16 +1607,16 @@
 "potentialspacexandteslamergeriscalledoff": 1796648504.6708772,
 "spacexteslastopmergertalks": 1796647784.9061396,
 "teslaandspacexcalloffmergertalksafterfailingtoagreetoterms": 1796649265.6721947,
-"teslaandspacexabandonmergertalks": 1796649985.3492532,
+"teslaandspacexabandonmergertalks": 1796650705.0901031,
 "teslaspacexwontmergeafterfailingtoagreetoterms": 1796649265.6721988,
 "teslaspacexendtalkstocombinecompaniesovercoredisagreement": 1796649224.699413,
 "teslaandspacexgiveupontheirmegamerger": 1796649224.6994138,
 "teslaandspacexcallofftalksforhistorysbiggestcorporatemergercnnbusiness": 1796647064.4638872,
 "teslaspacexmergeroffaistocksfallnvidiadecember7barronsdaily": 1796647784.9061358,
 "spacexandteslaterminatemergertalksaftervaluationclash": 1796649985.3492546,
-"teslaspacexmergercollapses": 1796649985.3492527,
+"teslaspacexmergercollapses": 1796650705.0901024,
 "spacexandteslacalloffmergertalks": 1796649265.672196,
-"teslaspacexcalloffnegotiationsforelonmusksmegamerger": 1796649985.3492537,
+"teslaspacexcalloffnegotiationsforelonmusksmegamerger": 1796650705.0901036,
 "viewteslaspacexendmergertalks": 1796649265.6721976,
 "속보테슬라스페이스x합병논의최종결렬": 1796648506.7062328,
 "테슬라스페이스x합병논의종료기업가치평가합의안돼": 1796648506.7062335,
@@ -1581,6 +1626,12 @@
 "theboardtiescomplicatingapotentialspacexteslamerger": 1796649985.349253,
 "港交所拟明年推出人民币黄金期货依托上金所系统交割": 1796649991.412312,
 "港交所拟推人民币黄金期货由上海黄金交易所提供实物交割": 1796649991.412315,
-"港交所拟明年下半年推出人民币黄金期货上金所提供实物交割支持": 1796649991.412316
+"港交所拟明年下半年推出人民币黄金期货上金所提供实物交割支持": 1796649991.412316,
+"spacexteslacallofftalkstoexecutelargestmergerinhistory": 1796650705.0901017,
+"earlymarketsaremixedteslaandspacexcallofmergertalks": 1796650705.0901022,
+"nasdaqfuturesfall1afterteslaspacexmergercalledoffnvidiapressuredagainliveupdates": 1796650711.8548596,
+"teslasharesplungeaspotentialspacexmergeriscalledoff": 1796650711.8548653,
+"potentialspacexandteslamergeriscalledoffanditsrealbadnewsforevmaker": 1796650711.8548667,
+"속보lg엔솔글로벌생산시설15곳중10곳생산재개": 1796650713.077204
 }
 }
