@@ -1265,6 +1265,32 @@
 "run": "breaking",
 "added": 1796643405,
 "pv": "cd009b1f"
+},
+{
+"key": "elonmusksteslaandspacexendmergertalks",
+"keys": [
+"elonmusksteslaandspacexendmergertalks",
+"spacexandteslaterminatemergertalks",
+"teslaspacexcalloffmergertalksaftervaluationdeadlock",
+"futuresmixednvidiahitsaiteslaspacexendmergertalks",
+"teslaendstalkstocombinewithspacexunabletoagreetermstsla"
+],
+"count": 5,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Elon Musk’s Tesla and SpaceX end merger talks",
+"show": "Elon 머스크의 테슬라와 스페이스X 합병 협상 종료",
+"source": "The Times",
+"src_url": "https://www.thetimes.com",
+"sum": "기기를 확인하는 중입니다. 잠시 기다려 주세요. 확인에 실패했습니다. 다시 시도해 주세요. 다시 시도하세요. 확인에 실패했습니다. 다시 시도해 주세요.",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlJaZk9jLUg5Rm04UFR0Y2tYelVLSnJzVjU2cldURldQNU96YlBiZVNGRmtLNnd5NjFET1VkdzNOZjR4Uy1RLTZYVGxieEtnOVBDMFdhMWxiZUo1M1J6elAxTDlRcHRsdDZuNzYxUnZuTWpVYUNtOHhBdEF1T3pLRE0wMFdtOEowdl8wZEowZ2NkTE5zaXVseU5kaC1Selg3X3ZNZ0l4TXh2M00?oc=5",
+"url": "https://www.thetimes.com/business/technology/article/elon-musks-tesla-and-spacex-end-merger-talks-3trmvxksk",
+"pub": 1796645368.0,
+"time": "12/07 21:09",
+"run": "breaking",
+"added": 1796645600,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -1496,9 +1522,14 @@
 "美증시23시간거래아시아투자자영향력커질까": 1796632399.6787524,
 "恒指收市升79點北水流出96億元新股袁記食品無升跌貝斯特材跌104162220261207即時財經新聞": 1796634561.9134905,
 "원달러환율83원내린13144원2년2개월만최저": 1796633840.0939817,
-"營收速報零壹302911月營收3982億元年增率高達12002": 1796643413.2775707,
-"sleeplessonwallstreetlongtradinghourscollidewithbigmarketrisks": 1796643410.2745426,
-"wallstreetentersanewsleeplessera": 1796643410.2745473,
-"wallstreets23hourtradingerarampsuppressureonrivals": 1796643410.2745488
+"營收速報零壹302911月營收3982億元年增率高達12002": 1796643439.805617,
+"sleeplessonwallstreetlongtradinghourscollidewithbigmarketrisks": 1796643437.029335,
+"wallstreetentersanewsleeplessera": 1796643437.0293355,
+"wallstreets23hourtradingerarampsuppressureonrivals": 1796643437.029336,
+"elonmusksteslaandspacexendmergertalks": 1796645606.1359944,
+"spacexandteslaterminatemergertalks": 1796645606.1359992,
+"teslaspacexcalloffmergertalksaftervaluationdeadlock": 1796645606.1360004,
+"futuresmixednvidiahitsaiteslaspacexendmergertalks": 1796645606.136001,
+"teslaendstalkstocombinewithspacexunabletoagreetermstsla": 1796645606.1360013
 }
 }
