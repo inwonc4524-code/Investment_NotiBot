@@ -1,52 +1,6 @@
 {
 "items": [
 {
-"key": "트럼프젠슨황물러나면반도체도없어다시일할수있길",
-"keys": [
-"트럼프젠슨황물러나면반도체도없어다시일할수있길",
-"트럼프젠슨황물러나면반도체도없어그를잃고싶지않다",
-"트럼프젠슨황물러나면반도체도없어잃고싶지않다"
-],
-"count": 3,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "트럼프 \"젠슨 황 물러나면 반도체도 없어…다시 일할 수 있길\"",
-"show": "트럼프 \"젠슨 황 물러나면 반도체도 없어…다시 일할 수 있길\"",
-"source": "news.sbs.co.kr",
-"src_url": "https://news.sbs.co.kr",
-"sum": "\"그를 물러나게 하면 반도체도 없을 것\"이라고도 말했습니다. 현지시간 3일, 미 의회 청문회에서 황 CEO가 여야 의원들의 거센 추궁을 받은 지 하루 만에 그가 계속 회사를 이끌어야 한다는 기존 입장을 재확인한 겁니다.",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzJyMkpfR2I3TEExZXk2UmxDRnlsVDl0WnFidzFCVENfclRweDlDQl9MUGdROHc5aVM3SmxLWkhEX3hmTkY4d051eTBzUGhtdUVKamk5MEhBQjUwdWNrVzlnSlpwMVY5Z2xxU2x3T1EyeTE3LUUwQjJ6LTJSaGZuRmJJTXF1bmM?oc=5",
-"url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878608&plink=ORI&cooper=ATOM",
-"pub": 1796397865.0,
-"time": "12/05 00:24",
-"run": "breaking",
-"added": 1796398537
-},
-{
-"key": "뉴욕증시엔비디아부진에혼조출발나스닥2",
-"keys": [
-"뉴욕증시엔비디아부진에혼조출발나스닥2",
-"뉴욕증시엔비디아약세에혼조출발나스닥1대하락",
-"뉴욕증시3대지수혼조세로출발나스닥109"
-],
-"count": 3,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "뉴욕증시, 엔비디아 부진에 혼조 출발…나스닥 2%↓",
-"show": "뉴욕증시, 엔비디아 부진에 혼조 출발…나스닥 2%↓",
-"source": "뉴시스",
-"src_url": "https://www.newsis.com",
-"sum": "[서울=뉴시스]고재은 기자 = 4일(현지 시간) 미국 뉴욕증시가 엔비디아 등 인공지능(AI) 종목이 약세를 보이며 혼조 출발했다.CNBC 등에 따르면 이날 다우존스산업지수(DJIA)는 한국 시간 5일 오전 12시께 전장 대비 43.18포인트(0.08%) 오른 5만1200.05에 거래 중이다.스탠더드앤드푸어스(S&P)500 지수는 73.49포인트(0.99%)..",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVVUFkdG9nbWl3WkRWS3dzOS1iOXpfR2FlMDdkQ01zZTlydE1jQUdoR1ZmeUhWRUItd0pycUltZVNjZE50TzF1YVpNX2tCWExLQXA1Wms2b3hVUzFxZkwyUdIBeEFVX3lxTE1yU0lwUzBsdklDQWJSa2JFV3JMTlExVXhwNUFWaHJMQjZLNFJaRGxYMVJGcXhzVnF2RHJaY3ktYk5OLXZMSkxxR2NlMmdlT2dkeVRJSV9fSjVxQWkxYXhUVzZGLTRKT3lmNWpLYU9EZWpYX1NWMWU5Wg?oc=5",
-"url": "https://www.newsis.com/view/NISX20261205_0003896850",
-"pub": 1796397550.0,
-"time": "12/05 00:19",
-"run": "breaking",
-"added": 1796398539
-},
-{
 "key": "trumpdefendsnvidiasjensenhuangafterrockysenatehearing",
 "keys": [
 "trumpdefendsnvidiasjensenhuangafterrockysenatehearing",
@@ -1602,9 +1556,9 @@
 "teslasstockslidesasspacexmergertalksarecalledoff": 1796648504.6708772,
 "potentialspacexandteslamergeriscalledoff": 1796648504.6708772,
 "spacexteslastopmergertalks": 1796647784.9061396,
-"teslaandspacexcalloffmergertalksafterfailingtoagreetoterms": 1796649265.6721947,
+"teslaandspacexcalloffmergertalksafterfailingtoagreetoterms": 1796657964.4935226,
 "teslaandspacexabandonmergertalks": 1796654334.7863894,
-"teslaspacexwontmergeafterfailingtoagreetoterms": 1796649265.6721988,
+"teslaspacexwontmergeafterfailingtoagreetoterms": 1796657964.4935224,
 "teslaspacexendtalkstocombinecompaniesovercoredisagreement": 1796649224.699413,
 "teslaandspacexgiveupontheirmegamerger": 1796649224.6994138,
 "teslaandspacexcallofftalksforhistorysbiggestcorporatemergercnnbusiness": 1796647064.4638872,
@@ -1623,7 +1577,7 @@
 "港交所拟明年推出人民币黄金期货依托上金所系统交割": 1796649991.412312,
 "港交所拟推人民币黄金期货由上海黄金交易所提供实物交割": 1796649991.412315,
 "港交所拟明年下半年推出人民币黄金期货上金所提供实物交割支持": 1796649991.412316,
-"spacexteslacallofftalkstoexecutelargestmergerinhistory": 1796651425.916541,
+"spacexteslacallofftalkstoexecutelargestmergerinhistory": 1796657244.6187878,
 "earlymarketsaremixedteslaandspacexcallofmergertalks": 1796652894.546722,
 "nasdaqfuturesfall1afterteslaspacexmergercalledoffnvidiapressuredagainliveupdates": 1796650711.8548596,
 "teslasharesplungeaspotentialspacexmergeriscalledoff": 1796652894.5467205,
@@ -1642,6 +1596,19 @@
 "winnersandlosersofthefailedteslaspacexmerger": 1796653614.6350384,
 "nasdaqfuturesfall1asteslaandspacexscrapmergertalksnvidiapressuredagainliveupdate": 1796653614.6350365,
 "teslatslastockcrashes10asspacexmergertalkscollapse": 1796654334.7863886,
-"速報主要通貨に対し円買い優勢米株安や日銀利上げ観測を意識fx・為替ニュース": 1796655062.81748
+"速報主要通貨に対し円買い優勢米株安や日銀利上げ観測を意識fx・為替ニュース": 1796657968.371267,
+"뉴욕증시테슬라스페이스x합병협상결렬나스닥12": 1796657965.5493517,
+"속보뉴욕증시테슬라스페이스x합병사실상무산에혼조출발": 1796657965.549352,
+"테슬라스페이스x몸값서로너무비싸게불렀다": 1796655805.1526735,
+"테슬라스페이스x합병무산4700조머스크제국좌절": 1796655805.1526735,
+"teslaspacexsuddenlyendmegamergertalksovervaluationdeadlock": 1796657244.6187868,
+"musksspacexandteslaendmergertalks": 1796657964.4935102,
+"teslaspacexendmergertalksmappingmusksvastbusinessempire": 1796657964.4935105,
+"teslasstockslidesasspacexmergertalksarecalledoffbutoneanalystseesasilverlining": 1796657964.4935117,
+"teslaandspacexendmergertalksafterreachingimpasse": 1796657244.6187875,
+"factboxteslaspacexendmergertalksmappingmusksvastbusinessempire": 1796657244.6187878,
+"ny外為リスク回避の円買い強まる欧米株安日銀利上げ観測もfx・為替ニュース": 1796657968.3712666,
+"bairdsbenkalloonteslaspacexmergertalksidontthinkitsoveryet": 1796657964.4935093,
+"teslaandspacexcallofftheirmergeroverprice": 1796657964.493523
 }
 }
