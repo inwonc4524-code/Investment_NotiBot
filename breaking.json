@@ -1,29 +1,6 @@
 {
 "items": [
 {
-"key": "환율수출업체네고물량에연저점경신1310원대중반까지하락",
-"keys": [
-"환율수출업체네고물량에연저점경신1310원대중반까지하락",
-"달러원환율1310원대하락",
-"달러원환율반도체기업네고물량에1316원선하락"
-],
-"count": 3,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "환율, 수출업체 네고 물량에 연저점 경신…1310원대 중반까지 하락",
-"show": "환율, 수출업체 네고 물량에 연저점 경신…1310원대 중반까지 하락",
-"source": "아주경제",
-"src_url": "https://www.ajunews.com",
-"sum": "원·달러 환율이 1310원대로 하락하며 2년 2개월 만에 최저치를 경신했다.4일 오전 9시 14분 현재 서울 외환시장에서 미국 달러화 대비 원화 환율...",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wcnowSWZwWkkzS1JEVU1SbUlnYWxOMTRUUUFhQVU2M0I0aHdkLXU3WERzc2ZGcXd0VVo5b1VpYjVhWE9Cd1psa1d2cExZYmpYbXAxcEFPVUFUUdIBWEFVX3lxTFBLeDMteGctR0xlVF8zR2x5SlliTldIT2oyTHdaNFFodE9MdEwzdHlYcUxzVFJ0cUZjQnMwMXlveUFDMUJHbmJzaWxWWDVwMElCWUhjOWRXWFY?oc=5",
-"url": "https://www.ajunews.com/view/20261204092330828",
-"pub": 1796344369.0,
-"time": "12/04 09:32",
-"run": "breaking",
-"added": 1796345371
-},
-{
 "key": "속보서울버스통상임금첫판결우신버스기사들일부승소",
 "keys": [
 "속보서울버스통상임금첫판결우신버스기사들일부승소"
@@ -1094,6 +1071,51 @@
 "time": "12/07 09:23",
 "run": "breaking",
 "added": 1796603306
+},
+{
+"key": "goldsteadiesastradersassessfedsappetiteforratehikes",
+"keys": [
+"goldsteadiesastradersassessfedsappetiteforratehikes"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Gold steadies as traders assess Fed’s appetite for rate hikes",
+"show": "트레이더들이 연준의 금리 인상 의지를 평가함에 따라 금은 안정세를 유지하고 있습니다.",
+"source": "The Business Times",
+"src_url": "https://www.businesstimes.com.sg",
+"sum": "스왑 트레이더들은 이번 주와 2027년에도 중앙은행의 1/4포인트 인상에 대해 여전히 가격을 책정하고 있습니다.",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWHZGekxHYXVpZXZDMkNrdUs4OWhDZGRFXzlRWTMxalNiUXFCbWt2MXhHaDlJUDJsU3VXVGhCbWpFY2NycEhpZXZhTW0zUzhVTTNYWXNlWnJZYUxuV3RTb0Y2OVVBa09QZjYxS1l5TG1wTF9XZWZvR05ka09xU2V4dGRnT19yUjhKU3RqVjkzU2FSdVU5ZHZVQTdoYW0tbFlEeWJMeW5vM3F3WUtGLS1uZWxIQW5XMTZURE1NdXVFSzk?oc=5",
+"url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-steadies-traders-assess-feds-appetite-rate-hikes",
+"pub": 1796603760.0,
+"time": "12/07 09:36",
+"run": "breaking",
+"added": 1796604026,
+"pv": "cd009b1f"
+},
+{
+"key": "키움운용美반도체10개기업투자월배당etf8일상장",
+"keys": [
+"키움운용美반도체10개기업투자월배당etf8일상장",
+"키움운용8일美개별주식옵션활용한미국반도체top10커버드콜etf상장",
+"키움운용kiwoom미국반도체top10커버드콜etf8일상장"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "키움운용, '美반도체 10개 기업 투자+월 배당' ETF 8일 상장",
+"show": "키움운용, '美반도체 10개 기업 투자+월 배당' ETF 8일 상장",
+"source": "연합뉴스",
+"src_url": "https://www.yna.co.kr",
+"sum": "(서울=연합뉴스) 고은지 기자 = 키움투자자산운용은 오는 8일 미국 반도체 대표 10개 기업에 집중적으로 투자하면서 월 배당을 함께 추구하는 '...",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ncG5laHFKbnhPc2tsTF9OSlN5emZNOUF6c1pqSjFtYzgwbDFVMHBGM2o2TXpNSzVjYUtTMEV3UlI2UEtaQ3hIeWJuaHZUb1NLVTBlOE9rb0RNUlHSAWBBVV95cUxOd1lkZG9zZEVod0dBTjV2SHZHc3pyOENTNl96T3hLYjB1Q0xuZlNFdERnVWM5anphTUp2RzM4YWRHM3lnQVY4U2Z0T01CZDB1c3ZxNlAwbFBWSmlwa080NnE?oc=5",
+"url": "https://www.yna.co.kr/view/AKR20261207032200008",
+"pub": 1796602804.0,
+"time": "12/07 09:20",
+"run": "breaking",
+"added": 1796604033
 }
 ],
 "seen": {
@@ -1121,18 +1143,28 @@
 "미국증시6일부터야간거래도입하루23시간거래": 1796437819.0003154,
 "美증시6일부터야간거래도입하루23시간거래": 1796437819.0003157,
 "川普偷加碼1千億美元喊在美投資3650億台積電急澄清2650億不變要聞": 1796437820.2839434,
-"속보코스피190오른534138출발": 1796603305.033127,
-"속보코스피190오른5341코스닥169상승한723개장": 1796603305.033128,
-"속보코스피19오른534138출발": 1796603305.0331283,
-"코스닥1199p169오른72338개장": 1796603305.0331287,
-"속보코스닥1199포인트169오른72338개장": 1796603305.0331292,
-"증시조정에자산운용사3분기순익94급감10곳중6곳적자": 1796602587.4415436,
-"증시조정에자산운용사3분기순익1740억원935급감": 1796602587.4415445,
+"속보코스피190오른534138출발": 1796604032.9784517,
+"속보코스피190오른5341코스닥169상승한723개장": 1796604032.978452,
+"속보코스피19오른534138출발": 1796604032.9784522,
+"코스닥1199p169오른72338개장": 1796604032.9784522,
+"속보코스닥1199포인트169오른72338개장": 1796604032.9784522,
+"증시조정에자산운용사3분기순익94급감10곳중6곳적자": 1796604032.978462,
+"증시조정에자산운용사3분기순익1740억원935급감": 1796604032.9784622,
 "증시조정에자산운용사3분기순익90넘게급감": 1796602587.4415448,
-"개장시황美ai수익성우려에도코스피코스닥상승출발": 1796603306.7586923,
+"개장시황美ai수익성우려에도코스피코스닥상승출발": 1796604032.9784307,
 "미ai급락에도7일코스피상승세로출발": 1796603306.758693,
-"코스피1대상승출발코스닥도1대올라": 1796603306.7586935,
-"코스피코스닥오름세로장출발": 1796603306.7586935,
-"코스피1대상승출발코스닥은2올라": 1796603306.7586937
+"코스피1대상승출발코스닥도1대올라": 1796604032.978432,
+"코스피코스닥오름세로장출발": 1796604032.978432,
+"코스피1대상승출발코스닥은2올라": 1796604032.9784322,
+"goldsteadiesastradersassessfedsappetiteforratehikes": 1796604032.416017,
+"코스피코스닥동반상승출발": 1796604032.978429,
+"코스피반발매수세에19상승출발美부진에하방압력": 1796604032.97843,
+"미기술주급락악재뚫고코스피1대상승출발": 1796604032.9784303,
+"19상승출발한코스피美ai악재에오름폭대부분반납": 1796604032.9784305,
+"코스피055상승한5270대출발코스닥109": 1796604032.978431,
+"자산운용사3분기순익1740억원한분기만에935주저앉았다": 1796604032.978462,
+"키움운용美반도체10개기업투자월배당etf8일상장": 1796604033.9410508,
+"키움운용8일美개별주식옵션활용한미국반도체top10커버드콜etf상장": 1796604033.941052,
+"키움운용kiwoom미국반도체top10커버드콜etf8일상장": 1796604033.941052
 }
 }
