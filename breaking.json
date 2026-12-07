@@ -1260,6 +1260,48 @@
 "time": "12/08 06:02",
 "run": "breaking",
 "added": 1796677642
+},
+{
+"key": "속보필라델피아반도체지수4번스타인마이크론투자의견하향",
+"keys": [
+"속보필라델피아반도체지수4번스타인마이크론투자의견하향"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] 필라델피아 반도체 지수 4%↓…번스타인, 마이크론 투자의견 하향",
+"show": "[속보] 필라델피아 반도체 지수 4%↓…번스타인, 마이크론 투자의견 하향",
+"source": "뉴스1",
+"src_url": "https://www.news1.kr",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xUnVNX3RNSXNKNjBzdkh3VG9NTE1zYVRiSnBnRWk0X0NUM0lKZElPZ1V6NHBYR0pTTjY5MmpoT0JtYWp1TmxMTjFfUDhQMy1CM1VaeklUVUY?oc=5",
+"url": "https://www.news1.kr/world/usa-canada/6379046",
+"pub": 1796677818.0,
+"time": "12/08 06:10",
+"run": "breaking",
+"added": 1796678362
+},
+{
+"key": "속보합병무산테슬라10폭락나스닥15",
+"keys": [
+"속보합병무산테슬라10폭락나스닥15"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보]'합병 무산' 테슬라 10% 폭락…나스닥 1.5%↓",
+"show": "[속보]'합병 무산' 테슬라 10% 폭락…나스닥 1.5%↓",
+"source": "이데일리",
+"src_url": "https://www.edaily.co.kr",
+"sum": "뉴욕증시가 7일(현지시간) 기술주 약세에 일제히 하락했다. 엔비디아를 둘러싼 악재가 이어지는 가운데 테슬라가 스페이스X와의 합병 협상 결렬로 급락했다. 사진=로이터이날 뉴욕증시에서 기술주 중심의 나스닥종합지수는 전 거래일보다 1.49% 떨어진 2만3826.04에 마...",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUo1Qks3UUV4UEdmWnhqT1dtQ3F5QWJRalg2REs3MG1qbkR0MElLYXhhVTFZWlBEWXI5SVE3NGVTYkF1Yk5fVEZGcE5mdktlbUZQT08xc3NMWnVVVmFTS3N5THJhZXRrTnFPYXM5clVBZEZlcURLQnlqdFVWTnRGTQ?oc=5",
+"url": "https://www.edaily.co.kr/News/Read?newsId=01377606645676552&mediaCodeNo=257",
+"pub": 1796677587.0,
+"time": "12/08 06:06",
+"run": "breaking",
+"added": 1796678366
 }
 ],
 "seen": {
@@ -1580,6 +1622,11 @@
 "whatsmartpeoplearesayingabouttheteslaspacexmergertalksfallingapart": 1796668897.2464006,
 "teslaandspacexendmergertalksascompaniesdisgreeonvaluation": 1796669658.1895046,
 "watchaiworriescontinueteslaandspacexcalloffmergertalks": 1796670378.9091384,
-"속보뉴욕증시테슬라엔비디아약세에일제히하락속슬13급락": 1796677642.694978
+"속보뉴욕증시테슬라엔비디아약세에일제히하락속슬13급락": 1796678362.4951308,
+"뉴욕증시엔비디아테슬라동반급락에하락마감나스닥15": 1796678362.4951298,
+"속보뉴욕증시ai매도세에하락마감나스닥15": 1796678362.4951303,
+"뉴욕증시1보엔비디아發불안에테슬라쇼크까지필리4급락": 1796678362.4951305,
+"속보필라델피아반도체지수4번스타인마이크론투자의견하향": 1796678362.8568044,
+"속보합병무산테슬라10폭락나스닥15": 1796678366.3421628
 }
 }
