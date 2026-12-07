@@ -1,28 +1,6 @@
 {
 "items": [
 {
-"key": "鉅亨速報factset最新調查福特汽車fus的目標價調升至15元幅度約714",
-"keys": [
-"鉅亨速報factset最新調查福特汽車fus的目標價調升至15元幅度約714"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "tw",
-"region": "🇹🇼 대만",
-"title": "鉅亨速報 - Factset 最新調查：福特汽車F-US的目標價調升至15元，幅度約7.14%",
-"show": "Juheng Express - Factset의 최신 조사: Ford Motor F-US의 목표주가는 약 7.14% 범위인 NT$15로 인상되었습니다.",
-"source": "鉅亨網",
-"src_url": "https://m.cnyes.com",
-"sum": "거형망(Anue) 뉴스 센터 최근 FactSet 조사에 따르면 총 17명의 분석가가 Ford Motor Co.(F-US)의 목표주가 추정치를 제시했습니다. 중간값은 NT$14에서 NT$15로 7.14% 증가하여 수정되었습니다. 최고 평가액은 NT$20이고 최저 평가액은 NT$12입니다. 종합 평가 - 총 24명의 애널리스트가 Ford Motor를 평가했습니다. 12명은 긍정적이고 낙관적이었고, 12명은 중립적이었고, 0명은 보수적이고 비관적이었습니다. 오늘(4일) 포드 자동차의 종가는 NT$11.32였습니다. 주가는 지난 5일 동안 7.14% 하락했고 S&P 지수는 3.11% 상승해 뚜렷한 단기 주가 성과는 보이지 않았다. 출처: Factset, 데이터는 참고용일 뿐이며 투자 조언 역할을 하지 않습니다.",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VQ1g1THhJQ2xBZGZXQ1dpWnRQSUlDaVpETjJYa2lXT1JqSHA5TkdUM2dnNTRsbmNCVUZYbXdNMnBKUzdOQk0wMV9LZw?oc=5",
-"url": "https://m.cnyes.com/news/id/6680776",
-"pub": 1796386522.0,
-"time": "12/04 21:15",
-"run": "breaking",
-"added": 1796388332,
-"pv": "cd009b1f"
-},
-{
 "key": "sk하이닉스뉴욕주450억달러낸드공장계획철회中다롄장비반입협상도난항",
 "keys": [
 "sk하이닉스뉴욕주450억달러낸드공장계획철회中다롄장비반입협상도난항",
@@ -1526,10 +1504,16 @@
 "sleeplessonwallstreetlongtradinghourscollidewithbigmarketrisks": 1796643437.029335,
 "wallstreetentersanewsleeplessera": 1796643437.0293355,
 "wallstreets23hourtradingerarampsuppressureonrivals": 1796643437.029336,
-"elonmusksteslaandspacexendmergertalks": 1796645606.1359944,
-"spacexandteslaterminatemergertalks": 1796645606.1359992,
+"elonmusksteslaandspacexendmergertalks": 1796646316.352221,
+"spacexandteslaterminatemergertalks": 1796646316.3522213,
 "teslaspacexcalloffmergertalksaftervaluationdeadlock": 1796645606.1360004,
-"futuresmixednvidiahitsaiteslaspacexendmergertalks": 1796645606.136001,
-"teslaendstalkstocombinewithspacexunabletoagreetermstsla": 1796645606.1360013
+"futuresmixednvidiahitsaiteslaspacexendmergertalks": 1796646316.3522217,
+"teslaendstalkstocombinewithspacexunabletoagreetermstsla": 1796645606.1360013,
+"teslaspacexcalloffmergertalksovervaluationdeadlock": 1796646316.3522198,
+"teslaandspacexcallofftalksforhistorysbiggestcorporatemerger": 1796646316.3522203,
+"teslaandspacexcalloffmergertalks": 1796646316.3522208,
+"teslasstockslidesasspacexmergertalksarecalledoff": 1796646316.352221,
+"potentialspacexandteslamergeriscalledoff": 1796646316.3522213,
+"spacexteslastopmergertalks": 1796646316.3522215
 }
 }
