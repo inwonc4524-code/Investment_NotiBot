@@ -1555,6 +1555,27 @@
 "time": "12/08 14:08",
 "run": "breaking",
 "added": 1796706770
+},
+{
+"key": "속보nhn페이코서고객570만명정보유출생년월일암호화된계좌번호등포함",
+"keys": [
+"속보nhn페이코서고객570만명정보유출생년월일암호화된계좌번호등포함"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] NHN페이코서 고객 570만 명 정보 유출‥\"생년월일, 암호화된 계좌번호 등 포함\"",
+"show": "[속보] NHN페이코서 고객 570만 명 정보 유출‥\"생년월일, 암호화된 계좌번호 등 포함\"",
+"source": "MBC 뉴스",
+"src_url": "https://imnews.imbc.com",
+"sum": "간편 결제 플랫폼 NHN페이코에서 해킹으로 고객 정보 570만 건이 유출됐습니다. NHN페이코는 지난달 29일부터 자사 인프라에 외부인의 공격이 시작돼 고객들의 개인 정보가 유출됐...",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yb1AxTWF5clNOZ1NONTJFSG5pVFZUVW9KMUpMUGZ6bGRGZFN6Nk1GMF9ZTTJ2dEU3ZTFvZXMzUG4ydEU2VGF5RlUyN2xFSVhQeE5fVFdoOWhOSUxtSHJxWjZ1NEwzTEpTNHRNSVBseERzelcy0gF0QVVfeXFMTkdVRlBkY2pNNVhCMlFvczh0ck5ZVFJUQm9Cd2JoZXpMZnhkMllPZTZVVFk4ZGhLSWtfYURTT3RyQmFZUENDdFFIa1BXOTA2MVFJQks4ZkVsMXRIOXRmZmNNNVJmRXlIV250VERfaEpudThfSHg?oc=5",
+"url": "https://imnews.imbc.com/news/2026/econo/article/6871800_36932.html",
+"pub": 1796707893.0,
+"time": "12/08 14:31",
+"run": "breaking",
+"added": 1796711146
 }
 ],
 "seen": {
@@ -2035,6 +2056,7 @@
 "聯準會決策前交投清淡台幣午盤小貶43分守住32字頭": 1796706772.1966279,
 "grt中톈진에반도체소재법인북부고객사확보나선다": 1796707519.1821244,
 "grt中톈진에반도체소재법인설립북부시장공략추진": 1796707519.1821253,
-"grt中톈진에반도체소재법인설립북부시장공략본격화": 1796707519.1821256
+"grt中톈진에반도체소재법인설립북부시장공략본격화": 1796707519.1821256,
+"속보nhn페이코서고객570만명정보유출생년월일암호화된계좌번호등포함": 1796711146.6179445
 }
 }
