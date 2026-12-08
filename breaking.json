@@ -1440,6 +1440,28 @@
 "run": "breaking",
 "added": 1796703135,
 "pv": "cd009b1f"
+},
+{
+"key": "半日速報恆指升232點恆生科技指數升56點小米集團升逾4騰訊升逾3商米科技創新高",
+"keys": [
+"半日速報恆指升232點恆生科技指數升56點小米集團升逾4騰訊升逾3商米科技創新高"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "hk",
+"region": "🇭🇰 홍콩",
+"title": "《半日速報》恆指升232點; 恆生科技指數升56點小米集團升逾4% 騰訊升逾3% 商米科技－Ｗ創新高",
+"show": "'반일특급' 항셍지수 232포인트 상승 항셍테크지수는 56포인트 상승했다. 샤오미 그룹은 4% 이상 상승했습니다. 텐센트는 3% 이상 상승했습니다. 선미테크놀로지-W, 최고가 경신",
+"source": "AAstocks",
+"src_url": "https://www.aastocks.com",
+"sum": "항셍지수는 반나절 232포인트(1.0%) 상승한 22,584포인트로 마감했다. 항셍테크지수는 56포인트(1.6%) 상승한 3,558포인트를 기록했다. 전국지수는 68포인트(0.9%) 상승한 7위를 기록했다.",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmMnQ3MmRQUHNfSUotOV92MEE0ek9BMmozeTcwY1FmUDk0UHN4UzBSS1IyUDVjZW9ua09fdGJEOXN0Wmh0czJoSmlHTUhpTFJoOTF5MXRMeEtHT0xFMFIydmF2cTROV1FMNkhPVWFmdkY?oc=5",
+"url": "https://www.aastocks.com/tc/stocks/news/aafn-news/NOW.1558553/2",
+"pub": 1796703120.0,
+"time": "12/08 13:12",
+"run": "breaking",
+"added": 1796703861,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -1906,7 +1928,8 @@
 "asianstocksmixedafterteslaspacexmergertalkscollapse": 1796703140.191157,
 "teslastockregistersbiggestmonthlylossof10aselonmuskterminatesmergertalkswithspac": 1796703140.191174,
 "teslastockplungedafterthespacexmergertalksendedhistorysayswhatusuallyfollowsadro": 1796703140.1911755,
-"恒指半日升232點北水流入28億元新股酷芯升109120520261208即時財經新聞": 1796703143.5376425,
-"恒指半日升232點北水流入28億元120020261208即時財經新聞": 1796703143.537643
+"恒指半日升232點北水流入28億元新股酷芯升109120520261208即時財經新聞": 1796703861.6452322,
+"恒指半日升232點北水流入28億元120020261208即時財經新聞": 1796703143.537643,
+"半日速報恆指升232點恆生科技指數升56點小米集團升逾4騰訊升逾3商米科技創新高": 1796703861.6424477
 }
 }
