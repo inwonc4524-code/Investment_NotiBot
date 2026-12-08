@@ -1944,6 +1944,48 @@
 "run": "breaking",
 "added": 1796760623,
 "pv": "cd009b1f"
+},
+{
+"key": "속보美반도체지수065마이크론193하락sk하닉adr247상승",
+"keys": [
+"속보美반도체지수065마이크론193하락sk하닉adr247상승"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] 美 반도체지수 0.65%↓…마이크론 1.93% 하락·SK하닉 ADR 2.47% 상승",
+"show": "[속보] 美 반도체지수 0.65%↓…마이크론 1.93% 하락·SK하닉 ADR 2.47% 상승",
+"source": "뉴스1",
+"src_url": "https://www.news1.kr",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IbXhFckhnMHBscEZOZHhJZ25PU2R0UXl0M254anNkMk0wTllpa2FyRXo2Z0NSZF9QRUxZSHJXVFZsOW9KVVhpNFdTTVNkOVJMRkFUNkZQUGtkMjVqek5TVlpWZGRrVzA?oc=5",
+"url": "https://www.news1.kr/world/international-economy/6380431",
+"pub": 1796763928.0,
+"time": "12/09 06:05",
+"run": "breaking",
+"added": 1796764244
+},
+{
+"key": "속보뉴욕증시엔비디아약세에도반등반도체는하락",
+"keys": [
+"속보뉴욕증시엔비디아약세에도반등반도체는하락"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보][뉴욕증시] 엔비디아 약세에도 반등…반도체는 하락",
+"show": "[속보][뉴욕증시] 엔비디아 약세에도 반등…반도체는 하락",
+"source": "파이낸셜뉴스",
+"src_url": "https://www.fnnews.com",
+"sum": "국제 국제경제 [속보][뉴욕증시] 엔비디아 약세에도 반등…반도체는 하락 송경재 기자 파이낸셜뉴스 입력 2026.12.09 06:02 수정 2026.12.09 06:02 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] [email protected] 송경재 기자 ※ 저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지 송경재 국제부 [email protected] 美 하원, 임시예산안 마련…내년 3월까지 셧다운 막나 2026-12-09 06:00 맘다니 뉴욕시장,\" 80억달러 부유세 도입…부자들 못 떠난다\" 2026-12-09 04:19",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTLTdRcnhaZWdWZm1Cbi1pcHNBVnNpQzdDNUR3U1ItRnJVU0pkczlack12clRoYklPdldpOTFGZmZ4bkw2NVM0YVZva3BjYlEwdDRCYWU0dEV2Zw?oc=5",
+"url": "https://www.fnnews.com/news/202612090601429242",
+"pub": 1796763730.0,
+"time": "12/09 06:02",
+"run": "breaking",
+"added": 1796764246
 }
 ],
 "seen": {
@@ -2518,6 +2560,9 @@
 "megaspeedallyworkedtodivertchipstochinadojallegesnvidiastockfalls": 1796754798.699588,
 "chineseceoaccusedofdivertingaichipstochinaonbehalfofmegaspeed": 1796756239.0396566,
 "dojchargeschineseexecutiveworkingonmegaspeedsbehalfofdivertingnvidiachipswithtwo": 1796755518.3683522,
-"日銀預金即時決済へトークン対応利便性で海外出遅れに危機感": 1796762779.8652928
+"日銀預金即時決済へトークン対応利便性で海外出遅れに危機感": 1796763527.0694623,
+"속보뉴욕증시기술주반등에상승마감나스닥084": 1796764244.3426554,
+"속보美반도체지수065마이크론193하락sk하닉adr247상승": 1796764244.997638,
+"속보뉴욕증시엔비디아약세에도반등반도체는하락": 1796764246.295222
 }
 }
