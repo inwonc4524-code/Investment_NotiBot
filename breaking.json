@@ -1576,6 +1576,49 @@
 "time": "12/08 14:31",
 "run": "breaking",
 "added": 1796711146
+},
+{
+"key": "속보코스닥2226p315오른72953장마감",
+"keys": [
+"속보코스닥2226p315오른72953장마감",
+"속보코스피10447p200오른532841장마감"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] 코스닥 22.26p(3.15%) 오른 729.53(장마감)",
+"show": "[속보] 코스닥 22.26p(3.15%) 오른 729.53(장마감)",
+"source": "이투데이",
+"src_url": "https://www.etoday.co.kr",
+"sum": "- 외국인 7600억원대 순매도에도 기관 매수세 유입 LG에너지솔루션 8% 가까이 급등…코스닥도 700선 탈환 코스피가 8일 2%대 급락 출발한 뒤 상승 전환하며 5250선을 회복했다. 미국 반도체주 급락과 메모리 가격 정점 우려에 장 초반 5100선까지 밀렸지만 기관의 매수세가 유입되며 낙폭을 만회했다. 외국인이 7600억원 넘게 순매도하는 가운데 LG - 비발디파크·무주 스키장 임시휴장…휘닉스는 야간 운영 축소 녹은 슬로프 복구에 수일…장비 대여업계도 ‘울상’ 서울도 12월 초 평균 8.3도…작년보다",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yMzJfN29BckZvZ19iZzlLMjVaaG01NS04NXk5R001UmlwYl8xN2xfalFSRm9wSlhsYWdweWdCd2h0SDdCQUgtSF9pTWN3NTZhTDlOWg?oc=5",
+"url": "https://www.etoday.co.kr/news/view/2658343",
+"pub": 1796711580.0,
+"time": "12/08 15:33",
+"run": "breaking",
+"added": 1796711866
+},
+{
+"key": "속보원달러환율58원오른13202원마감",
+"keys": [
+"속보원달러환율58원오른13202원마감"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보]원·달러 환율, 5.8원 오른 1320.2원 마감",
+"show": "[속보]원·달러 환율, 5.8원 오른 1320.2원 마감",
+"source": "뉴시스",
+"src_url": "https://www.newsis.com",
+"sum": "[속보]원·달러 환율, 5.8원 오른 1320.2원 마감",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yWjY4U0wyV0lBNF9Mc0RvUVpJdzhQWUhDN2hEcktBSnNVa2Z4dF94Wk0xQlpnTDZWS1JMU1ctdHhvRzdFOVk0VFFRTU1OOGpyN2h3c0UzclpmRHpKVklXTdIBeEFVX3lxTE1SZDhoWFdfQVQ1Sk5lS0NrZDRGcDR1Ukk5OGRUNTgtck1YQ3BDWFZiWlRiNjdYQUxYVy1qMGNlWHRpWVZibTY1clRfT0dKZzlrVW54YlNpR1dvZlp4MVlhZnhtcFR3N0g1RGtPMzAtWFV4aVRtRlVxUQ?oc=5",
+"url": "https://www.newsis.com/view/NISX20261208_0003900546",
+"pub": 1796711471.0,
+"time": "12/08 15:31",
+"run": "breaking",
+"added": 1796711868
 }
 ],
 "seen": {
@@ -2057,6 +2100,9 @@
 "grt中톈진에반도체소재법인북부고객사확보나선다": 1796707519.1821244,
 "grt中톈진에반도체소재법인설립북부시장공략추진": 1796707519.1821253,
 "grt中톈진에반도체소재법인설립북부시장공략본격화": 1796707519.1821256,
-"속보nhn페이코서고객570만명정보유출생년월일암호화된계좌번호등포함": 1796711146.6179445
+"속보nhn페이코서고객570만명정보유출생년월일암호화된계좌번호등포함": 1796711146.6179445,
+"속보코스닥2226p315오른72953장마감": 1796711866.762083,
+"속보코스피10447p200오른532841장마감": 1796711866.762084,
+"속보원달러환율58원오른13202원마감": 1796711868.185507
 }
 }
