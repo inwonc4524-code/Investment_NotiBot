@@ -1922,6 +1922,28 @@
 "run": "breaking",
 "added": 1796748979,
 "pv": "cd009b1f"
+},
+{
+"key": "日銀預金即時決済へトークン対応利便性で海外出遅れに危機感",
+"keys": [
+"日銀預金即時決済へトークン対応利便性で海外出遅れに危機感"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "jp",
+"region": "🇯🇵 일본",
+"title": "日銀預金、即時決済へトークン対応 利便性で海外出遅れに危機感",
+"show": "일은 예금, 즉시 결제에 토큰 대응 편리성으로 해외 출연에 위기감",
+"source": "日本経済新聞",
+"src_url": "https://www.nikkei.com",
+"sum": "세계 중앙은행이 첨단기술을 사용해 은행에서 맡기는 준비예금을 즉시 이동시키는 '토큰화'의 실현을 탐구하고 있다. 예금과 금융상품이 24시간 365일 거래되는 시대가 다가오고 최종 결제를 담당하는 중은 인프라도 진화시킬 필요가 있다. 국제송금의 편리성 향상을 목표로 하는 경쟁도 치열하다. 중은이 취급하는 디지털 머니의 현재지를 찾았다. 민간 41행이 실용화에 실험 2027년 1월, 41의 일본 국내 은행이 참가하는 실증 실험이 실전을 맞이한다. 블롯",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wcEJpZ01NclNtcEJ2ZUVFd0NHbmRSRVAtR0RLWEdBbnJZN3RBcmJtTjFJbk5xZmRUUGV4cXFSRmU2S1dkdkJ4dUNISEZsZk5OYlZzV3Bod09nM1FLdWY5V0NNaElfbVVQMFZZNw?oc=5",
+"url": "https://www.nikkei.com/article/DGXZQOUB04CV70U6A201C2000000/",
+"pub": 1796760000.0,
+"time": "12/09 05:00",
+"run": "breaking",
+"added": 1796760623,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -2495,6 +2517,7 @@
 "usallegeschineseceoworkedwithmegaspeedtodivertnvidiatechnologytochina": 1796756239.039657,
 "megaspeedallyworkedtodivertchipstochinadojallegesnvidiastockfalls": 1796754798.699588,
 "chineseceoaccusedofdivertingaichipstochinaonbehalfofmegaspeed": 1796756239.0396566,
-"dojchargeschineseexecutiveworkingonmegaspeedsbehalfofdivertingnvidiachipswithtwo": 1796755518.3683522
+"dojchargeschineseexecutiveworkingonmegaspeedsbehalfofdivertingnvidiachipswithtwo": 1796755518.3683522,
+"日銀預金即時決済へトークン対応利便性で海外出遅れに危機感": 1796760623.445129
 }
 }
