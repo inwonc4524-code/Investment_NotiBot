@@ -1,29 +1,6 @@
 {
 "items": [
 {
-"key": "美증시하루23시간열린다서학개미낮에도거래",
-"keys": [
-"美증시하루23시간열린다서학개미낮에도거래",
-"미국증시6일부터야간거래도입하루23시간거래",
-"美증시6일부터야간거래도입하루23시간거래"
-],
-"count": 3,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "美 증시 하루 23시간 열린다…서학개미 낮에도 거래",
-"show": "美 증시 하루 23시간 열린다…서학개미 낮에도 거래",
-"source": "파이낸셜뉴스",
-"src_url": "https://www.fnnews.com",
-"sum": "미국 주요 증권거래소들이 야간거래를 도입하면서 미국 증시가 하루 23시간 거래 체제에 돌입한다. 한국을 비롯한 아시아 투자자들의 미국 주식 접근성이 높아질 것으로 기대되는 가운데 야간거래의 유동성 부족과 주가 변동성 확대에 대한 우려도 나온다.",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnd1RWVk1Jd1JCemlvZDNUdDZ1TEZIdzJOQjN5TnNEX3hkUmd6RkticHZ0VWM0TFItZWVXckFuSFV6R2JzZlE5dW1CU3JWQnV6bVMtZDNuajd6dw?oc=5",
-"url": "https://www.fnnews.com/news/202612051105241349",
-"pub": 1796436790.0,
-"time": "12/05 11:13",
-"run": "breaking",
-"added": 1796437819
-},
-{
 "key": "속보코스피190오른534138출발",
 "keys": [
 "속보코스피190오른534138출발",
@@ -1394,6 +1371,28 @@
 "time": "12/08 10:51",
 "run": "breaking",
 "added": 1796695833
+},
+{
+"key": "breakingchinaexportsjump302importssurge418innovember",
+"keys": [
+"breakingchinaexportsjump302importssurge418innovember"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "world",
+"region": "🌍 세계",
+"title": "Breaking | China exports jump 30.2%, imports surge 41.8% in November",
+"show": "속보 | 11월 중국 수출 30.2% 증가, 수입 41.8% 급증",
+"source": "South China Morning Post",
+"src_url": "https://www.scmp.com",
+"sum": "올해 첫 11개월 동안의 무역 흑자는 1조 1600억 달러에 달해 또 다른 연간 기록을 세울 예정입니다.",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlVPNFIwU29NaHYwRllpdXVKUi1VU0ljMnJKTzg4VHlKWmJ5LW5PaDNjcXhidDJON1l6bmtPSmpSMUhfY0FxVThDVHZONDQxVkVEVm82MGlhWktjbXgwaXdtTlByM1lheWx5VU1lRmU4Z1RpWHpSU2xvRVk4LWF4a0Z5RkVQcG5EWHV5Mml6d2R0NkZmaENqajdhb0JGSXFyeHRlcG9zbjUwRHJVTkFoMk5pa3lIRjlQZmZacGs3bk5peG5IRWI1ZzJwenRhQ2t00gHQAUFVX3lxTE83Z0c3cUFzSktzUDJNQXZpTkxpQy14T1BWTVdZX2w0NVYwUXJMQ2hrTmVORzFtSjFPemtqWjFMaTFMdVNTRXA5WDQ1ak5OR25zSFRhOFNYTmhjU1FKQVFOcy1FOTc4Y1N0MDI5TFdESEEzanA1SWRxS19zdVA1eTFVN1ZhVUJYM0pSRGcyVjJ1XzFoZEVhRjZvajBVbHdhN2JFR1M1RkFNZHB1Z1BtUy1helVRc3l3RVJObDhFVnlvMVhrTS13Z1Jmak0yUThfeXk?oc=5",
+"url": "https://www.scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record",
+"pub": 1796697900.0,
+"time": "12/08 11:45",
+"run": "breaking",
+"added": 1796698753,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -1843,15 +1842,17 @@
 "에이치케이美서초대형겐트리레이저누적15대수주발전반도체설비특화": 1796694398.7254512,
 "台股開盤開盤一度跌逾600點後收斂由黑翻紅聯發科鴻海翻紅台積電跌約1": 1796695114.1350455,
 "台股開低一度急殺逾640點聯發科鴻海翻紅突圍多空38800關前激戰": 1796695114.135046,
-"恒指高開46點科指升036新股酷芯升99092620261208即時財經新聞": 1796695835.3362703,
-"恒指高開46點寧德時代逆市跌2新股酷芯升99每手賺6500元港股開市": 1796695835.3362637,
-"nh아문디운용ai반도체생산에베팅글로벌파운드리etf출시": 1796695833.4259126,
-"nh아문디운용hanaro글로벌ai반도체파운드리top3상장삼성tsmc인텔집중투자": 1796695833.425913,
-"tsmc삼성전자인텔에60집중nh아문디운용파운드리etf상장": 1796695833.425914,
-"恒指走勢丨港股高開46點寧德時代跌逾2": 1796695835.336263,
-"港股恒指高開46點網易升近2銀行股靠穩": 1796695835.3362634,
-"최윤범고려아연회장온산제련소갈륨공장점검주기율표룰렛속도": 1796695833.4258723,
-"최윤범고려아연회장핵심광물은경제안보직결갈륨반도체황산증설속도": 1796695833.425874,
-"최윤범고려아연회장갈륨공장점검핵심광물생산확대": 1796695833.4258745
+"恒指高開46點科指升036新股酷芯升99092620261208即時財經新聞": 1796697310.617572,
+"恒指高開46點寧德時代逆市跌2新股酷芯升99每手賺6500元港股開市": 1796696590.742953,
+"nh아문디운용ai반도체생산에베팅글로벌파운드리etf출시": 1796695867.7490795,
+"nh아문디운용hanaro글로벌ai반도체파운드리top3상장삼성tsmc인텔집중투자": 1796695867.7490802,
+"tsmc삼성전자인텔에60집중nh아문디운용파운드리etf상장": 1796695867.7490807,
+"恒指走勢丨港股高開46點寧德時代跌逾2": 1796696590.742952,
+"港股恒指高開46點網易升近2銀行股靠穩": 1796696590.7429523,
+"최윤범고려아연회장온산제련소갈륨공장점검주기율표룰렛속도": 1796698027.9213104,
+"최윤범고려아연회장핵심광물은경제안보직결갈륨반도체황산증설속도": 1796698027.9213107,
+"최윤범고려아연회장갈륨공장점검핵심광물생산확대": 1796697308.5529318,
+"최윤범고려아연회장온산제련소방문갈륨등핵심광물생산시설점검": 1796698027.9213097,
+"breakingchinaexportsjump302importssurge418innovember": 1796698753.954319
 }
 }
