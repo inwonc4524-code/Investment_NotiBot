@@ -1462,6 +1462,30 @@
 "run": "breaking",
 "added": 1796703861,
 "pv": "cd009b1f"
+},
+{
+"key": "港股恒指半日升232點騰訊漲逾3智譜炒高一成內房及生科股造好",
+"keys": [
+"港股恒指半日升232點騰訊漲逾3智譜炒高一成內房及生科股造好",
+"港股半日升232點科指升近2",
+"港股市況恒指半日升232點騰訊升3領市智譜抽升一成不斷更新"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "hk",
+"region": "🇭🇰 홍콩",
+"title": "《港股》恒指半日升232點 騰訊漲逾3% 智譜炒高一成 內房及生科股造好",
+"show": "'홍콩주식' 항셍지수 반나절 만에 232포인트 상승, 텐센트 3% 이상 상승, 지푸 10% 상승, 본토 부동산·생명공학주 좋은 성과",
+"source": "AAstocks",
+"src_url": "https://www.aastocks.com",
+"sum": "엔비디아(NVDA.US) 위기가 지속되면서 미국 증시는 계속 압박을 받고 있다. 다우존스산업평균지수는 340포인트 하락 마감했고, S&P500 지수와 나스닥 종합지수는 각각 1.02%, 1.49% 하락했다. 오늘 아침 홍콩증시 하락세…",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1JzdGxVNWFwSzNodEVNTTRJN0hMcUlHWk10VEVkV0RoSEpTSFZxbHlXWmVPcW5zMzhfbTVkdXhCdzdMV1lIcWc2Q1JPM2pPeFhyOEtYN3BYTEJaVE54S2I5bGduSS1QcjR5MXZiY3g5cTZYeDAtbmdIX2psQTEtVDdSZzlfQzJiVEUxRVRHa3Y5SmlxdVFuUmJCZDRaT0NMc0E?oc=5",
+"url": "https://www.aastocks.com/tc/usq/quote/stock-news-content.aspx?symbol=TSLA&id=NOW.1558559&source=AAFN",
+"pub": 1796704200.0,
+"time": "12/08 13:30",
+"run": "breaking",
+"added": 1796704585,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -1858,7 +1882,7 @@
 "테슬라엔비디아급락에나스닥휘청뉴욕증시": 1796688565.624036,
 "속보코스피211내린511364개장": 1796688566.9231987,
 "속보코스피211내린5100선출발코스닥은69584": 1796690038.05389,
-"營收速報2026年12月8日台股大型公司11月營收一覽新增41家": 1796701697.3423908,
+"營收速報2026年12月8日台股大型公司11月營收一覽新增41家": 1796704577.3457954,
 "teslasharesplunge11asspacexmergertalkscollapse": 1796689284.4722831,
 "10월경상수지흑자503억달러반도체수출호조에역대두번째규모": 1796692197.8888886,
 "10월경상흑자503억6천만달러월간역대2위": 1796690757.41329,
@@ -1928,8 +1952,11 @@
 "asianstocksmixedafterteslaspacexmergertalkscollapse": 1796703140.191157,
 "teslastockregistersbiggestmonthlylossof10aselonmuskterminatesmergertalkswithspac": 1796703140.191174,
 "teslastockplungedafterthespacexmergertalksendedhistorysayswhatusuallyfollowsadro": 1796703140.1911755,
-"恒指半日升232點北水流入28億元新股酷芯升109120520261208即時財經新聞": 1796703861.6452322,
+"恒指半日升232點北水流入28億元新股酷芯升109120520261208即時財經新聞": 1796704585.5582538,
 "恒指半日升232點北水流入28億元120020261208即時財經新聞": 1796703143.537643,
-"半日速報恆指升232點恆生科技指數升56點小米集團升逾4騰訊升逾3商米科技創新高": 1796703861.6424477
+"半日速報恆指升232點恆生科技指數升56點小米集團升逾4騰訊升逾3商米科技創新高": 1796704585.558245,
+"港股恒指半日升232點騰訊漲逾3智譜炒高一成內房及生科股造好": 1796704585.555451,
+"港股半日升232點科指升近2": 1796704585.5554526,
+"港股市況恒指半日升232點騰訊升3領市智譜抽升一成不斷更新": 1796704585.5554533
 }
 }
