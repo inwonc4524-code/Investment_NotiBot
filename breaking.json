@@ -2641,20 +2641,57 @@
 "time": "12/09 23:31",
 "run": "breaking",
 "added": 1796827592
+},
+{
+"key": "속보fomc위원18명중8명은내년075포인트인상전망",
+"keys": [
+"속보fomc위원18명중8명은내년075포인트인상전망"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] FOMC 위원 18명 중 8명은 내년 '0.75%포인트' 인상 전망",
+"show": "[속보] FOMC 위원 18명 중 8명은 내년 '0.75%포인트' 인상 전망",
+"source": "한국경제",
+"src_url": "https://www.hankyung.com",
+"sum": "- 기사 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. - 댓글 - 공유 - 글자크기 - 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 한경 프리미엄9의 모든 콘텐츠는 한국경제신문의 저작물로 저작권법의 보호를 받습니다. 사전 허가 없는 무단 전재·복제·배포·캡처 공유·AI 학습 활용 및 상업적 이용을 금합니다.",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8weGw1VkQwVDNIY19YSVJnSENoZmp2VTZMX1NrYTBtWlNDQ1FKSDEyNnBVODVQa29UODh4QWhsakp2c1Z1VkpFT0Z5SVhLUDM1Z0lLeHpXeDdnQQ?oc=5",
+"url": "https://www.hankyung.com/article/202612100463i",
+"pub": 1796843789.0,
+"time": "12/10 04:16",
+"run": "breaking",
+"added": 1796844311
+},
+{
+"key": "新华社快讯美联储宣布加息25个基点",
+"keys": [
+"新华社快讯美联储宣布加息25个基点"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "cn",
+"region": "🇨🇳 중국",
+"title": "新华社快讯：美联储宣布加息25个基点",
+"show": "신화통신 뉴스: 연준은 0.25%포인트 금리 인상을 발표했습니다.",
+"source": "新华网",
+"src_url": "http://www.xinhuanet.com",
+"sum": "신화통신 뉴스: 연준이 0.25%포인트 금리 인상 발표 - Xinhuanet Xinhuanet >> Text 2026 12/10 03:02:05 출처: 신화통신 03:02:05 출처: 신화넷 신화통신 뉴스: 미 연준은 9일 연방기금 금리 목표 범위를 4%로 0.25%포인트 인상한다고 발표했다. 4.25%. 연준이 시장 기대에 부응해 9월 중순 금리 인상을 시작한 이후 두 번째로 금리를 인상한 것입니다.",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnRSOG51QXBRNENvMGpQdnVQMTZVdmlfcWxJcUVvU25IMTJ1LTlON0hqcUVaRXQ2Wm4ycERYYUdrWHR2MUJFQm4xTWRtbWhKV1NCRVpiY0tpYlBhV1BCaHd2OTF3UFlzaHBvREdwWDVEc0RBTmthMHRfbnE4Q1p5T2NGVlVNa1d5?oc=5",
+"url": "http://www.xinhuanet.com/fortune/20261210/026ab1b90ee34e9ca9a3dc9109faf165/c.html",
+"pub": 1796842925.0,
+"time": "12/10 04:02",
+"run": "breaking",
+"added": 1796844316,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
-"teslaandspacexcalloffmergertalks": 1796670378.9091372,
 "teslaandspacexcalloffmergertalksafterfailingtoagreetoterms": 1796676921.390697,
 "teslaandspacexendmergertalksafterfailingtoagreeonvaluationterms": 1796689284.4722836,
 "teslaspacexsuddenlyendmegamergertalksovervaluationdeadlock": 1796676921.390696,
-"teslaspacexendmergertalksmappingmusksvastbusinessempire": 1796669658.189504,
 "teslasstockslidesasspacexmergertalksarecalledoffbutoneanalystseesasilverlining": 1796681303.3210323,
-"watchspacexandteslacallofftalksforblockbustermerger": 1796668897.246401,
-"isthespacexteslamergerdeadforever": 1796670378.909138,
-"whatsmartpeoplearesayingabouttheteslaspacexmergertalksfallingapart": 1796668897.2464006,
 "teslaandspacexendmergertalksascompaniesdisgreeonvaluation": 1796681303.3210316,
-"watchaiworriescontinueteslaandspacexcalloffmergertalks": 1796670378.9091384,
 "속보뉴욕증시테슬라엔비디아약세에일제히하락속슬13급락": 1796680557.0493479,
 "뉴욕증시엔비디아테슬라동반급락에하락마감나스닥15": 1796681303.7672932,
 "속보뉴욕증시ai매도세에하락마감나스닥15": 1796681303.7672942,
@@ -3154,6 +3191,9 @@
 "fedtodeliverfinal2026interestratedecisionat2pmestnysecontentupdate": 1796827591.0006616,
 "속보뉴욕증시연준금리결정앞두고일제하락출발나스닥04": 1796829781.63603,
 "뉴욕증시fomc대기하며하락출발": 1796829781.6360295,
-"뉴욕증시연준기준금리결정앞두고하락출발나스닥006": 1796829781.6360288
+"뉴욕증시연준기준금리결정앞두고하락출발나스닥006": 1796829781.6360288,
+"속보뉴욕증시연준금리인상발표에하락전환sp500나스닥05": 1796844311.253283,
+"속보fomc위원18명중8명은내년075포인트인상전망": 1796844311.253265,
+"新华社快讯美联储宣布加息25个基点": 1796844316.9462843
 }
 }
