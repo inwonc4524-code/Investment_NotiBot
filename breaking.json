@@ -2684,6 +2684,56 @@
 "run": "breaking",
 "added": 1796844316,
 "pv": "cd009b1f"
+},
+{
+"key": "viewfedunanimouslyraisesratesbyaquarterpoint",
+"keys": [
+"viewfedunanimouslyraisesratesbyaquarterpoint",
+"fedraisesinterestratesbyquarterpercentagepointprojectsatleasttwomorehikesnextyea",
+"fedraisesratesby25basispoints",
+"fedhikesinterestratesby25basispointswithoutanydissents",
+"fedraisesratesprojectstwoadditionalhikesin2027"
+],
+"count": 4,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "VIEW Fed unanimously raises rates by a quarter-point",
+"show": "VIEW 연준이 만장일치로 금리를 1/4포인트 인상합니다.",
+"source": "Reuters",
+"src_url": "https://www.reuters.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
+"url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
+"pub": 1796843683.0,
+"time": "12/10 04:14",
+"run": "breaking",
+"added": 1796844346,
+"pv": "cd009b1f"
+},
+{
+"key": "fedraisesratesagaindefyingtrumpsdemandforacut",
+"keys": [
+"fedraisesratesagaindefyingtrumpsdemandforacut",
+"fedraisesinterestratesforsecondtimethisyeardefyingtrumpsdemandforacut",
+"watchtrumpdemandsfedratecutaheadofexpectedhike"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Fed raises rates again, defying Trump’s demand for a cut",
+"show": "연준, 트럼프 금리 인하 요구 무시하고 금리 다시 인상",
+"source": "The Washington Post",
+"src_url": "https://www.washingtonpost.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEJEYm1JR3JRZ1haUlNRa2VzVnNBQmJtV0xQNm55d05XNTRKUTE0RlBac0E2ejNmN2J2RmJzLWR3aVBfU05KNGV5TDdsVk5pYjVsU2F6Z1RvQXRITURTQU9RR3YyQWo0YUN2cTJISks1ano3SURJcy0wNkNJVFlza1dsNEFOOHdYTDk0akxzOFF2Ri1FVktIVEtXN01XXzU4dTViOQ?oc=5",
+"url": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/",
+"pub": 1796844146.0,
+"time": "12/10 04:22",
+"run": "breaking",
+"added": 1796844363,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -3194,6 +3244,14 @@
 "뉴욕증시연준기준금리결정앞두고하락출발나스닥006": 1796829781.6360288,
 "속보뉴욕증시연준금리인상발표에하락전환sp500나스닥05": 1796844311.253283,
 "속보fomc위원18명중8명은내년075포인트인상전망": 1796844311.253265,
-"新华社快讯美联储宣布加息25个基点": 1796844316.9462843
+"新华社快讯美联储宣布加息25个基点": 1796844316.9462843,
+"viewfedunanimouslyraisesratesbyaquarterpoint": 1796844350.9316554,
+"fedraisesinterestratesbyquarterpercentagepointprojectsatleasttwomorehikesnextyea": 1796844350.9316595,
+"fedraisesratesby25basispoints": 1796844350.9316607,
+"fedhikesinterestratesby25basispointswithoutanydissents": 1796844350.9316611,
+"fedraisesratesprojectstwoadditionalhikesin2027": 1796844350.9316618,
+"fedraisesratesagaindefyingtrumpsdemandforacut": 1796844368.1507974,
+"fedraisesinterestratesforsecondtimethisyeardefyingtrumpsdemandforacut": 1796844368.1508,
+"watchtrumpdemandsfedratecutaheadofexpectedhike": 1796844368.1508007
 }
 }
