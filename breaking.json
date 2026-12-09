@@ -2845,6 +2845,51 @@
 "run": "breaking",
 "added": 1796848706,
 "pv": "cd009b1f"
+},
+{
+"key": "usstocksandyieldsfallfedhikessignalsmorerateincreases",
+"keys": [
+"usstocksandyieldsfallfedhikessignalsmorerateincreases",
+"stockmarkettodaydowoff400pointssp500andnasdaqfallafterfedhikesratesandsignalsmor",
+"shortendtreasuriesfallasfedhikesratessignalsmore"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "US stocks and yields fall; Fed hikes, signals more rate increases",
+"show": "미국 주식과 수익률은 하락합니다. 연준 인상, 추가 금리 인상 신호",
+"source": "Yahoo Finance",
+"src_url": "https://finance.yahoo.com",
+"sum": "작성자 Caroline Valetkevitch 뉴욕/런던, 12월 9일(로이터) - 수요일 미 연방준비제도(연준)가 금리를 4분의 1로 인상한 후 미국 주식과 국채 금리가 하락했고 달러 지수도 하락했습니다.",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-dip-tech-losses-022918521.html",
+"pub": 1796848364.0,
+"time": "12/10 05:32",
+"run": "breaking",
+"added": 1796850176,
+"pv": "cd009b1f"
+},
+{
+"key": "속보뉴욕증시금리인상충격흡수하며상승지속속슬11급등",
+"keys": [
+"속보뉴욕증시금리인상충격흡수하며상승지속속슬11급등"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보][뉴욕증시] 금리인상 충격 흡수하며 상승 지속…'속슬' 11% 급등",
+"show": "[속보][뉴욕증시] 금리인상 충격 흡수하며 상승 지속…'속슬' 11% 급등",
+"source": "파이낸셜뉴스",
+"src_url": "https://www.fnnews.com",
+"sum": "국제 국제경제 [속보][뉴욕증시] 금리인상 충격 흡수하며 상승 지속…'속슬' 11% 급등 송경재 기자 파이낸셜뉴스 입력 2026.12.10 06:01 수정 2026.12.10 06:01 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] [email protected] 송경재 기자 ※ 저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지 송경재 국제부 [email protected] \"엔비디아 지갑 닫히면 AI 붐 멈춘다\"…월가 큰손 아폴로 경고 2026-12-10 04:09 트럼프 '애착담요' 하프, 연준에 \"금리 내려라\" 이메일 2026-12-10 03:17",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1La3QzQ3lkMzlGNE1uX3laRFgwNlM3VHJubmpSb05OUUpxTXZUYTk4eWFqalJqZ3ExT2NNUFJmQlBvWHc5ZEpGNmhhYUZhR3lTb0tudWN4RWk4dw?oc=5",
+"url": "https://www.fnnews.com/news/202612100600386866",
+"pub": 1796850068.0,
+"time": "12/10 06:01",
+"run": "breaking",
+"added": 1796850183
 }
 ],
 "seen": {
@@ -3372,11 +3417,15 @@
 "속보fed고강도긴축예고에뉴욕증시하락세": 1796845788.7610722,
 "fedhikesratesto4425andsignalstwomorenextyeardefyingtrumpsdemandforagiantcut": 1796847256.4663355,
 "뉴욕증시약세美연준내년에도두차례금리인상시사": 1796847977.600376,
-"속보워시금융여건판단할때증시에크게주목하지않아": 1796850138.7035286,
+"속보워시금융여건판단할때증시에크게주목하지않아": 1796850182.209186,
 "fedvotesunanimouslytoraiserates": 1796849416.8442528,
 "fedraisesratesbyquarterpercentagepointseesmultiplehikesnextyear": 1796849416.8442538,
 "fedraisesratessignalstwomorehikesin2027warshsaysinflationisntworseningliveupdate": 1796848696.6852894,
 "fomc速報中ウォーシュfrb議長インフレ率2への回帰支えると声明": 1796848706.005666,
-"속보美연준의장금융여건판단할때증시크게주목하지않아": 1796850138.7035291
+"속보美연준의장금융여건판단할때증시크게주목하지않아": 1796850182.2091868,
+"usstocksandyieldsfallfedhikessignalsmorerateincreases": 1796850181.758332,
+"stockmarkettodaydowoff400pointssp500andnasdaqfallafterfedhikesratesandsignalsmor": 1796850181.7583358,
+"shortendtreasuriesfallasfedhikesratessignalsmore": 1796850181.758337,
+"속보뉴욕증시금리인상충격흡수하며상승지속속슬11급등": 1796850183.552088
 }
 }
