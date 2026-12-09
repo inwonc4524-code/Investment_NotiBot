@@ -2758,6 +2758,50 @@
 "run": "breaking",
 "added": 1796845068,
 "pv": "cd009b1f"
+},
+{
+"key": "금리인상에긴축신호까지뉴욕증시3대지수동반하락",
+"keys": [
+"금리인상에긴축신호까지뉴욕증시3대지수동반하락",
+"내년두차례추가금리인상신호에뉴욕증시일제히하락",
+"속보미국연준기준금리400425로025p인상내년두차례추가인상시사"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] 미국 연준, 기준금리 4.00~4.25%로 0.25%p 인상‥내년 두 차례 추가 인상 시사",
+"show": "[속보] 미국 연준, 기준금리 4.00~4.25%로 0.25%p 인상‥내년 두 차례 추가 인상 시사",
+"source": "MBC 뉴스",
+"src_url": "https://imnews.imbc.com",
+"sum": "미국 연준, 기준금리 4.00~4.25%로 0.25%p 인상‥내년 두 차례 추가 인상 시사 세계 정병화 [속보] 미국 연준, 기준금리 4.00~4.25%로 0.25%p 인상‥내년 두 차례 추가 인상 시사 입력 2026-12-10 04:09 | 수정 2026-12-10 04:20",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
+"url": "https://imnews.imbc.com/news/2026/world/article/6872227_36925.html",
+"pub": 1796843364.0,
+"time": "12/10 04:09",
+"run": "breaking",
+"added": 1796845787
+},
+{
+"key": "속보fed고강도긴축예고에뉴욕증시하락세",
+"keys": [
+"속보fed고강도긴축예고에뉴욕증시하락세"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] Fed 고강도 긴축 예고에 뉴욕증시 하락세",
+"show": "[속보] Fed 고강도 긴축 예고에 뉴욕증시 하락세",
+"source": "한국경제",
+"src_url": "https://www.hankyung.com",
+"sum": "- 기사 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. - 댓글 - 공유 - 글자크기 - 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 미국 연방준비제도(Fed)의 기준금리 인상과 추가 긴축 예고에 따른 경기 둔화 및 신용시장 불안 우려로 뉴욕증시가 일제히 하락했습니다. 한경 프리미엄9의 모든 콘텐츠는 한국경제신문의 저작물로 저작권법의 보호를 받습니다.",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kUy03bUlvTFlidTh4cjVpMnZMZHRIZlFzYWJoNE1lazlBOUs4enppZFdBRWxYcWRyQnRWTzJ3WjlzTnBwYkpCcUdqVE9zQ2ZjM1pGSnVwVkQ1Zw?oc=5",
+"url": "https://www.hankyung.com/article/202612100467i",
+"pub": 1796845146.0,
+"time": "12/10 04:39",
+"run": "breaking",
+"added": 1796845788
 }
 ],
 "seen": {
@@ -3266,20 +3310,24 @@
 "속보뉴욕증시연준금리결정앞두고일제하락출발나스닥04": 1796829781.63603,
 "뉴욕증시fomc대기하며하락출발": 1796829781.6360295,
 "뉴욕증시연준기준금리결정앞두고하락출발나스닥006": 1796829781.6360288,
-"속보뉴욕증시연준금리인상발표에하락전환sp500나스닥05": 1796845074.7071612,
+"속보뉴욕증시연준금리인상발표에하락전환sp500나스닥05": 1796845788.7610946,
 "속보fomc위원18명중8명은내년075포인트인상전망": 1796844311.253265,
 "新华社快讯美联储宣布加息25个基点": 1796844316.9462843,
-"viewfedunanimouslyraisesratesbyaquarterpoint": 1796845072.6982906,
-"fedraisesinterestratesbyquarterpercentagepointprojectsatleasttwomorehikesnextyea": 1796845072.6982918,
-"fedraisesratesby25basispoints": 1796845072.6982923,
-"fedhikesinterestratesby25basispointswithoutanydissents": 1796845072.698293,
-"fedraisesratesprojectstwoadditionalhikesin2027": 1796844350.9316618,
+"viewfedunanimouslyraisesratesbyaquarterpoint": 1796845784.3221176,
+"fedraisesinterestratesbyquarterpercentagepointprojectsatleasttwomorehikesnextyea": 1796845784.3221178,
+"fedraisesratesby25basispoints": 1796845784.3221183,
+"fedhikesinterestratesby25basispointswithoutanydissents": 1796845784.3221183,
+"fedraisesratesprojectstwoadditionalhikesin2027": 1796845784.322099,
 "fedraisesratesagaindefyingtrumpsdemandforacut": 1796844368.1507974,
 "fedraisesinterestratesforsecondtimethisyeardefyingtrumpsdemandforacut": 1796844368.1508,
 "watchtrumpdemandsfedratecutaheadofexpectedhike": 1796844368.1508007,
-"fedhikesratesandsignalstwomorecomingin2027watchchairmanwarshlive": 1796845072.694706,
-"fedpolicymakersseetwomoreratehikesin2027forecastsshow": 1796845072.6947095,
-"fedhikesratesagainandsignalsmoreincreasesarelikely": 1796845072.6947103,
-"instantviewfedunanimouslyraisesratesbyaquarterpoint": 1796845072.698292
+"fedhikesratesandsignalstwomorecomingin2027watchchairmanwarshlive": 1796845784.3220968,
+"fedpolicymakersseetwomoreratehikesin2027forecastsshow": 1796845784.3220973,
+"fedhikesratesagainandsignalsmoreincreasesarelikely": 1796845784.3220978,
+"instantviewfedunanimouslyraisesratesbyaquarterpoint": 1796845072.698292,
+"금리인상에긴축신호까지뉴욕증시3대지수동반하락": 1796845787.7759671,
+"내년두차례추가금리인상신호에뉴욕증시일제히하락": 1796845787.7759688,
+"속보미국연준기준금리400425로025p인상내년두차례추가인상시사": 1796845787.775969,
+"속보fed고강도긴축예고에뉴욕증시하락세": 1796845788.7610722
 }
 }
