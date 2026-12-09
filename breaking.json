@@ -2823,6 +2823,28 @@
 "time": "12/10 05:10",
 "run": "breaking",
 "added": 1796847977
+},
+{
+"key": "fomc速報中ウォーシュfrb議長インフレ率2への回帰支えると声明",
+"keys": [
+"fomc速報中ウォーシュfrb議長インフレ率2への回帰支えると声明"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "jp",
+"region": "🇯🇵 일본",
+"title": "【FOMC速報中】ウォーシュFRB議長「インフレ率2%への回帰支える」と声明",
+"show": "【FOMC 속보중】워쉬 FRB 의장 「인플레이션율 2%에의 회귀 지지한다」라고 성명",
+"source": "日本経済新聞",
+"src_url": "https://www.nikkei.com",
+"sum": "미국 연방준비이사회(FRB)의 워시 의장은 9일 미국 연방공개시장위원회(FOMC) 이후 기자회견을 열었다. 정책금리 인상을 결정한 이유에 대해 “인플레이션은 여전히 높은 수준에 있다. 오늘의 결정은 인플레이션율을 목표인 2%로 신속하게 되돌리기 위한 지원이 될 것”이라고 설명했다. 요지는 다음과 같다. 일본 국내 소비는 굳게 추이 \"이번 경제와 정책 금리 전망도 발표했다. 나 자신은 제출하지 않았지만 다른 방식이 정해질 때까지",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xMV9BNF9lUk1oY3ZMTjN6bmphNm5VYkl0SFBxTV9UTHFySTBNdVpadVVhVXRPdDJ2Nkl2a2pNTXlEUEFvUHdqU21DSkhPbnU0NEJhWXYwcWNxWGZZaUkwRGQ1bVloRXA3cWVMYg?oc=5",
+"url": "https://www.nikkei.com/article/DGXZQOGN09CLG0Z01C26A2000000/",
+"pub": 1796844505.0,
+"time": "12/10 04:28",
+"run": "breaking",
+"added": 1796848706,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -3338,7 +3360,7 @@
 "fedraisesinterestratesbyquarterpercentagepointprojectsatleasttwomorehikesnextyea": 1796846505.248354,
 "fedraisesratesby25basispoints": 1796846505.2483542,
 "fedhikesinterestratesby25basispointswithoutanydissents": 1796846505.2483547,
-"fedraisesratesprojectstwoadditionalhikesin2027": 1796845784.322099,
+"fedraisesratesprojectstwoadditionalhikesin2027": 1796848696.6852882,
 "fedraisesratesagaindefyingtrumpsdemandforacut": 1796846505.2483356,
 "fedraisesinterestratesforsecondtimethisyeardefyingtrumpsdemandforacut": 1796844368.1508,
 "watchtrumpdemandsfedratecutaheadofexpectedhike": 1796844368.1508007,
@@ -3352,6 +3374,10 @@
 "속보fed고강도긴축예고에뉴욕증시하락세": 1796845788.7610722,
 "fedhikesratesto4425andsignalstwomorenextyeardefyingtrumpsdemandforagiantcut": 1796847256.4663355,
 "뉴욕증시약세美연준내년에도두차례금리인상시사": 1796847977.600376,
-"속보워시금융여건판단할때증시에크게주목하지않아": 1796847977.9222958
+"속보워시금융여건판단할때증시에크게주목하지않아": 1796848698.6473885,
+"fedvotesunanimouslytoraiserates": 1796848696.6852887,
+"fedraisesratesbyquarterpercentagepointseesmultiplehikesnextyear": 1796848696.685289,
+"fedraisesratessignalstwomorehikesin2027warshsaysinflationisntworseningliveupdate": 1796848696.6852894,
+"fomc速報中ウォーシュfrb議長インフレ率2への回帰支えると声明": 1796848706.005666
 }
 }
