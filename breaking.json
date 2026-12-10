@@ -3238,6 +3238,29 @@
 "run": "breaking",
 "added": 1796931714,
 "pv": "cd009b1f"
+},
+{
+"key": "트럼프연준탓에증시2조3000억달러손실금리인하촉구",
+"keys": [
+"트럼프연준탓에증시2조3000억달러손실금리인하촉구",
+"트럼프연준금리정책제정신아냐증시23조달러날려",
+"트럼프연준금리정책미쳤다증시1천500포인트끌어내려"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "트럼프 \"연준 탓에 증시 2조3000억달러 손실\"…금리 인하 촉구",
+"show": "트럼프 \"연준 탓에 증시 2조3000억달러 손실\"…금리 인하 촉구",
+"source": "블루밍비트",
+"src_url": "https://bloomingbit.io",
+"sum": "도널드 트럼프 미국 대통령이 뉴욕증시 급락의 원인으로 미국 연방준비제도(연준)의 금리 정책을 지목하며 금리 인하를 거듭 요구했다. 10일(현지시간) 트럼프 대통령은 자신의 트루스소셜을 통해 \"연준의 금리 정책은 미친 짓\"이라고 비판했다. 그는 연준이 주식시장을 끌어내려",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GdlNOMHRYSm55SEYyS3RsMmE2d3dLa2FJd21HdUtGbnhXWG1vZkxWTTFNT2VPNDhRT093RGhuSUFrN1pKRVZPVjNpUnZ0TS1p?oc=5",
+"url": "https://bloomingbit.io/feed/news/126367",
+"pub": 1796933934.0,
+"time": "12/11 05:18",
+"run": "breaking",
+"added": 1796934635
 }
 ],
 "seen": {
@@ -3936,6 +3959,9 @@
 "analysissplitfedvoteonbankcapitalrulescouldmakethemademocratictarget": 1796929560.9688904,
 "dividedfedfinalizesloosercapitalrulesforbanks": 1796929560.9688911,
 "nvidiaceohuanglaysoutnewexportcontrolsinopeningstatementtohouseintelligencecommi": 1796931720.1665237,
-"readnvidiaceojensenhuangsmessagetointelligencecommittee": 1796931720.1665277
+"readnvidiaceojensenhuangsmessagetointelligencecommittee": 1796931720.1665277,
+"트럼프연준탓에증시2조3000억달러손실금리인하촉구": 1796934635.814535,
+"트럼프연준금리정책제정신아냐증시23조달러날려": 1796934635.8145359,
+"트럼프연준금리정책미쳤다증시1천500포인트끌어내려": 1796934635.814537
 }
 }
