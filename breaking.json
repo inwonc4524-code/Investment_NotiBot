@@ -1,28 +1,6 @@
 {
 "items": [
 {
-"key": "速報主要通貨に対し円買い優勢米株安や日銀利上げ観測を意識fx・為替ニュース",
-"keys": [
-"速報主要通貨に対し円買い優勢米株安や日銀利上げ観測を意識fx・為替ニュース"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "jp",
-"region": "🇯🇵 일본",
-"title": "【速報】主要通貨に対し円買い優勢、米株安や日銀利上げ観測を意識｜FX・為替ニュース",
-"show": "【속보】 주요 통화에 대한 엔 매입 우세, 미주 싼 가격과 일은 금리 인상 관측을 의식 | FX · 환율 뉴스",
-"source": "ザイFX！",
-"src_url": "https://zai.diamond.jp",
-"sum": "엔비디아의 분기 보고서 제출 지연과 내부 통제상의 중대한 미비에 대한 우려를 배경으로 AI 관련 주식이 연조되는 가운데 위험 회피의 엔 매입이 의식된다. 일본 은행의 12월 금리 인상 관측이 뿌리 깊고 일본 통화 당국의 외환 개입",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpOW03N0QxeUxxWW91ck1ZTGVEZ0Nrd0ZVcEZMMGpza2pFNXgtNThCR0dKTWVfLThSZ0NmYkFiWW9NdUVrTTV3aERpeVJXTUFmcXc?oc=5",
-"url": "https://zai.diamond.jp/articles/-/500327",
-"pub": 1796654580.0,
-"time": "12/07 23:43",
-"run": "breaking",
-"added": 1796655062,
-"pv": "cd009b1f"
-},
-{
 "key": "속보뉴욕증시테슬라엔비디아약세에일제히하락속슬13급락",
 "keys": [
 "속보뉴욕증시테슬라엔비디아약세에일제히하락속슬13급락"
@@ -3074,11 +3052,31 @@
 "time": "12/10 20:05",
 "run": "breaking",
 "added": 1796901145
+},
+{
+"key": "속보뉴욕증시하락출발인플레추가금리인상우려",
+"keys": [
+"속보뉴욕증시하락출발인플레추가금리인상우려"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보]뉴욕증시 하락 출발…인플레·추가 금리 인상 우려",
+"show": "[속보]뉴욕증시 하락 출발…인플레·추가 금리 인상 우려",
+"source": "뉴시스",
+"src_url": "https://www.newsis.com",
+"sum": "[속보]뉴욕증시 하락 출발…인플레·추가 금리 인상 우려",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jeU1SUXhITVB1QXQyQUFWSGR1T1dIek1TRGpTWWxoa0M3NGZiMW1qREM1OE9YRWRvT3VjQURMQUN5VHM2OFlfbVpIc3IwQzhJWlZPYWRNUk5BLU9SQnpGZdIBeEFVX3lxTE5Oc2JuNnJDTG9zcXlBdHpDRzJZeTFNQ3lMSEhsWjZKOUJEdC1yU091ZzN1LUMtWHIwNHRZSTE0NG5NSGZrdTl0bzQyV1BwQUhwR0xKVkFMaWhvaDMtRWpab3FsUEJ1Wmk4dUxJWVBFeEVsU2NDWURpag?oc=5",
+"url": "https://www.newsis.com/view/NISX20261210_0003904556",
+"pub": 1796913114.0,
+"time": "12/10 23:31",
+"run": "breaking",
+"added": 1796914226
 }
 ],
 "seen": {
 "快訊台股震盪千點翻紅台指期夜盤一度下墜死守39k": 1796747509.746402,
-"華潤置地100供15供股集資233億元每股供股價折讓25205120261208即時財經新聞": 1796739518.1429834,
 "속보뉴욕증시기술주강세에상승출발나스닥046": 1796743871.8063674,
 "米労働生産性改定値第3四半期は49上昇速報値から上方改定": 1796741678.5129948,
 "美뉴욕증시기술주강세에상승출발": 1796744592.5996256,
@@ -3771,6 +3769,7 @@
 "營收速報大亞160911月營收3521億元年增率高達2836": 1796903332.594097,
 "營收速報晉泰622111月營收919億元年增率高達18274": 1796902586.0307932,
 "營收速報聚和650911月營收479億元年增率高達427": 1796906962.5322556,
-"營收速報新鼎520911月營收1066億元年增率高達11904": 1796906962.5322566
+"營收速報新鼎520911月營收1066億元年增率高達11904": 1796906962.5322566,
+"속보뉴욕증시하락출발인플레추가금리인상우려": 1796914226.3127975
 }
 }
