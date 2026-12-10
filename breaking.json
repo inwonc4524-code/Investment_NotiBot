@@ -3215,6 +3215,29 @@
 "run": "breaking",
 "added": 1796929555,
 "pv": "cd009b1f"
+},
+{
+"key": "nvidiaceohuanglaysoutnewexportcontrolsinopeningstatementtohouseintelligencecommi",
+"keys": [
+"nvidiaceohuanglaysoutnewexportcontrolsinopeningstatementtohouseintelligencecommi",
+"readnvidiaceojensenhuangsmessagetointelligencecommittee"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Nvidia CEO Huang lays out new export controls in opening statement to House Intelligence Committee",
+"show": "엔비디아 황 CEO, 하원 정보위원회 개회 성명에서 새로운 수출 통제 방안 제시",
+"source": "Yahoo Finance",
+"src_url": "https://finance.yahoo.com",
+"sum": "젠슨 황은 칩 밀수를 방지하기 위해 엔비디아의 새로운 비즈니스 모델을 제시했습니다.",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT0Zwd04wTGVTX2lhaG5LTGg3c0pQckRYVldiaFliU2xNcnRRaWJyV192UDJpMmJZVXd1OTMzX0tsWWh0endjczlVcE92b2RGNHlBbHB2TFBZYWNjT1JOaERQR0RQSi1vQ3RfUFl0M1VEVzE5UTNXT204bVM0YU5sUkpWaElnVHJIWWc0Z1NxekdZLXRHMnNJWkZBQmNIM3E5UzBpUkJfZGFseWxsUG1zSTRKVXNBVXU2NnFSaHJLdER1bU1YOW5wQWZnZmlLaDJzNkFmVEtoRmdOckJObEZsUEFpcmRvdTlGQnJoNkpTYw?oc=5",
+"url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-new-export-controls-in-opening-statement-to-house-intelligence-committee-185506989.html",
+"pub": 1796928906.0,
+"time": "12/11 03:55",
+"run": "breaking",
+"added": 1796931714,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -3911,6 +3934,8 @@
 "nvidiaceojensenhuangisreturningtocapitolhillasprobesintoaichipsalesdeepen": 1796923017.8178403,
 "dividedfedboardvotes43toeasebankcapitalrules": 1796929560.9688864,
 "analysissplitfedvoteonbankcapitalrulescouldmakethemademocratictarget": 1796929560.9688904,
-"dividedfedfinalizesloosercapitalrulesforbanks": 1796929560.9688911
+"dividedfedfinalizesloosercapitalrulesforbanks": 1796929560.9688911,
+"nvidiaceohuanglaysoutnewexportcontrolsinopeningstatementtohouseintelligencecommi": 1796931720.1665237,
+"readnvidiaceojensenhuangsmessagetointelligencecommittee": 1796931720.1665277
 }
 }
