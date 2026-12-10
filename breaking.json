@@ -3095,6 +3095,30 @@
 "run": "breaking",
 "added": 1796914991,
 "pv": "cd009b1f"
+},
+{
+"key": "trumpwarshdoesntwanttotakeontheboardafterfedhikesrates",
+"keys": [
+"trumpwarshdoesntwanttotakeontheboardafterfedhikesrates",
+"trumpsayswarshdoesntwanttotakeonfedboardoverrates",
+"trumpsaysfedchairmanwarshdoesntwanttotakeontheboard"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Trump: Warsh 'doesn't want to take on the board' after Fed hikes rates",
+"show": "트럼프: 연준 금리 인상 후 워시 \"이사직 맡길 원하지 않아\"",
+"source": "Yahoo Finance",
+"src_url": "https://finance.yahoo.com",
+"sum": "트럼프 대통령은 연준이 금리를 인하한 뒤 금리를 더 낮춰야 한다고 말했다.",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXBYTS1DTkJlMzhpbnRGVnNoREtYVWJUeC1JQ2NKWGxZcEEyTkw3UzQ3Ym42TXBmdW9nVUhIYXdWUmVvNVg1b2RTZ09fSVE3RUFxeHladTFJVU1NYm0zX0ZoMkNWZEtxaVVHNk9MaVlKQlRfRGV6ZWdOSGdFUjZzWkJCTnNjbEMtOUVTTldwZ0hvam9TZlFPUlYxZ2dGODdDb2lES3k5ci1SN2xZS2FLWVE0TQ?oc=5",
+"url": "https://finance.yahoo.com/video/trump-warsh-doesnt-want-to-take-on-the-board-after-fed-hikes-rates-144710511.html",
+"pub": 1796914030.0,
+"time": "12/10 23:47",
+"run": "breaking",
+"added": 1796915702,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
@@ -3791,7 +3815,10 @@
 "營收速報晉泰622111月營收919億元年增率高達18274": 1796902586.0307932,
 "營收速報聚和650911月營收479億元年增率高達427": 1796906962.5322556,
 "營收速報新鼎520911月營收1066億元年增率高達11904": 1796906962.5322566,
-"속보뉴욕증시하락출발인플레추가금리인상우려": 1796914982.8544245,
-"快訊美股4大指數漲跌互見道瓊跌537點那指費半逆勢翻紅": 1796914991.193589
+"속보뉴욕증시하락출발인플레추가금리인상우려": 1796915707.7012808,
+"快訊美股4大指數漲跌互見道瓊跌537點那指費半逆勢翻紅": 1796915708.9947512,
+"trumpwarshdoesntwanttotakeontheboardafterfedhikesrates": 1796915707.262817,
+"trumpsayswarshdoesntwanttotakeonfedboardoverrates": 1796915707.2628229,
+"trumpsaysfedchairmanwarshdoesntwanttotakeontheboard": 1796915707.2628238
 }
 }
