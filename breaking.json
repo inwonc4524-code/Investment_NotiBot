@@ -3119,17 +3119,60 @@
 "run": "breaking",
 "added": 1796915702,
 "pv": "cd009b1f"
+},
+{
+"key": "a446billionaidealwithanthropicisonthelineasnvidiabackednscalepausesdatacentercon",
+"keys": [
+"a446billionaidealwithanthropicisonthelineasnvidiabackednscalepausesdatacentercon",
+"nscalesanthropicdatacenteronholdasnvidiasausteritybites"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+"show": "엔비디아가 지원하는 엔스케일이 데이터 센터 건설을 중단함에 따라 앤트로픽과 446억 달러 규모의 AI 계약이 위태로워졌습니다.",
+"source": "MarketWatch",
+"src_url": "https://www.marketwatch.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0dSUl82eEN2UnQ1VFBTOUVGV3o5ZHh1cjZWOGMxbzJVQ3hXTzczWEllZ1NWVzZ1NEU4OUtiZmJFWTlMbFdOV1Fzbi1yN0RzcVg1N21BSW92VHVlTVlHQkVRbHlBaVloX3ZDaTdZTGtYcENLSmdyRGU4b1FYZS13Ujh5MXc3YWhzNDdWdVRFY1Z4LTJtZl8wQmZ5enlCa3hNQVVWVy1IMllKMUl5cGI3enNZcFdRZnVUOTZxNmdkSzFqUC1MeGhzaDZrRnVzSlppLVEwUFk4MzdXUkVkRUVMbXBVMTIyZw?oc=5",
+"url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1",
+"pub": 1796916180.0,
+"time": "12/11 00:23",
+"run": "breaking",
+"added": 1796917142,
+"pv": "cd009b1f"
+},
+{
+"key": "thefedissettofinalizebankcapitalrulesoverraredissent",
+"keys": [
+"thefedissettofinalizebankcapitalrulesoverraredissent",
+"wallstreetbankssettowincapitalreliefasfedfinalizesoverhaul",
+"fedtofinalizebigbankcapitalchangesinwinforwallstreet"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent",
+"show": "연준은 드문 반대 의견에 대한 은행 자본 규칙을 확정할 예정입니다.",
+"source": "WSJ",
+"src_url": "https://www.wsj.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWlDQTd1enJEQlVnbmNDSnptLUlVY2hLRmFDOUtFOTIzcjFmVDJHdlBWN1o5RldXanNHR1FDZXhwWlAyREpXYXlrVjlQN3JMOUQzNVlCQVVDU1NhYUhtd1ozb1dLOTlhRXZDZmU1OUlvaFQ1aG5rNThHTUk1NnV3ZzZsTjVsV0FGR1pKNHVfekx4NkZZcWJTVjFxWmRoTmZ1WVE?oc=5",
+"url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108",
+"pub": 1796914440.0,
+"time": "12/10 23:54",
+"run": "breaking",
+"added": 1796917148,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
 "快訊台股震盪千點翻紅台指期夜盤一度下墜死守39k": 1796747509.746402,
-"속보뉴욕증시기술주강세에상승출발나스닥046": 1796743871.8063674,
 "美뉴욕증시기술주강세에상승출발": 1796744592.5996256,
-"뉴욕증시fomc앞두고기술주반등일제히": 1796743871.806367,
 "뉴욕증시기술주강세에상승출발나스닥046": 1796744592.599627,
-"恒隆地產推防範未燃計劃224920261208即時財經新聞": 1796743154.890086,
 "뉴욕증시저가매수세에상승출발": 1796744592.599626,
-"acca與中大簽署合作備忘錄攜手培育數碼金融財會專才224120261208即時財經新聞": 1796743154.8900862,
 "潘迪生被禁參與上市公司管理及買賣證券為期三年潘迪生表示失望232420261208即時財經新聞": 1796744594.7311053,
 "招商局蛇口中標港深創科園p1地塊涉投資26億元建招商局創新科技中心230920261208即時財經新聞": 1796746075.3040931,
 "uschargespersonworkingonbehalfofmegaspeedwithdivertingnvidiatechnologytochina": 1796748984.3820808,
@@ -3815,10 +3858,18 @@
 "營收速報晉泰622111月營收919億元年增率高達18274": 1796902586.0307932,
 "營收速報聚和650911月營收479億元年增率高達427": 1796906962.5322556,
 "營收速報新鼎520911月營收1066億元年增率高達11904": 1796906962.5322566,
-"속보뉴욕증시하락출발인플레추가금리인상우려": 1796915707.7012808,
-"快訊美股4大指數漲跌互見道瓊跌537點那指費半逆勢翻紅": 1796915708.9947512,
+"속보뉴욕증시하락출발인플레추가금리인상우려": 1796916421.5248983,
+"快訊美股4大指數漲跌互見道瓊跌537點那指費半逆勢翻紅": 1796917156.5104194,
 "trumpwarshdoesntwanttotakeontheboardafterfedhikesrates": 1796915707.262817,
 "trumpsayswarshdoesntwanttotakeonfedboardoverrates": 1796915707.2628229,
-"trumpsaysfedchairmanwarshdoesntwanttotakeontheboard": 1796915707.2628238
+"trumpsaysfedchairmanwarshdoesntwanttotakeontheboard": 1796915707.2628238,
+"東方海外落單訂造12艘新貨櫃輪涉資13151億元223220261210即時財經新聞": 1796917157.162618,
+"東方海外逾131億建造12艘船舶": 1796916424.2018647,
+"東方海外國際建造12艘船舶總價格169億美元": 1796916424.201865,
+"a446billionaidealwithanthropicisonthelineasnvidiabackednscalepausesdatacentercon": 1796917146.4470987,
+"nscalesanthropicdatacenteronholdasnvidiasausteritybites": 1796917146.447104,
+"thefedissettofinalizebankcapitalrulesoverraredissent": 1796917152.3398657,
+"wallstreetbankssettowincapitalreliefasfedfinalizesoverhaul": 1796917152.3398688,
+"fedtofinalizebigbankcapitalchangesinwinforwallstreet": 1796917152.3398693
 }
 }
