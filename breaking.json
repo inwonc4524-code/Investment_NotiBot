@@ -3191,12 +3191,35 @@
 "run": "breaking",
 "added": 1796923012,
 "pv": "cd009b1f"
+},
+{
+"key": "dividedfedboardvotes43toeasebankcapitalrules",
+"keys": [
+"dividedfedboardvotes43toeasebankcapitalrules",
+"analysissplitfedvoteonbankcapitalrulescouldmakethemademocratictarget",
+"dividedfedfinalizesloosercapitalrulesforbanks"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Divided Fed board votes 4-3 to ease bank capital rules",
+"show": "분할된 연준 이사회가 은행 자본 규정을 완화하기 위해 4대 3으로 투표했습니다.",
+"source": "France 24",
+"src_url": "https://www.france24.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkEzMzgyWGw5RnMwR0c4ekZURUxhUmdZeDE1a0lJelhhVmlLNEpJb1RqaDk2SE5Jb0hLWUo1U25xUTJaTi1TLVJnLVpHMnUwcWhjZXlRd0Fpa3JIMXF1SE9NRmZjekl2U3hSWGtDVjJGSE1Qckk1YTNQSE1oNFRfamNOQ0pZT0NrU21wZ2tDWG1SYkRHakcySVZjUE1zUHUzNmVV?oc=5",
+"url": "https://www.france24.com/en/live-news/20261210-divided-fed-board-votes-4-3-to-ease-bank-capital-rules",
+"pub": 1796928806.0,
+"time": "12/11 03:53",
+"run": "breaking",
+"added": 1796929555,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
 "chineseceoworkingonbehalfofmegaspeeddivertednvidiaaichipstochinausindictmentalle": 1796778807.1134224,
 "usallegeschineseceoworkedwithmegaspeedtodivertnvidiatechnologytochina": 1796778807.1134233,
-"chineseceoaccusedofdivertingaichipstochinaonbehalfofmegaspeed": 1796756239.0396566,
 "日銀預金即時決済へトークン対応利便性で海外出遅れに危機感": 1796763527.0694623,
 "속보뉴욕증시기술주반등에상승마감나스닥084": 1796766444.826657,
 "속보美반도체지수065마이크론193하락sk하닉adr247상승": 1796767165.9540524,
@@ -3469,7 +3492,7 @@
 "fedraisesratesbyquarterpercentagepointseesmultiplehikesnextyear": 1796849416.8442538,
 "fedraisesratessignalstwomorehikesin2027warshsaysinflationisntworseningliveupdate": 1796848696.6852894,
 "fomc速報中ウォーシュfrb議長インフレ率2への回帰支えると声明": 1796848706.005666,
-"속보美연준의장금융여건판단할때증시크게주목하지않아": 1796928801.026047,
+"속보美연준의장금융여건판단할때증시크게주목하지않아": 1796928833.4033742,
 "usstocksandyieldsfallfedhikessignalsmorerateincreases": 1796851613.052483,
 "stockmarkettodaydowoff400pointssp500andnasdaqfallafterfedhikesratesandsignalsmor": 1796850181.7583358,
 "shortendtreasuriesfallasfedhikesratessignalsmore": 1796850181.758337,
@@ -3885,6 +3908,9 @@
 "nvidiaceojensenhuangtomake3rdcongressionalappearancein10days": 1796923017.8178344,
 "nvidiacutsjensenhuangspayto1": 1796923017.817839,
 "nvidiacutsjensenhuangssalaryto1his108billionstakestaysintact": 1796923017.8178399,
-"nvidiaceojensenhuangisreturningtocapitolhillasprobesintoaichipsalesdeepen": 1796923017.8178403
+"nvidiaceojensenhuangisreturningtocapitolhillasprobesintoaichipsalesdeepen": 1796923017.8178403,
+"dividedfedboardvotes43toeasebankcapitalrules": 1796929560.9688864,
+"analysissplitfedvoteonbankcapitalrulescouldmakethemademocratictarget": 1796929560.9688904,
+"dividedfedfinalizesloosercapitalrulesforbanks": 1796929560.9688911
 }
 }
