@@ -1,28 +1,6 @@
 {
 "items": [
 {
-"key": "半日速報恆指半日收報22266點跌5點恆生科技指數半日收報3486點升17點升逾9科拓股份頤海國際創新高",
-"keys": [
-"半日速報恆指半日收報22266點跌5點恆生科技指數半日收報3486點升17點升逾9科拓股份頤海國際創新高"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "hk",
-"region": "🇭🇰 홍콩",
-"title": "《半日速報》恆指半日收報22,266點 跌5點; 恆生科技指數半日收報3,486點 升17點 升逾9% 科拓股份、頤海國際創新高",
-"show": "'반나절 익스프레스' 항셍지수는 반나절 5포인트 하락한 22,266포인트로 마감했다. 항셍테크지수는 반나절 3,486포인트로 마감하여 17포인트, 9% 이상 상승했으며 Ketuo Shares와 Yihai International은 새로운 최고치를 기록했습니다.",
-"source": "AAstocks",
-"src_url": "https://www.aastocks.com",
-"sum": "항셍지수는 반나절 5포인트, 0.0% 하락한 22,266포인트로 마감했다. 항셍테크지수는 17포인트, 0.5% 상승한 3,486포인트를 기록했다. S주 지수는 4포인트, 0.1% 상승한 7,4를 기록했습니다.",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6SFNNblhUZ3RKc0JKNFhEV3JVNmlXWE1WQ21HMDRncVJfeU9zNkFHN0QyMUk3eTdLNDd5M1FwUTItbGlsclR2ck5xTXZQNXNDT3BDUFRSSEtjTDlJcVAtX3dfRV9BcUs3UTRNOHNRMmxVZkJsN3dMX1BhRHpBWTQ?oc=5",
-"url": "https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1558301/top-news/AAFN",
-"pub": 1796616720.0,
-"time": "12/07 13:12",
-"run": "breaking",
-"added": 1796617104,
-"pv": "cd009b1f"
-},
-{
 "key": "전남광주시삼전닉스출신전문가영입호남반도체클러스터속도",
 "keys": [
 "전남광주시삼전닉스출신전문가영입호남반도체클러스터속도",
@@ -45,30 +23,6 @@
 "time": "12/07 13:24",
 "run": "breaking",
 "added": 1796617852
-},
-{
-"key": "台股早盤重挫逾2000點台幣貶破33元後午盤暫收32992元",
-"keys": [
-"台股早盤重挫逾2000點台幣貶破33元後午盤暫收32992元",
-"台股4萬點失守新台幣貶破33元後現多空拉鋸",
-"新台幣午盤貶11分暫收32992元"
-],
-"count": 3,
-"theme": "🌏 해외 속보",
-"rk": "tw",
-"region": "🇹🇼 대만",
-"title": "台股早盤重挫逾2,000點 台幣貶破33元後午盤暫收32.992元",
-"show": "대만 주식은 장 초반 2,000포인트 이상 하락했고, 대만 달러는 NT$33 이하로 하락한 뒤 정오에 잠시 NT$32.992에 마감했다.",
-"source": "UDN",
-"src_url": "https://udn.com",
-"sum": "대만 증시는 7일 오전 거래에서 2000포인트 이상 급락했다. 한때 38,905포인트까지 하락해 연간 기준선 아래로 떨어졌습니다. 이로 인해 미국 달러 대비 신대만달러 환율은 장 초반 다시 33대만달러 선 아래로 떨어졌고, 한때 33.042대만달러까지 떨어졌다. 그러다가 32.9대만달러 정도로 하락했다가 한때 32.968대만달러까지 올랐습니다. 장중 가격은 대략 32.97대만달러에서 33.01대만달러 사이에서 변동했습니다. 정오에는 1.1센트 하락한 32,992대만달러로 임시 마감했습니다.",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MbzZ4enhmRFVXb0JRTkM5dXBpSUxrdUVzRW9NVG5XbEUzdGxwSng3dVowd3dhSjNweE9SVFlLc3BqM1RMNTNVZWhfY2szemIy0gFWQVVfeXFMUEM4enhrbmZBMUp0TDhLUlA2TndEbmk3TVpjMUJvZmhockV3bERCQUcyN0UteExlUHdpRHJjY2tta0NJN2dxUkVkVmZXcDR0WW83MElJRHc?oc=5",
-"url": "https://udn.com/news/story/7239/9924762",
-"pub": 1796616932.0,
-"time": "12/07 13:15",
-"run": "breaking",
-"added": 1796617859,
-"pv": "cd009b1f"
 },
 {
 "key": "글로컬픽전남광주반도체전문가주은기전용주전면배치",
@@ -3116,18 +3070,56 @@
 "time": "12/10 11:31",
 "run": "breaking",
 "added": 1796870524
+},
+{
+"key": "재경차관반도체온기서비스업이잇는다서발법연내제정촉구",
+"keys": [
+"재경차관반도체온기서비스업이잇는다서발법연내제정촉구",
+"재경차관반도체온기국민삶에15년계류서발법제정절실",
+"재경차관반도체성장온기퍼지려면서비스업키워야서발법제정촉구"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "재경차관 \"반도체 온기, 서비스업이 잇는다\"…서발법 연내 제정 촉구",
+"show": "재경차관 \"반도체 온기, 서비스업이 잇는다\"…서발법 연내 제정 촉구",
+"source": "이데일리",
+"src_url": "https://www.edaily.co.kr",
+"sum": "권대영 재정경제부 제1차관이 반도체가 이끄는 성장의 온기를 국민의 일자리와 삶으로 잇기 위해 서비스산업발전기본법(서발법)을 하루빨리 제정해달라고 국회에 요청했다. 서발법은 2011년 처음 발의된 뒤 15년째 국회 문턱을 넘지 못하고 있다. (사진=재정경제부)권 차관...",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNanhvc1dfc2NwcWEzamxESzNUTXdTMVBTZGxuU0pPalEtOTlTUlgxMC10czFQMXlTWTh1ZEJQb2RjVW1LdmpEbEZ2TW5qQ1JiLXNfa0R1YldJQjB3THpFVTFQRUlKM3VnZldNYnU2Qkg5UG9GODFQdTF1V3IzRkl5bQ?oc=5",
+"url": "https://www.edaily.co.kr/News/Read?newsId=02929046645677208&mediaCodeNo=257",
+"pub": 1796875204.0,
+"time": "12/10 13:00",
+"run": "breaking",
+"added": 1796876359
+},
+{
+"key": "半日速報恆指半日收報22439點跌3點恆生科技指數半日收報3570點升47點智譜升逾7商米科技招商局港口創新高",
+"keys": [
+"半日速報恆指半日收報22439點跌3點恆生科技指數半日收報3570點升47點智譜升逾7商米科技招商局港口創新高"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "hk",
+"region": "🇭🇰 홍콩",
+"title": "《半日速報》恆指半日收報22,439點跌3點; 恆生科技指數半日收報3,570點升47點智譜升逾7% 商米科技－Ｗ、招商局港口創新高",
+"show": "'반나절 익스프레스' 항셍지수는 반나절 3포인트 하락한 22,439포인트로 마감했다. 항셍테크지수는 반나절 3,570포인트로 마감해 47포인트 상승, 스마트 스펙트럼은 7% 이상 상승, 선미 테크놀로지-W, 중국 상선항 신기록 달성",
+"source": "AAstocks",
+"src_url": "https://www.aastocks.com",
+"sum": "항셍지수는 반나절 3포인트, 0.0% 하락한 22,439포인트로 마감했다. 항셍테크지수는 47포인트(1.3%) 오른 3,570포인트를 기록했다. S주지수는 27포인트(0.4%) 상승한 7을 기록했습니다.",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1raFdsdlJTRG5CLWtXTmw2bkxuUTFIVHNXOUVMX3h6UEN1cTBvbTZuTDRnYm9vUDRtNUNRdHNobFUzOUNESU5wWXowQjFIcjk0Rl8xZ0FYUC14RG1HajZ2MXlqc05zcENQb09OSUZPZ0Q?oc=5",
+"url": "https://www.aastocks.com/tc/stocks/news/aafn-news/NOW.1559000/2",
+"pub": 1796875920.0,
+"time": "12/10 13:12",
+"run": "breaking",
+"added": 1796876367,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
 "營收速報2026年12月8日台股大型公司11月營收一覽新增41家": 1796706772.1966326,
-"breakingchinaexportsjump302importssurge418innovember": 1796700948.017268,
-"hibor一個月港元拆息升至356厘創1個月新高": 1796702417.181227,
-"港元拆息普遍向上1個月hibor創逾一年高111620261208即時財經新聞": 1796703143.5376432,
-"asianstocksmixedafterteslaspacexmergertalkscollapse": 1796703140.191157,
-"teslastockregistersbiggestmonthlylossof10aselonmuskterminatesmergertalkswithspac": 1796703140.191174,
-"teslastockplungedafterthespacexmergertalksendedhistorysayswhatusuallyfollowsadro": 1796703140.1911755,
 "恒指半日升232點北水流入28億元新股酷芯升109120520261208即時財經新聞": 1796706059.274032,
-"恒指半日升232點北水流入28億元120020261208即時財經新聞": 1796703143.537643,
 "半日速報恆指升232點恆生科技指數升56點小米集團升逾4騰訊升逾3商米科技創新高": 1796706059.2740276,
 "港股恒指半日升232點騰訊漲逾3智譜炒高一成內房及生科股造好": 1796706059.2740214,
 "港股半日升232點科指升近2": 1796706059.2740219,
@@ -3732,6 +3724,13 @@
 "nvidiacutsjensenhuangspayto1anddisclosesnewlegalchallenges": 1796872721.9382715,
 "한국은행외화예금초과지준금이자지급제도내년6월종료": 1796872722.3950336,
 "nvidiasjensenhuangforfeitedupto189millionwhenheresignedwilltake1salary": 1796872721.9382706,
-"港元拆息全線向上1個月hibor連升4日續創近一年高港元升值見7個月最強112120261210即時財經新聞": 1796873445.071902
+"港元拆息全線向上1個月hibor連升4日續創近一年高港元升值見7個月最強112120261210即時財經新聞": 1796876367.9426467,
+"營收速報雄順207311月營收156億元年增率高達24408": 1796874917.383087,
+"恒指半日跌3點北水流入11億元120020261210即時財經新聞": 1796875640.3988633,
+"재경차관반도체온기서비스업이잇는다서발법연내제정촉구": 1796876359.1317143,
+"재경차관반도체온기국민삶에15년계류서발법제정절실": 1796876359.1317153,
+"재경차관반도체성장온기퍼지려면서비스업키워야서발법제정촉구": 1796876359.1317163,
+"半日速報恆指半日收報22439點跌3點恆生科技指數半日收報3570點升47點智譜升逾7商米科技招商局港口創新高": 1796876367.9393218,
+"恒指半日跌3點北水流入11億元科指創一周高120620261210即時財經新聞": 1796876367.9426458
 }
 }
