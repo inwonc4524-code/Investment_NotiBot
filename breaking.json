@@ -1,28 +1,6 @@
 {
 "items": [
 {
-"key": "日銀預金即時決済へトークン対応利便性で海外出遅れに危機感",
-"keys": [
-"日銀預金即時決済へトークン対応利便性で海外出遅れに危機感"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "jp",
-"region": "🇯🇵 일본",
-"title": "日銀預金、即時決済へトークン対応 利便性で海外出遅れに危機感",
-"show": "일은 예금, 즉시 결제에 토큰 대응 편리성으로 해외 출연에 위기감",
-"source": "日本経済新聞",
-"src_url": "https://www.nikkei.com",
-"sum": "세계 중앙은행이 첨단기술을 사용해 은행에서 맡기는 준비예금을 즉시 이동시키는 '토큰화'의 실현을 탐구하고 있다. 예금과 금융상품이 24시간 365일 거래되는 시대가 다가오고 최종 결제를 담당하는 중은 인프라도 진화시킬 필요가 있다. 국제송금의 편리성 향상을 목표로 하는 경쟁도 치열하다. 중은이 취급하는 디지털 머니의 현재지를 찾았다. 민간 41행이 실용화에 실험 2027년 1월, 41의 일본 국내 은행이 참가하는 실증 실험이 실전을 맞이한다. 블롯",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wcEJpZ01NclNtcEJ2ZUVFd0NHbmRSRVAtR0RLWEdBbnJZN3RBcmJtTjFJbk5xZmRUUGV4cXFSRmU2S1dkdkJ4dUNISEZsZk5OYlZzV3Bod09nM1FLdWY5V0NNaElfbVVQMFZZNw?oc=5",
-"url": "https://www.nikkei.com/article/DGXZQOUB04CV70U6A201C2000000/",
-"pub": 1796760000.0,
-"time": "12/09 05:00",
-"run": "breaking",
-"added": 1796760623,
-"pv": "cd009b1f"
-},
-{
 "key": "속보美반도체지수065마이크론193하락sk하닉adr247상승",
 "keys": [
 "속보美반도체지수065마이크론193하락sk하닉adr247상승"
@@ -3229,20 +3207,37 @@
 "time": "12/11 23:34",
 "run": "breaking",
 "added": 1797000168
+},
+{
+"key": "usfedswallersayshereademailonratedemandsfromtrumpanddeletedit",
+"keys": [
+"usfedswallersayshereademailonratedemandsfromtrumpanddeletedit",
+"fedswallersayshereademailonratedemandsfromtrumpanddeletedit",
+"fedswallersayshereadtrumpsemaildeletedit"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
+"show": "미국 연준의 월러는 트럼프의 금리 요구 이메일을 읽고 '삭제'했다고 말했습니다.",
+"source": "The Straits Times",
+"src_url": "https://www.straitstimes.com",
+"sum": "미국 연준의 월러는 금리 인하를 촉구하는 트럼프 보좌관의 이메일을 삭제했다고 말했습니다.",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2FWakpqMzdwdFljdW16bVl4Mm55S2dFQjAtMEdTcnNfOHNJZ0VRRVlXaTZfazRON3hGSGFzU01uTGNCZXVtXy1WVXdCd1B2TDhjLThGcEp6Vi04eFlIUDA1R29lVFVWRk5yY3pDUlpOOHR2dFR0RU84bjBPNjhua1FKU2tUeVAzeEctS1J5WllGbU9kbUc1MV80blpheWVzd0VNUnRVbWx3UjBZaXBvNVRSU0xCc2VyNDVnZW1R?oc=5",
+"url": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
+"pub": 1797020280.0,
+"time": "12/12 05:18",
+"run": "breaking",
+"added": 1797020555,
+"pv": "cd009b1f"
 }
 ],
 "seen": {
-"viewfedunanimouslyraisesratesbyaquarterpoint": 1796846505.2483535,
-"fedraisesinterestratesbyquarterpercentagepointprojectsatleasttwomorehikesnextyea": 1796846505.248354,
-"fedraisesratesby25basispoints": 1796846505.2483542,
-"fedhikesinterestratesby25basispointswithoutanydissents": 1796846505.2483547,
 "fedraisesratesprojectstwoadditionalhikesin2027": 1796851613.0524833,
 "fedraisesratesagaindefyingtrumpsdemandforacut": 1796856707.4520206,
-"fedhikesratesandsignalstwomorecomingin2027watchchairmanwarshlive": 1796847256.466334,
-"fedhikesratesagainandsignalsmoreincreasesarelikely": 1796847256.4663348,
 "내년두차례추가금리인상신호에뉴욕증시일제히하락": 1796847977.6003761,
 "속보미국연준기준금리400425로025p인상내년두차례추가인상시사": 1796847977.6003768,
-"fedhikesratesto4425andsignalstwomorenextyeardefyingtrumpsdemandforagiantcut": 1796847256.4663355,
 "뉴욕증시약세美연준내년에도두차례금리인상시사": 1796847977.600376,
 "속보워시금융여건판단할때증시에크게주목하지않아": 1796850182.209186,
 "fedvotesunanimouslytoraiserates": 1796849416.8442528,
@@ -3974,6 +3969,9 @@
 "本日のサプライズ決算速報12月11日": 1796979789.6011012,
 "港股走勢丨埋單跌197點兩萬二失而復得全周跌45點": 1796979788.5082529,
 "瑞銀李鎮國明年恒指目標26000點ipo集資額介乎3000至3500億174920261211即時財經新聞": 1796986329.8739293,
-"속보뉴욕증시기술주저가매수세에혼조출발나스닥03": 1797003079.0477657
+"속보뉴욕증시기술주저가매수세에혼조출발나스닥03": 1797003079.0477657,
+"usfedswallersayshereademailonratedemandsfromtrumpanddeletedit": 1797020560.1670048,
+"fedswallersayshereademailonratedemandsfromtrumpanddeletedit": 1797020560.1670096,
+"fedswallersayshereadtrumpsemaildeletedit": 1797020560.1670105
 }
 }
