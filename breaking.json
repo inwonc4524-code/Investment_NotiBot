@@ -1,53 +1,6 @@
 {
 "items": [
 {
-"key": "hibor一個月港元拆息升至356厘創1個月新高",
-"keys": [
-"hibor一個月港元拆息升至356厘創1個月新高",
-"港元拆息普遍向上1個月hibor創逾一年高111620261208即時財經新聞"
-],
-"count": 2,
-"theme": "🌏 해외 속보",
-"rk": "hk",
-"region": "🇭🇰 홍콩",
-"title": "港元拆息普遍向上 1個月HIBOR創逾一年高 (11:16) - 20261208 - 即時財經新聞",
-"show": "홍콩달러 제시 금리는 전반적으로 상승, 1개월 HIBOR가 1년 최고치(11:16) 이상 기록 - 20261208 - 실시간 금융뉴스",
-"source": "明報財經網",
-"src_url": "https://finance.mingpao.com",
-"sum": "",
-"link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPbjhfRmZ3R3k2WGFyb0tVYXhiU0xHajloakFXLTJMMVY3RTFuSC1NNkotVy1vRTdGQ3hnRWc4RDFXWjhOd1ZQdW5JYlVobnpZeHdWLTZHRTVtS05DSEFWRGVCajJWUWdJYmNxTktxY2JWNTZSd2RiVTNEVDN5cEVVQ1RDd1FBSE9WbXVJb0pDQkdtMGtyMklvOFpYbW9hSzh6QU9nMUp6amUtNG9leFVTdHdsV0dXUi1ueVNOX3hjOG9aQnlyTDJYLTBGSmJSZGRxakhXS2syVGh1ZmdiekFLVFpKUlA2eVBiWTQyX3dQSm1Tb3hMUU5DNEZXcUN6NHhILS1udHRpN2RCU215TWUyb2dPN3FyU0ZRU0kwYzMybkJzUlFnajRCUFJ5eHpuWkE?oc=5",
-"url": "https://finance.mingpao.com/fin/instantf/20261208/1796700047025/%E6%B8%AF%E5%85%83%E6%8B%86%E6%81%AF%E6%99%AE%E9%81%8D%E5%90%91%E4%B8%8A-1%E5%80%8B%E6%9C%88hibor%E5%89%B5%E9%80%BE%E4%B8%80%E5%B9%B4%E9%AB%98",
-"pub": 1796700108.0,
-"time": "12/08 12:21",
-"run": "breaking",
-"added": 1796700946,
-"pv": "cd009b1f"
-},
-{
-"key": "asianstocksmixedafterteslaspacexmergertalkscollapse",
-"keys": [
-"asianstocksmixedafterteslaspacexmergertalkscollapse",
-"teslastockregistersbiggestmonthlylossof10aselonmuskterminatesmergertalkswithspac",
-"teslastockplungedafterthespacexmergertalksendedhistorysayswhatusuallyfollowsadro"
-],
-"count": 3,
-"theme": "🚨 미국 속보",
-"rk": "us",
-"region": "🇺🇸 미국",
-"title": "Asian Stocks Mixed After Tesla-SpaceX Merger Talks Collapse",
-"show": "테슬라-스페이스X 합병 협상 결렬 후 아시아 주식이 혼조세를 보였습니다.",
-"source": "WSJ",
-"src_url": "https://www.wsj.com",
-"sum": "",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc1pnY21HRGxFVW84dVk1cDlQSEV3NWVsM2VQOHR1Rjh1SXdqaXN4MHVJUDVVN1ktcUtWOVEtTWVWS1BrajZ3TmttS0h5R3JMcXRBT1FFMm1Ycko3TjcwWWRXRnBDVTN3VlIxcDJsaUxveTJUX2M0Q0h3RzBvcVlMcGZ2LTdyVE1zbWN6TDBfX29KRTdpVzlHdlBkQTc0ZFZtVDdKWC1R?oc=5",
-"url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-after-tesla-spacex-merger-talks-collapse-d99d421d",
-"pub": 1796699700.0,
-"time": "12/08 12:15",
-"run": "breaking",
-"added": 1796703135,
-"pv": "cd009b1f"
-},
-{
 "key": "半日速報恆指升232點恆生科技指數升56點小米集團升逾4騰訊升逾3商米科技創新高",
 "keys": [
 "半日速報恆指升232點恆生科技指數升56點小米集團升逾4騰訊升逾3商米科技創新高"
@@ -3313,14 +3266,34 @@
 "time": "12/11 12:00",
 "run": "breaking",
 "added": 1796958682
+},
+{
+"key": "외국인자금10개월째이탈올해233조원빠져나갔다",
+"keys": [
+"외국인자금10개월째이탈올해233조원빠져나갔다",
+"외국인증권자금10개월연속순유출올해1760억달러빠져나가",
+"외국인11월韓주식채권20조빼갔다10개월째자금이탈"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "외국인 자금 10개월째 이탈…올해 233조원 빠져나갔다",
+"show": "외국인 자금 10개월째 이탈…올해 233조원 빠져나갔다",
+"source": "이데일리",
+"src_url": "https://www.edaily.co.kr",
+"sum": "지난달 외국인 투자자들이 국내 주식·채권시장에서 20조원가량을 빼갔다. 인공지능(AI) 투자 수익성 우려에 국내 반도체 산업의 이익 지속 가능성을 둘러싼 의구심까지 겹치면서다. 외국인 증권투자자금은 10개월 연속 순유출돼 올해 누적 순유출액이 233조원에 달했다. ...",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWnZSck03cG81blBjdWNENDZwRTNNSnhxZ0hiSGtWVHoxZWltX0VjRmQxWDdhd045VkJhazdlVVdIdTRxYU9zSUFNSm1zUVVjVmdMTDhkam5OTVZsU3ZjbkF1M3FRcTFJdmkyZmtCWE5yMW5oaG04a000dnp1UUNzUQ?oc=5",
+"url": "https://www.edaily.co.kr/News/Read?newsId=02574806645677536&mediaCodeNo=257",
+"pub": 1796958005.0,
+"time": "12/11 12:00",
+"run": "breaking",
+"added": 1796959403
 }
 ],
 "seen": {
 "nvidiachipsdivertedbychineseexecutiveussays": 1796799907.6828609,
 "3분기명목gdp작년대비29747년만에최고": 1796799188.0880594,
-"3분기실질gdp11성장명목gdp는반도체호황에47년만에최고": 1796786116.044156,
-"소비부진속반도체가끌었다명목gdp29747년만에최고종합": 1796786116.0441556,
-"명목gdp47년만에최고인데소비는감소반도체호황의그늘": 1796786116.0441558,
 "반도체등첨단산업특성화大내년40곳에1448억지원": 1796788275.32839,
 "반도체로봇항공방산인재양성첨단산업특성화대모집": 1796788275.3283904,
 "삼전닉스인재키운다교육부첨단산업특성화대학에1448억지원세상": 1796788275.3283913,
@@ -4030,16 +4003,21 @@
 "오늘증시ai자금난에고금리까지겹쳐코스피5100선밀려": 1796956493.3244066,
 "盤中速報豪勉6218股價殺至跌停跌停價302元成交284張": 1796956495.5936744,
 "盤中速報宜特3289股價殺至跌停跌停價999元成交566張": 1796956495.593675,
-"台股狂洩逾2000點18檔千金股跌停": 1796958684.1706474,
-"台股崩跌逾2000點股王股后19檔千金股跌停一片慘綠": 1796958684.170648,
-"股匯雙殺台股崩跌逾2000點新台幣貶破331元": 1796958684.1706483,
+"台股狂洩逾2000點18檔千金股跌停": 1796959405.6953673,
+"台股崩跌逾2000點股王股后19檔千金股跌停一片慘綠": 1796959405.6953676,
+"股匯雙殺台股崩跌逾2000點新台幣貶破331元": 1796959405.695368,
 "台股崩跌逾2000點近10檔千金股跌停ai熱門股一片慘綠": 1796957219.3114455,
 "국산1호반도체천장로봇기술빼돌려中진출까지노렸다로펌대표등7명기소": 1796957960.6831796,
-"삼성반도체이송기술유출대형로펌전대표변호사구속기소": 1796957960.6831937,
+"삼성반도체이송기술유출대형로펌전대표변호사구속기소": 1796959403.7105267,
 "개발비3900억원반도체이송기술유출혐의대륙아주전대표등3명재판행": 1796957960.6831942,
-"亞股全線向下台股跌逾5恒指見一年半低104020261211即時財經新聞": 1796958685.3320503,
-"외국인올해내내국내주식팔았다1천800억달러순유출": 1796958682.2064252,
-"외국인주식자금순유출111월1800억달러육박": 1796958682.2064261,
-"외인주식도채권도팔아치웠다11월152억달러순유출": 1796958682.2064269
+"亞股全線向下台股跌逾5恒指見一年半低104020261211即時財經新聞": 1796959406.9143987,
+"외국인올해내내국내주식팔았다1천800억달러순유출": 1796959403.7105136,
+"외국인주식자금순유출111월1800억달러육박": 1796959403.710514,
+"외인주식도채권도팔아치웠다11월152억달러순유출": 1796959403.7105145,
+"외국인자금10개월째이탈올해233조원빠져나갔다": 1796959403.7104821,
+"외국인증권자금10개월연속순유출올해1760억달러빠져나가": 1796959403.7104836,
+"외국인11월韓주식채권20조빼갔다10개월째자금이탈": 1796959403.7104838,
+"삼성전자첨단기술유출혐의로펌전대표변호사구속기소": 1796959403.7105265,
+"3900억반도체기술유출혐의대형로펌前대표변호사구속기소": 1796959403.7105265
 }
 }
