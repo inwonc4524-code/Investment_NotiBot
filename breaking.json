@@ -1,49 +1,6 @@
 {
 "items": [
 {
-"key": "속보뉴욕증시기술주강세에상승출발나스닥046",
-"keys": [
-"속보뉴욕증시기술주강세에상승출발나스닥046"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보]뉴욕증시, 기술주 강세에 상승 출발…나스닥, 0.46% ↑",
-"show": "[속보]뉴욕증시, 기술주 강세에 상승 출발…나스닥, 0.46% ↑",
-"source": "뉴시스",
-"src_url": "https://www.newsis.com",
-"sum": "[속보]뉴욕증시, 기술주 강세에 상승 출발…나스닥, 0.46% ↑",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3RzBFNmFCQlo5bVpKYmdqVjJxcWNxQXB6YVpXYnhNZGlENmlFc3Q0WHI0UkpGc05aTmJxaG5zMXc5MG9CWHc5blNoREo2WWQ4TWNNTThLM2ZFQVdkSmZSNdIBeEFVX3lxTE9UT1lxZjhlc3VxMjJZdGhrSEpDQ01JVnhoNWZpMHR4YzZ2d2hNeDg5OFpZX0F0Q0I5SHRKUVZ3aFp0YjBqSTFZbjZjY2JWaTNLVG5QeTJZTXFqVC1hR25wY2t6UVIyeERQT2xDYVZ2OW4xakxVa2xYSg?oc=5",
-"url": "https://www.newsis.com/view/NISX20261208_0003901047",
-"pub": 1796740547.0,
-"time": "12/08 23:35",
-"run": "breaking",
-"added": 1796740957
-},
-{
-"key": "米労働生産性改定値第3四半期は49上昇速報値から上方改定",
-"keys": [
-"米労働生産性改定値第3四半期は49上昇速報値から上方改定"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "jp",
-"region": "🇯🇵 일본",
-"title": "米労働生産性改定値、第3四半期は4.9％上昇 速報値から上方改定",
-"show": "미노동생산성 개정치, 3분기는 4.9% 상승 속보치에서 상향개정",
-"source": "Reuters",
-"src_url": "https://www.reuters.com",
-"sum": "",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMzBhVzFaMkFOYmNlUWNRdXQ1M1pHa05tZU4yRlVOZlRGaThSUW4ySV9VY1ZsV3RFaGZicklaR1gxSlBRamFDcTBTdFFQOUVDVWFWYUZJT0dYdF9udjZlb2l3dFlkYWxXb2xJR3hiRmdyM1dEY1llOG5zeXcydU1rVFJVb1VLdw?oc=5",
-"url": "https://www.reuters.com/jp/markets/japan/T26K7NH6LVPPNJ6QJQKLJH7CFI-2026-12-08/",
-"pub": 1796740357.0,
-"time": "12/08 23:32",
-"run": "breaking",
-"added": 1796740961,
-"pv": "cd009b1f"
-},
-{
 "key": "潘迪生被禁參與上市公司管理及買賣證券為期三年潘迪生表示失望232420261208即時財經新聞",
 "keys": [
 "潘迪生被禁參與上市公司管理及買賣證券為期三年潘迪生表示失望232420261208即時財經新聞"
@@ -3319,12 +3276,32 @@
 "run": "breaking",
 "added": 1796979070,
 "pv": "cd009b1f"
+},
+{
+"key": "속보뉴욕증시기술주저가매수세에혼조출발나스닥03",
+"keys": [
+"속보뉴욕증시기술주저가매수세에혼조출발나스닥03"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보]뉴욕증시, 기술주 저가매수세에 혼조 출발…나스닥 0.3%↑",
+"show": "[속보]뉴욕증시, 기술주 저가매수세에 혼조 출발…나스닥 0.3%↑",
+"source": "뉴시스",
+"src_url": "https://www.newsis.com",
+"sum": "2026.12.11 (금) 서울 4.2℃ 국제 등록 2026.12.11 23:34:58수정 2026.12.11 23:38:25 Copyright © NEWSIS.COM, 무단 전재 및 재배포 금지 많이 본 사진 가족계획2로 돌아온 배두나 귀여운 이수현 한국 찾은 어벤져스 둠스데이 주역들 세월을 거스르는 송혜교 힐링 미모 설현 정서주-조덕배, 50년차 가요계 선후배의 만남 뉴시스Pic 쌍둥이 판다",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QTzJ0X2VOcGJodzlZQXpUTUp5dU03TmVQcUxXTkN4LW5mVHE5UHh0TmJJVG5GeVVmUmtLOWZqOVBSNFk0azN1cFhfV1RtS0tsYXBnV1RFbWtkeXpfU0VkUdIBeEFVX3lxTE15X19vRVBrVmhub0RZSk5PYktWejJiQ3Zwc3BwMGtYc2pRSk14MlpxMEFfSEFDQ1hlVmpaX0k1OWEtUlRPbzV4UFdWcXZ5MF8tMXF3Z3lWVk9mZnM3WmE5R0QyVTIxUkFwc0dRMW5ObjJVZlM1MTN6MA?oc=5",
+"url": "https://www.newsis.com/view/NISX20261211_0003906183",
+"pub": 1796999698.0,
+"time": "12/11 23:34",
+"run": "breaking",
+"added": 1797000168
 }
 ],
 "seen": {
 "fedmeetingtodaytechstocksunderpressureagainaheadofinterestratedecisionliveupdate": 1796827591.000661,
 "fedratedecisionliveupdatesinterestratesand2027outlookinfocus": 1796827591.0006602,
-"ustechstocksunderpressureagainaheadoflikelyinterestratehikefromthefed": 1796826113.0736322,
 "whattoexpectfromthefedsratedecision": 1796827591.0006607,
 "fedtodeliverfinal2026interestratedecisionat2pmestnysecontentupdate": 1796827591.0006616,
 "속보뉴욕증시연준금리결정앞두고일제하락출발나스닥04": 1796829781.63603,
@@ -4080,6 +4057,7 @@
 "本日のストップ高ストップ安前場s高5銘柄s安3銘柄12月11日": 1796979789.6011004,
 "本日のサプライズ決算速報12月11日": 1796979789.6011012,
 "港股走勢丨埋單跌197點兩萬二失而復得全周跌45點": 1796979788.5082529,
-"瑞銀李鎮國明年恒指目標26000點ipo集資額介乎3000至3500億174920261211即時財經新聞": 1796986329.8739293
+"瑞銀李鎮國明年恒指目標26000點ipo集資額介乎3000至3500億174920261211即時財經新聞": 1796986329.8739293,
+"속보뉴욕증시기술주저가매수세에혼조출발나스닥03": 1797000168.1049
 }
 }
