@@ -441,6 +441,15 @@ _HANT_ONLY = set("貝稱這們對個來時說會從還與為於當將經過開�
 _HANS_ONLY = set("贝称这们对个来时说会从还与为于当将经过开关门长东车书无业务产发线电气学国际价体点应实现团队员场议导机构销户厂记让设变认权进联准鹰涨购债银资币则辉达报陆湾调区传统态势续扩盘险据兰费腾讯拟华尔汉询兑亿万总营较头创划层药医疗环齐并围归飙录赢亏买卖节财税标")
 _TW_MARK = re.compile(r"台股|台積電|臺股|上市櫃|櫃買|新台幣|台幣|台灣|臺灣|加權指數|鉅亨|MoneyDJ|工商時報|經濟日報|自由時報|[(（][1-9]\d{3}(?:-TW)?[)）]")   # (2483) 같은 대만 종목 번호
 _NOT_NTD = re.compile(r"港股|港元|港幣|港紙|恒指|恒生|人民幣|美元|日圓|日元|歐元")
+# '新台幣'·'台幣'이 제목에 직접 나오면 '美元'이 같이 있어도 元은 대만달러 (환율 기사: '新台幣…暫收33.05元' 이 '33.05위안'으로 나오던 것 — 2026-12-12 점검)
+_NTD_SURE = re.compile(r"新台幣|台幣")
+_NOT_NTD_SURE = re.compile(r"港股|港元|港幣|港紙|恒指|恒生|人民幣|日圓|日元|歐元")
+
+
+def _is_ntd(text):
+    if _NTD_SURE.search(text) and not _NOT_NTD_SURE.search(text):
+        return True
+    return bool(_TW_MARK.search(text) and not _NOT_NTD.search(text))
 
 
 def _lang(text):
@@ -467,7 +476,7 @@ def _pre_fix(text):
             else:
                 text = text.replace(a, b)
     # 대만 기사의 '元'은 위안화가 아니라 대만달러 (예: 台積電收2350元 → 'TSMC 2,350위안'으로 잘못 번역되던 것)
-    if lang == "hant" and _TW_MARK.search(text) and not _NOT_NTD.search(text):
+    if lang == "hant" and _is_ntd(text):
         text = re.sub(r"(\d[\d,.]*\s*(?:萬|億)?)元", r"\1新台幣", text)
     # 홍콩 말 '插'(곤두박질) + 숫자: '京東插8%'·'急插2%' 가 '8% 추가'·'2% 급등'으로 거꾸로 번역되던 것 (2026-11-21 3차 점검)
     if lang == "hant":
@@ -486,7 +495,11 @@ def polish(ko):
     if not ko:
         return ko
     for en, k in sorted((GLOSSARY.get("names") or {}).items(), key=lambda x: -len(x[0])):
-        ko = re.sub(r"(?<![A-Za-z])" + re.escape(en) + r"(?![A-Za-z])", k, ko)
+        # 'Cboe'→'시카고옵션거래소(Cboe)' 처럼 바꾼 말 안에 원래 이름이 괄호로 남는 경우, 다시 다듬을 때
+        # 괄호 속 이름을 또 바꾸지 않게 함 (예전: '시카고옵션거래소(시카고옵션거래소(Cboe))' — 2026-12-12 점검)
+        pre = r"(?<![A-Za-z(])" if ("(" + en + ")") in k else r"(?<![A-Za-z])"
+        ko = re.sub(pre + re.escape(en) + r"(?![A-Za-z])", k, ko)
+    ko = re.sub(r"([가-힣]{2,})\(\1\(([^()]*)\)\)", r"\1(\2)", ko)   # 이미 겹친 것 풀기
     for a, b in sorted((GLOSSARY.get("post") or {}).items(), key=lambda x: -len(x[0])):
         ko = ko.replace(a, b)
     for pat, rep in GLOSSARY.get("regex_post") or []:
@@ -574,6 +587,18 @@ def save_translate_log():
         json.dump(out[-600:], f, ensure_ascii=False, indent=0)
 
 
+def _limit_fix(src, ko):
+    """원문이 跌停(하한가)뿐인데 번역이 '상한가'로 나오면 바로잡기 (반대도) — 2026-12-12 점검:
+    '台股狂洩逾2000點！18檔千金股跌停' 이 '…상한가인 18개 종목'으로 거꾸로 번역됨"""
+    down = re.search(r"跌停|limit-down", src)
+    up = re.search(r"漲停|涨停|limit-up", src)
+    if down and not up:
+        ko = ko.replace("상한가", "하한가")
+    elif up and not down:
+        ko = ko.replace("하한가", "상한가")
+    return ko
+
+
 def translate_ko(text, tries=3):
     if not TRANSLATE_EN or not text or re.search(r"[가-힣]", text):
         return text
@@ -600,7 +625,7 @@ def translate_ko(text, tries=3):
                 first = j[0] if isinstance(j, list) and j else j
                 out = (first[0] if isinstance(first, list) else first if isinstance(first, str) else "").strip()
             if out:
-                result = polish(out)
+                result = _limit_fix(text, polish(out))
                 log_translation(text, result)
                 api_ok = True
                 break
@@ -635,7 +660,7 @@ def refresh_translations(items, redo_limit=60):
                     continue
                 if lang in ("hans", "ja"):
                     v = v.replace("우리나라", "중국" if lang == "hans" else "일본")
-                if lang == "hant" and _TW_MARK.search(n["title"]) and not _NOT_NTD.search(n["title"]):
+                if lang == "hant" and _is_ntd(n["title"]):
                     v = re.sub(r"(\d[\d,.]*(?:[천백십]?[억만])?) ?위안", r"\1대만달러", v)   # '4억 2천만 위안' 도
                 n[f] = v
             # 번역 '전' 규칙(pre)이 바뀌었고 그 규칙이 이 제목에 걸리면 제목을 새로 번역 (한 번에 60개까지)
