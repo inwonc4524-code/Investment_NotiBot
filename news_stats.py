@@ -151,7 +151,7 @@ NOT_NEWS = re.compile(r"\[부음\]|\[부고\]|본인상\]|모친상|부친상|�
                       r"株価\s*[・･]\s*株式情報|基準価格\s*[・･]\s*投資信託情報|"
                       # 2026-12-12 1차: 야후 재팬 ETF 시세·목록 페이지('…【698A】：株価時系列・信用残時系列'·'：ニュース・最新情報'),
                       # 가상자산 예측시장·시세 계산기·추천코드 페이지('SOL price on Dec 11 … Crypto Prediction Market'·'Live Odds'·'Live Exchange Rate'·'Referral Code')
-                      r"【\w{4}】\s*[：:]\s*(?:株価時系列|ニュース・最新情報|時系列)|"
+                      r"【[0-9A-Z]{4}】\s*[：:]|"   # 종목 번호 뒤 '：' 꼴은 모두 시세 페이지 (：板気配·：株価チャート 등 — 1차 검증에서 더 찾음)
                       r"crypto prediction market|\blive odds\b|live exchange rate|\breferral code\b", re.I)
 # 기사가 아닌 회사 기술 블로그·점수 모음 사이트
 STAT_SRC_SKIP = {"amazon web services (aws)", "theshortcut.com", "weverse"}   # weverse = 팬 커뮤니티 글 (2026-12-12)
