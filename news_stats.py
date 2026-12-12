@@ -130,7 +130,12 @@ STAT_FALSE = ["보조배터리", "아파트 화재", "아파트서 화재", "제
               "自動車道", "자동차전용도로", "자동차 전용도로",
               # 2026-11-21 3차 표본 점검: 지명·사람 이름 Banks, 농구장 이름 (은행·가상자산 아님)
               "Outer Banks", "Banks County", "Beyond the Banks", "Caleb Banks",
-              "Crypto.com Arena", "Crypto Arena"]
+              "Crypto.com Arena", "Crypto Arena",
+              # 2026-12-12 1차 표본 점검: 날씨 피해 집계('671 power transformers affected'), 상품·게임 캐릭터 'メモリー',
+              # 자동차 폭탄·운전학원, 화장품 원료(水素化ラノリン)·건강(分子状水素), 사람·회사 이름 Banks
+              "power transformers affected", "power transformers hit", "transformers affected",
+              "USBメモリー", "メモリーとモチーフ", "自動車爆弾", "自動車学校", "水素化ラノリン", "分子状水素",
+              "Aaron Banks", "Chad Banks", "Reekado Banks", "Banks & Beals"]
 # 쇼핑 할인 글 (예: 'Switch 2 is on sale for $469 ($30 off)', '$209 ... is now $159 at Amazon') — 산업 뉴스 아님
 SHOP = re.compile(r"\$\d[\d,.]*\s*(?:off\b|discount)|\bon sale for \$|\bis now \$\d|\$\d[\d,.]* at amazon\b|"
                   r"\b\d+% off\b|\bblack friday deals?\b|\bcyber monday deals?\b|"
@@ -143,9 +148,13 @@ SHOP = re.compile(r"\$\d[\d,.]*\s*(?:off\b|discount)|\bon sale for \$|\bis now \
 NOT_NEWS = re.compile(r"\[부음\]|\[부고\]|본인상\]|모친상|부친상|별세\]|"
                       r"正面衝突|衝突事故|追突事故|踏切で|立ち往生|意識不明|死亡事故|ひき逃げ|交通事故|"
                       # 야후 재팬 종목·펀드 시세 안내 페이지 (기사 아님 — 2026-11-21 3차: 일본 반도체 93건 중 14건, 부동산에도 많음)
-                      r"株価\s*[・･]\s*株式情報|基準価格\s*[・･]\s*投資信託情報", re.I)
+                      r"株価\s*[・･]\s*株式情報|基準価格\s*[・･]\s*投資信託情報|"
+                      # 2026-12-12 1차: 야후 재팬 ETF 시세·목록 페이지('…【698A】：株価時系列・信用残時系列'·'：ニュース・最新情報'),
+                      # 가상자산 예측시장·시세 계산기·추천코드 페이지('SOL price on Dec 11 … Crypto Prediction Market'·'Live Odds'·'Live Exchange Rate'·'Referral Code')
+                      r"【\w{4}】\s*[：:]\s*(?:株価時系列|ニュース・最新情報|時系列)|"
+                      r"crypto prediction market|\blive odds\b|live exchange rate|\breferral code\b", re.I)
 # 기사가 아닌 회사 기술 블로그·점수 모음 사이트
-STAT_SRC_SKIP = {"amazon web services (aws)", "theshortcut.com"}
+STAT_SRC_SKIP = {"amazon web services (aws)", "theshortcut.com", "weverse"}   # weverse = 팬 커뮤니티 글 (2026-12-12)
 KEEP_DAYS = 735            # 날짜별 숫자를 며칠치 보관할지 (1년 통계 + 그 전 1년과 비교)
 NOTIFY_HOUR = 7            # 한국 시간 이 시각 이후 첫 수집 때 '어제 통계' 알림
 SATURATED = 95             # 검색 한 번에 이만큼 넘게 나오면 검색어를 나눠서 더 찾음 (구글 뉴스는 한 번에 최대 100개)
