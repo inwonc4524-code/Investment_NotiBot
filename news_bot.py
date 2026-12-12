@@ -672,7 +672,9 @@ def refresh_translations(items, redo_limit=60):
                     redo += 1
             n["pv"] = pre_ver
             if n.get("show") and n["show"] != n.get("title"):
-                n["show"] = polish(n["show"])
+                n["show"] = _limit_fix(n["title"], polish(n["show"]))   # 저장된 제목도 상한가·하한가 거꾸로 된 것 바로잡기
+                if "科指" in n["title"]:               # 홍콩 科指(항셍테크지수)가 'KCI'로 번역돼 저장된 것 (2026-12-12)
+                    n["show"] = n["show"].replace("KCI", "항셍테크지수")
             if n.get("sum") and is_korean(n["sum"]):
                 n["sum"] = polish(n["sum"])
 
