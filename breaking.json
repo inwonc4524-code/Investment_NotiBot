@@ -1,28 +1,6 @@
 {
 "items": [
 {
-"key": "속보원달러환율65원오른13277원",
-"keys": [
-"속보원달러환율65원오른13277원",
-"외환원달러환율65원오른13277원1530기준가"
-],
-"count": 2,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보] 원·달러 환율, 6.5원 오른 1327.7원",
-"show": "[속보] 원·달러 환율, 6.5원 오른 1327.7원",
-"source": "Chosunbiz",
-"src_url": "https://biz.chosun.com",
-"sum": "입력 2026.12.11. 15:35 조선비즈 구글 검색 먼저 보기 <YONHAP PHOTO-3508> 10월 외환보유액, 외화자산 운용 수익 등 영향으로 두 달만에 반등 (서울=연합뉴스) 류효림 기자 = 4일 서울 중구 하나은행 위변조대응센터에서 직원이 달러를 정리하고 있다. 지난달 외화자산 운용 수익 등의 영향으로 우리나라 외환보유액이 두 달 만에 늘어났다. 이날 한국은행에 따르면 10월 말 기준 우리나라 외환보유액은 4천431억6천만달러로, 9월 말보다",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORjZINEpia3JXOHBSc2I5MEREV054QW5oc3EwODNSN3NSWmpfSUEzLWQ1VlN6N3oxdzBDNGZrVlUtVGFwTmdVLVR4Q1JNU1hVNWJpYmI2VXg4RjJnRzZ0djk0bzBOTTh1UHFZVGxKSnp2c3RLX21JRU9jNkVydG5NdzFUaUZpd9IBmgFBVV95cUxOS0NMS0dzNkE0ZzQycExnSW9xWFhSYVFiQUVOaTFocEp5TUt4SGt4cDcxV3dyQURTeDgzYkwyejY5WFlfUU1hVTRodlNxOWlJc2VEc2FJUXk2QkJQRm9GRWNJZXRQX2w5cWVkclRXaU9RV1lKb042eVJBQUpxVXZyS01CUWJ1RVVyZEJjY0NxUng3TlFOQWNZekFB?oc=5",
-"url": "https://biz.chosun.com/policy/policy_sub/2026/12/11/ESMWL5JBPVANRB3NAH5UP6RN64/",
-"pub": 1796970900.0,
-"time": "12/11 15:35",
-"run": "breaking",
-"added": 1796971769
-},
-{
 "key": "한국은행대한상공회의소ai시대지속가능한성장을위한과제세미나",
 "keys": [
 "한국은행대한상공회의소ai시대지속가능한성장을위한과제세미나",
@@ -710,6 +688,50 @@
 "run": "breaking",
 "added": 1797228543,
 "pv": "2e3030f5"
+},
+{
+"key": "코스피6692p132오른513124장종료",
+"keys": [
+"코스피6692p132오른513124장종료",
+"코스피132상승한513124마감",
+"코스피132오른513124코스닥은73417"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[코스피] 66.92p(1.32%) 오른 5,131.24(장종료)",
+"show": "[코스피] 66.92p(1.32%) 오른 5,131.24(장종료)",
+"source": "SBS Biz",
+"src_url": "https://biz.sbs.co.kr",
+"sum": "[연합뉴스 자료사진][코스피] 66.92p(1.32%) 오른 5,131.24(장종료) …",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LdXhTTk5qUFJuaDAtREM0N2FlcENZZ1pxb2IyTVk1VkpiektDVHA4U2JIY3FGbl9DczY5RGt1WlpLTmpmWG9lREtVc205NEZ0RUpJ0gFYQVVfeXFMTVFESklzZ3hPZzV6U3hzTklwbUQ0MFNoeURmeVVvWnY3NGVNWjd5ZkZiLVRYSnJHLWk4cW1GWlJYZFQza2twdkJxcnRJaWFOSnFIRmV1NGxJcg?oc=5",
+"url": "https://biz.sbs.co.kr/article/20000352650",
+"pub": 1797230040.0,
+"time": "12/14 15:34",
+"run": "breaking",
+"added": 1797230697
+},
+{
+"key": "속보원달러환율54원내린13223원",
+"keys": [
+"속보원달러환율54원내린13223원"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] 원·달러 환율, 5.4원 내린 1322.3원",
+"show": "[속보] 원·달러 환율, 5.4원 내린 1322.3원",
+"source": "Chosunbiz",
+"src_url": "https://biz.chosun.com",
+"sum": "입력 2026.12.14. 15:39업데이트 2026.12.14. 15:40 조선비즈 구글 검색 먼저 보기 서울 중구 하나은행 위변조대응센터에서 직원이 달러를 정리하고 있다. /연합뉴스 미 달러화 대비 원화 환율(원·달러 환율)은 14일 오후 3시 30분 1322.3원으로 주간 거래를 마쳤다. 직전 거래일 주간 종가보다 5.4원(0.4%) 내린 것이다. 이학준 기자 편집국 정치경제부 기자 이학준 기자 편집국 정치경제부 기자 이학준 기자 편집국 정치경제부 기자 오늘의 핫뉴스 \"美, 어떻게 이럴 수 있어\" 사우디 원전 노리던 韓 날벼락 한미 관계 이상 기류 때문?",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkJFUzVHWHJMd2hmN3lWRUNpNUxqZFU4bGlkbEh1MTVZeHU4Zml5dnNKd1RtejM5QUNtTmE2bUNnVE1URFJIZ0pPTE5Oc2FId3VwNWwwRGtLZnF2TEFzUUQweDZqYTYtX282aDlNcTNQb2VfNTZPX2gwT1pCR0duYTZZQWkzQdIBmgFBVV95cUxQZ0dFeG04V2t3eFBLUEVycVBIYXJlS2JDSWktTlBpbUNvejF5YUc4N3VXWmxIWFZQS0lBYjNzSEFPWFJyNlAtTFh5dE1VVmdYakx2alIyQnppOS1zSDFORk9zd19OVGsxVlBXaEtuTG0ycXF5YU5ZTDhFNk81cGtVWnB4dnhSMDUxNzk1LVpPT3VyY1doLUt6ZE9B?oc=5",
+"url": "https://biz.chosun.com/policy/policy_sub/2026/12/14/4MG434IIWNBBBI6Z7GVAQP3DBU/",
+"pub": 1797230340.0,
+"time": "12/14 15:39",
+"run": "breaking",
+"added": 1797230698
 }
 ],
 "seen": {
@@ -822,8 +844,15 @@
 "護盤台積電慘賠104億台銀緊急發聲澄清": 1797226351.2513075,
 "台銀護盤台積電慘賠104億元真相曝光竟是一場看錯帳烏龍": 1797226351.2513077,
 "金融護盤台積電虧104億元台銀澄清與事實不符": 1797224911.0978003,
-"수은피지컬ai반도체기업딥엑스에200억직접투자": 1797228535.7908268,
-"한국수출입은행피지컬ai반도체기업딥엑스200억원직접투자": 1797228535.790827,
-"速報中消費税減税関連法参議院本会議で可決・成立": 1797228543.1274626
+"수은피지컬ai반도체기업딥엑스에200억직접투자": 1797229257.2757266,
+"한국수출입은행피지컬ai반도체기업딥엑스200억원직접투자": 1797229257.275727,
+"速報中消費税減税関連法参議院本会議で可決・成立": 1797229261.8766747,
+"지난달ict수출역대최대반도체가전체수출절반넘어": 1797230697.4217107,
+"韓수출절반이반도체ict역대급호황에도중소중견기업역성장": 1797230697.4217112,
+"반도체사상처음韓전체수출의절반넘어11월ict수출역대최대": 1797230697.421712,
+"코스피6692p132오른513124장종료": 1797230697.4216793,
+"코스피132상승한513124마감": 1797230697.4216807,
+"코스피132오른513124코스닥은73417": 1797230697.421681,
+"속보원달러환율54원내린13223원": 1797230698.012691
 }
 }
