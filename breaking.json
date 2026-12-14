@@ -734,6 +734,76 @@
 "time": "12/14 09:36",
 "run": "breaking",
 "added": 1797209515
+},
+{
+"key": "台股早盤漲逾800點台積電漲65元",
+"keys": [
+"台股早盤漲逾800點台積電漲65元",
+"台積領軍強彈35元台股開盤大漲逾500點重返37k"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "tw",
+"region": "🇹🇼 대만",
+"title": "台股早盤漲逾800點　台積電漲65元",
+"show": "대만 주식은 초기 거래에서 800 포인트 이상 상승했으며 TSMC는 NT $ 65 상승했습니다.",
+"source": "經濟日報",
+"src_url": "https://money.udn.com",
+"sum": "14일 중앙통신사 장밍옌 타이베이 기자. 미국 증시는 반등했고, 일본과 한국 주식은 강하게 상승했습니다. 대만 주식은 오늘 오전 거래에서 800포인트 이상 상승해 37,600포인트를 넘어 상승세로 출발했습니다. TSMC는 NT$65 상승하여 NT$2,075를 기록했습니다. 기타 비중주를 살펴보면 미디어텍과 Yageo가 2% 이상 상승했고 Delta Electronics와 UMC는 3% 상승했습니다. 지수주로는 Xinxing과 Jingshuo가 3% 이상 상승했습니다. ※ '재게시' 또는 '공유'를 통해 기사 링크를 다시 게시하실 수 있습니다. 허가 없이 기사 내용을 복사하거나 다시 게시하지 마십시오.",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Gbzc3ekVqaGdINzQtQnRzSDJidW5lcHNuVTJDOEZZYXNOM2h1dEJlVGVwek5FMkVPMklhb0E2OUI5THRKTllMQ0FwMjhkR2F0VVpzT2l6N2Rpd9IBX0FVX3lxTFBoTEQxWV9adV91SFFOeVNkRGhaS1VIVk1ndzhidHM4a0tmd2dieVhVZE1FRk15b3kzQzg5UFRscDVoY3BWOXVjcVhlYjBBSHdvVU96eHpjSGRnTDE4bFh3?oc=5",
+"url": "https://money.udn.com/money/story/5607/9938317",
+"pub": 1797211316.0,
+"time": "12/14 10:21",
+"run": "breaking",
+"added": 1797213290,
+"pv": "2e3030f5"
+},
+{
+"key": "恒指走勢丨港股高開160點阿里升逾2",
+"keys": [
+"恒指走勢丨港股高開160點阿里升逾2",
+"港股恒指高開160點minimax再升逾2阿里漲逾2",
+"內地再提降準降息恒指高開160點吉利升逾3佑駕創新折讓近18配股港股開市",
+"港股隨外圍反彈高開160點阿里巴巴高開249"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "hk",
+"region": "🇭🇰 홍콩",
+"title": "恒指走勢丨港股高開160點 阿里升逾2%",
+"show": "항셍 지수 동향 | 홍콩 주식은 개장시 160 포인트 상승, 알리바바는 2% 이상 상승",
+"source": "信報網站",
+"src_url": "https://www2.hkej.com",
+"sum": "지난 금요일 미국 증시는 나스닥이 1% 이상 상승했고, 중국 기업 미국 상장주 실적을 반영하는 골든드래곤지수가 2.89% 상승하는 등 개별적인 상승세를 보였다. 홍콩 증시는 전날 197포인트 하락한 데 이어 오늘 160포인트 상승세로 출발했습니다. 항셍지수는 160포인트, 0.7% 상승한 22,388포인트로 출발했다. S주 지수는 60포인트(0.8%) 상승한 7,593포인트로 출발했습니다. 항셍테크지수는 49포인트(1.4%) 오른 3,609포인트로 출발했다. 기술주와 인터넷주가 상승했습니다. 알리바바(09988)는 2.5% 오른 86.5위안으로 개장했다. 텐센트 (00700)는 2% 오른 354위안으로 개장했습니다. 지난 금요일 6% 이상 상승한 메이투안(03690)이 1일 개장했다.",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zTFhPaDg0R1NRRUV5LXF6OTBwNlFFVE9aOVVuLWc2MWt5cVBuUzRQd09ETi01eHRFRllTeTBKbnJyWmJRdU13QVRJZ1RJYmVmLVNZS2NFOVRDZEpfTHJiX0ZHT3dZekZFYWhTbFM3UQ?oc=5",
+"url": "https://www2.hkej.com/instantnews/stockConnect/article/4591268",
+"pub": 1797212180.0,
+"time": "12/14 10:36",
+"run": "breaking",
+"added": 1797213296,
+"pv": "2e3030f5"
+},
+{
+"key": "恒指高開160點科指升138升穿10天20天線092620261214即時財經新聞",
+"keys": [
+"恒指高開160點科指升138升穿10天20天線092620261214即時財經新聞"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "hk",
+"region": "🇭🇰 홍콩",
+"title": "恒指高開160點 科指升1.38% 升穿10天、20天線 (09:26) - 20261214 - 即時財經新聞",
+"show": "항셍지수는 개장시 160포인트 상승, 항셍테크지수는 1.38% 상승하며 10일, 20일 이동평균선을 넘었습니다(09:26) - 20261214 - 실시간 금융뉴스",
+"source": "明報財經網",
+"src_url": "https://finance.mingpao.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPQ25rZk05elpaMGI2aDBndjhJUHkzcWVjb1J4c1hSUXpRbXcwSU5zWjE5c1Q4YjBWMFBqU3pOOGhZLVowRkJNRG1aemJScV8tbzg4OThqazc3LTZaU2h0VGdaQkdncmRid2EtdjkwemktcW1NRzNCLUZ5UmtoMHBFR2dXdUVYNGtSQ1dwd1Z5Q0NCbE5KbzFLeW9JOHdXMTlEU2stbUNyWEFjYTl1UFplQXVCc3lMc0U3aGY2allxZkVFQUM3M2NoOHJaYXViY202RXhLb1pnTFFzblVYRnpBVW1UMmhqOEVnczBFLTY1c1EwNk9uVTFUU3BkLVpmeGh5VTRSQzdtd1U1SVJVb0xrYUpJX1NvRk5VZGdCYnBMNE0?oc=5",
+"url": "https://finance.mingpao.com/fin/instantf/20261214/1797212012545/%E6%81%92%E6%8C%87%E9%AB%98%E9%96%8B160%E9%BB%9E-%E7%A7%91%E6%8C%87%E5%8D%871-38-%E5%8D%87%E7%A9%BF10%E5%A4%A9-20%E5%A4%A9%E7%B7%9A",
+"pub": 1797212169.0,
+"time": "12/14 10:36",
+"run": "breaking",
+"added": 1797213299,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -745,7 +815,7 @@
 "美증시야간거래첫주53조원반도체etf에집중": 1797042366.302888,
 "속보미국증시야간거래첫주거래대금53조": 1797051140.8042932,
 "製造業景況感期連続改善非製造業も改善月日銀短観": 1797209518.1302333,
-"日銀短観大企業製造業は7期連続の改善": 1797209518.1302335,
+"日銀短観大企業製造業は7期連続の改善": 1797213301.3160162,
 "月日銀短観大企業製造業はプラス": 1797209518.1302338,
 "大企業製造業の景況感7四半期連続改善日銀12月短観": 1797209518.130234,
 "速報日銀短観で大企業非製造業の景況感は期ぶりに改善した": 1797209518.130235,
@@ -794,6 +864,15 @@
 "코스피1대반등해5100선회복": 1797210234.62096,
 "저가매수세에코스피1상승출발해5100선": 1797210234.6209605,
 "삼성전자반도체스마트글래스사내반입전면제한": 1797210234.6209748,
-"속보코스피9884p195오른516316출발코스닥은72230": 1797210234.6209867
+"속보코스피9884p195오른516316출발코스닥은72230": 1797210234.6209867,
+"台股早盤漲逾800點台積電漲65元": 1797213290.3283265,
+"台積領軍強彈35元台股開盤大漲逾500點重返37k": 1797213290.3283281,
+"恒指走勢丨港股高開160點阿里升逾2": 1797213296.0969698,
+"港股恒指高開160點minimax再升逾2阿里漲逾2": 1797213296.0969708,
+"內地再提降準降息恒指高開160點吉利升逾3佑駕創新折讓近18配股港股開市": 1797213296.096971,
+"港股隨外圍反彈高開160點阿里巴巴高開249": 1797213296.0969713,
+"恒指高開160點科指升138升穿10天20天線092620261214即時財經新聞": 1797213299.6593692,
+"製造業景況感期連続改善けん引非製造業も月日銀短観": 1797213301.316015,
+"日銀短観大企業・製造業diが35年半ぶり高水準7期連続で改善": 1797213301.316016
 }
 }
