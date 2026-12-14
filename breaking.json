@@ -1,98 +1,6 @@
 {
 "items": [
 {
-"key": "ai股全面潰敗台積電綠油油台股開盤狂瀉逾1700點失守38k",
-"keys": [
-"ai股全面潰敗台積電綠油油台股開盤狂瀉逾1700點失守38k",
-"美股遭血洗台股也慘開盤大崩逾1500點失守38k台積電跌逾4報2010元",
-"台股大逃殺台積電領逾1200家大跳水指數跌逾1700點",
-"台股慘崩逾1500點台積電重摔100元ai族群血洗財經"
-],
-"count": 5,
-"theme": "🌏 해외 속보",
-"rk": "tw",
-"region": "🇹🇼 대만",
-"title": "AI股全面潰敗！台積電綠油油 台股開盤狂瀉逾1,700點 失守38K",
-"show": "AI 주식이 완전히 붕괴되었습니다! TSMC는 녹색입니다. 대만 주식은 개장에서 1,700포인트 이상 급락해 38,000포인트를 잃었습니다.",
-"source": "工商時報",
-"src_url": "https://www.ctee.com.tw",
-"sum": "AI 관련 주식에서 주식시장 전체로 매도 압력이 확산되면서 미국 4대 주요 주가지수가 모두 10일 마감했다. 대만 증시는 오늘(11일) 개장에서 큰 폭으로 하락해 1,700포인트 이상 하락하며 38,000선 선 아래로 떨어졌습니다. TSMC는 NT$95 하락했고 미디어텍, Hon Hai, Delta Electronics와 같은 전자 전력 주식은 동시에 약화되었으며 AI 관련 공급망 및 그룹은 포괄적이었습니다...",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lVU16dlFzN1Etb1RyMk9XZW9MWGxUTi1vRzBHRWEySTNIR0s0bEIzYVp1WXhDd0VZYzFGUEhrVHJzQXJ6dzJqdjIzbWd4U2JjeXQxcGU5V3FtMEZoekNV?oc=5",
-"url": "https://www.ctee.com.tw/news/20261211700578-430201",
-"pub": 1796951700.0,
-"time": "12/11 10:15",
-"run": "breaking",
-"added": 1796952118,
-"pv": "2e3030f5"
-},
-{
-"key": "속보공소청삼성반도체기술유출김대희대륙아주전대표구속기소",
-"keys": [
-"속보공소청삼성반도체기술유출김대희대륙아주전대표구속기소"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보]공소청, ‘삼성 반도체 기술유출’ 김대희 대륙아주 전 대표 구속기소",
-"show": "[속보]공소청, ‘삼성 반도체 기술유출’ 김대희 대륙아주 전 대표 구속기소",
-"source": "이데일리",
-"src_url": "https://www.edaily.co.kr",
-"sum": "삼성전자(005930)와 자회사 세메스의 반도체 핵심기술을 유출한 혐의를 받는 김대희 법무법인 대륙아주 전 대표변호사가 구속 상태로 재판에 넘겨졌다. 삼성전자 직원들이 자회사 세메스의 반도체 기술을 빼돌리는 데 가담한 혐의를 받는 대형 로펌 A 변호사가 구속 전 피...",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1Z2TENhZHdMUmR6eWlWWWVnc2RNOHRfSkJfS2w0QWV0UV9kTExsODVTWWNaS0tTdVFnYm4zZzJleHpUM0x6LTMyOVJCZ2RQZDI4QlFfM2lBb01VbGhQbjhQNDJ3MTBERXl3YlVIdXhaUTF3dVhHcDhGVjdIc2s2SA?oc=5",
-"url": "https://www.edaily.co.kr/News/Read?newsId=02299286645677536&mediaCodeNo=257",
-"pub": 1796951946.0,
-"time": "12/11 10:19",
-"run": "breaking",
-"added": 1796952146
-},
-{
-"key": "港股恒指低開380點百度聯想開市挫逾4minimax回落逾3ai硬件股受壓",
-"keys": [
-"港股恒指低開380點百度聯想開市挫逾4minimax回落逾3ai硬件股受壓",
-"恒指走勢丨港股裂口低開380點百度跌逾4",
-"恒指低開380點百度聯想挫逾4華虹中芯跌逾3港股開市"
-],
-"count": 3,
-"theme": "🌏 해외 속보",
-"rk": "hk",
-"region": "🇭🇰 홍콩",
-"title": "《港股》恒指低開380點 百度、聯想開市挫逾4% MINIMAX回落逾3% AI硬件股受壓",
-"show": "'홍콩주식' 항셍지수는 380포인트 하락 마감, 바이두와 레노버는 개장시 4% 이상 하락, 미니맥스는 3% 이상 하락, AI 하드웨어 주가 압박",
-"source": "AAstocks",
-"src_url": "https://www.aastocks.com",
-"sum": "영국의 새로운 클라우드 제공업체인 엔스케일은 자금 문제로 인해 앤트로픽에 컴퓨팅 성능을 제공하기 위한 대규모 데이터 센터 구축을 중단했습니다. 이 소식은 AI 산업의 성장 전망에 대한 시장의 기대를 약화시켰습니다.",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWTFGQVdMQ04yMTJCM1VCQ21tdFNtUnEtd2IxQXZqd1dUQjg0eE9CQzI1RllIakVXblRSNDItU0FMOUtyYklPZnlYMDBfUHRBRDEyZ3hKeWFYUEcybVFfZjBncmFQX0N4Y19iNF9Rc1V3eW14ek1mLVllM2FYVlVfc21xRQ?oc=5",
-"url": "https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1559150/latest-news/AAFN",
-"pub": 1796953140.0,
-"time": "12/11 10:39",
-"run": "breaking",
-"added": 1796953599,
-"pv": "2e3030f5"
-},
-{
-"key": "恒指低開380點科指跌234續低於10天線092620261211即時財經新聞",
-"keys": [
-"恒指低開380點科指跌234續低於10天線092620261211即時財經新聞"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "hk",
-"region": "🇭🇰 홍콩",
-"title": "恒指低開380點 科指跌2.34% 續低於10天線 (09:26) - 20261211 - 即時財經新聞",
-"show": "항셍지수는 380포인트 하락 출발, 항셍테크지수는 2.34% 하락하며 10일 이동평균선(09:26)을 계속 하회했습니다. - 20261211 - 실시간 금융뉴스",
-"source": "明報財經網",
-"src_url": "https://finance.mingpao.com",
-"sum": "",
-"link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOWUZZTlFGQmFxWHlsX05QOGVJWEhKR0dqOWl4TkZGQ3RpSjRkSDdUbVZIOFBuQWpxRlVNeUtGcHcyTEpkS3dMYUN3WFBfRVJHRVo5WElfelZzNUhnMGM5dXgwVlBFcGRkdVEySkRLREE0RExqZ2drOF91aXFLSWtBdUZmRER1dk9MTFA1ODBJbFZ3S3JkeHItY0FRcDVJd0RwTWYyYjBhVXRhWl9IRnYzV3ZYR1Z0UEFmSEV1N0hiMlNaZld0a0lMeHRJV3RhWG1yTGw2RE5rQUEyQWFRN3ZtcU5lY184YzliNm0tbVh5eC1DMFc3SnVma3hKcjNjZXRHU1ZEV2ZrR09Wc1dkdGpURnU1TlZUWkhBUTltZQ?oc=5",
-"url": "https://finance.mingpao.com/fin/instantf/20261211/1796952753544/%E6%81%92%E6%8C%87%E4%BD%8E%E9%96%8B380%E9%BB%9E-%E7%A7%91%E6%8C%87%E8%B7%8C2-34-%E7%BA%8C%E4%BD%8E%E6%96%BC10%E5%A4%A9%E7%B7%9A",
-"pub": 1796953009.0,
-"time": "12/11 10:36",
-"run": "breaking",
-"added": 1796953602,
-"pv": "2e3030f5"
-},
-{
 "key": "港股市況恒指曾跌逾500點失守二萬二聯想挫7美團逆市升近4不斷更新",
 "keys": [
 "港股市況恒指曾跌逾500點失守二萬二聯想挫7美團逆市升近4不斷更新",
@@ -831,11 +739,8 @@
 "seen": {
 "美야간거래첫주53조거래반도체레버리지etf에쏠려": 1797041644.8626764,
 "美증시야간거래첫주53조엔비디아제치고거래1위오른etf는": 1797040925.9802723,
-"美23시간거래첫주53조원몰려반도체3배레버리지etfsoxl1위": 1797040204.8894813,
-"美야간거래첫주53조원반도체레버리지etf쏠림": 1797039485.2798681,
 "반도체레버리지etf뭉칫돈美야간거래첫주53조원": 1797042366.3028896,
 "美야간거래첫주53조원반도체레버리지etf에거래집중": 1797042366.302889,
-"美야간거래첫주53조원몰려반도체3배추종etf1위": 1797040204.8894813,
 "美23시간거래첫주야간에만53조원속슬1위": 1797042366.3028889,
 "美증시야간거래첫주53조원반도체etf에집중": 1797042366.302888,
 "속보미국증시야간거래첫주거래대금53조": 1797051140.8042932,
