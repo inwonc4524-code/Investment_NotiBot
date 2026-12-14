@@ -805,6 +805,28 @@
 "time": "12/14 11:46",
 "run": "breaking",
 "added": 1797216912
+},
+{
+"key": "半日速報恆指半日收報22265點升38點恆生科技指數半日收報3611點升50點吉利升逾7科拓股份創新高",
+"keys": [
+"半日速報恆指半日收報22265點升38點恆生科技指數半日收報3611點升50點吉利升逾7科拓股份創新高"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "hk",
+"region": "🇭🇰 홍콩",
+"title": "《半日速報》恆指半日收報22,265點升38點; 恆生科技指數半日收報3,611點升50點吉利升逾7% 科拓股份創新高",
+"show": "'반나절 익스프레스' 항셍지수는 반나절 38포인트 상승한 22,265포인트로 마감했다. 항셍테크지수는 반나절 50포인트 상승한 3,611포인트로 마감했다. 지리자동차는 7% 이상 상승했습니다. Ketuo 주가가 최고치를 경신했습니다.",
+"source": "AAstocks",
+"src_url": "https://www.aastocks.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rM19PVGd6V0VkWDFFNm84WjJScU9ZS1ZVWk41WmdHd21jOWhZZ1UydW1GNXFLZ1lSakR4eEs1VlBqZ1E3OWlXVkF0eEwzeTR6YkxEdGVxVjZqUnN2d3hNQXlTR2tKQ1RUdFRFb05qX0I?oc=5",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rM19PVGd6V0VkWDFFNm84WjJScU9ZS1ZVWk41WmdHd21jOWhZZ1UydW1GNXFLZ1lSakR4eEs1VlBqZ1E3OWlXVkF0eEwzeTR6YkxEdGVxVjZqUnN2d3hNQXlTR2tKQ1RUdFRFb05qX0I?oc=5",
+"pub": 1797221520.0,
+"time": "12/14 13:12",
+"run": "breaking",
+"added": 1797222008,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -899,6 +921,7 @@
 "日経平均株価は反発午前終値は1207円高の5万8771円": 1797219074.039331,
 "傳金管局討論延長即時支付結算系統運作半小時涉港元美元及歐元": 1797221260.2401414,
 "日経平均午前1207円高ai株反発キオクシアなど信用期日が上値の壁": 1797219074.0393307,
-"恒指半日升38點北水流入30億元120520261214即時財經新聞": 1797221980.820844
+"恒指半日升38點北水流入30億元120520261214即時財經新聞": 1797222008.9141183,
+"半日速報恆指半日收報22265點升38點恆生科技指數半日收報3611點升50點吉利升逾7科拓股份創新高": 1797222008.9119542
 }
 }
