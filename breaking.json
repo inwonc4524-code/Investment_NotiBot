@@ -827,6 +827,52 @@
 "run": "breaking",
 "added": 1797248157,
 "pv": "2e3030f5"
+},
+{
+"key": "openaiipotopswallstreetswishlistafterblockbusteryear",
+"keys": [
+"openaiipotopswallstreetswishlistafterblockbusteryear"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "OpenAI IPO Tops Wall Street’s Wish List After Blockbuster Year",
+"show": "OpenAI IPO Tops Wall Street’s Wish List After Blockbuster Year",
+"source": "Bloomberg.com",
+"src_url": "https://www.bloomberg.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNclVjWmxVaFJWU1lHYlRSTlJYaTRDSVRSeklERUlTZDBBaDJlTFJGamJ2Y2VjMUh0YWw1LTRxa3NPQVo5UlZtSnFfRm90RHJWMnBOMkF2bHdJd1FWLWZ4Ty1hOFRHR2ZlTml5R05WeW5iYlRZUmpPb3lneTkyQmxMc0hEWHhiNkZDQnUxVWtIV1l0RWRpVzBUellUaHhYUWwzMFRpdmVuZDhncVdPYWZFQmsza3FwdWlCcWdv?oc=5",
+"url": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record",
+"pub": 1797246000.0,
+"time": "12/14 20:00",
+"run": "breaking",
+"added": 1797248928,
+"pv": "2e3030f5"
+},
+{
+"key": "央行将开展5000亿元买断式逆回购操作",
+"keys": [
+"央行将开展5000亿元买断式逆回购操作",
+"央行12月15日将开展5000亿元6个月期限买断式逆回购操作",
+"央行重磅5000亿元4000亿元明日操作"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "cn",
+"region": "🇨🇳 중국",
+"title": "央行将开展5000亿元买断式逆回购操作",
+"show": "央行将开展5000亿元买断式逆回购操作",
+"source": "新华网",
+"src_url": "https://www.news.cn",
+"sum": "新华社北京12月14日电（记者任军、吴雨）中国人民银行12月14日发布消息称，为保持银行体系流动性充裕，中国人民银行将于12月15日以固定数量、利率招标、多重价位中标方式开展5000亿元买断式逆回购操作，期限为6个月（182天），到期日为2027年6月15日（遇节假日顺延）。 记者了解到，12月份将有6000亿元6个月期买断式逆回购到期。这意味着，12月15日将开展的6个月期买断式逆回购为缩量续作。 【纠错】 【责任编辑:谷玥】",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjczdJN3AybHlmakV0dlgydmc0STVhTTVzWGMyRzZ5TS1melhVUnFLMUIzQXFtWFRob2REaHFMMGVSRFZGSnFsN1pkM243VDVYS0wweDJ3UzJuaEdyN05LcjFkWUY5UEpPMnp4RnZfT3hSWnJwNDMw?oc=5",
+"url": "https://www.news.cn/20261214/6369ee3186934ab097b887d1c115677d/c.html",
+"pub": 1797248213.0,
+"time": "12/14 20:36",
+"run": "breaking",
+"added": 1797248969,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -1018,6 +1064,10 @@
 "九州・沖縄の12月景況感3期ぶり改善熊本地震から回復日銀短観": 1797245275.4688492,
 "外資終結連6賣回補249億狂掃2檔正2敲進台積電2186張": 1797248157.8586068,
 "外資終止連6賣轉買249億元敲進台塑化友達調節金融及pcb族群": 1797248157.8586087,
-"外資終結連6賣轉買買超etf調節金融股股市要聞股市": 1797248157.8586092
+"外資終結連6賣轉買買超etf調節金融股股市要聞股市": 1797248157.8586092,
+"openaiipotopswallstreetswishlistafterblockbusteryear": 1797248934.1348903,
+"央行将开展5000亿元买断式逆回购操作": 1797248969.809444,
+"央行12月15日将开展5000亿元6个月期限买断式逆回购操作": 1797248969.8094451,
+"央行重磅5000亿元4000亿元明日操作": 1797248969.8094456
 }
 }
