@@ -960,6 +960,30 @@
 "time": "12/15 02:09",
 "run": "breaking",
 "added": 1797268556
+},
+{
+"key": "appledelaysnewaifeaturesforapplewatchaftercustomerfeedbackandprivacyconcerns",
+"keys": [
+"appledelaysnewaifeaturesforapplewatchaftercustomerfeedbackandprivacyconcerns",
+"appledelayscontroversialwatchailisteningfeaturesindefinitely",
+"appledelaysitscontroversialsmartwatchailisteningfeatures"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Apple delays new AI features for Apple Watch after customer feedback and privacy concerns",
+"show": "애플, 고객 피드백 및 개인 정보 보호 문제로 인해 애플 Watch의 새로운 AI 기능 연기",
+"source": "CNBC",
+"src_url": "https://www.cnbc.com",
+"sum": "애플은 소비자 피드백과 개인 정보 보호 문제로 인해 애플 Watch에 대한 두 가지 새로운 AI 기능을 보류했습니다. CNBC의 MacKenzie Sigalos가 보도합니다.",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPazNWVURXdW10MHhVN1BvOUJ1ajE4YlZ0TzIteExyekQxdjNNajdnZk1mTVBpX0ZFWFM2bzlGYXZQTjlLU3RLRVY3ODluS0tRNm1xb2RwVzBuWG90SThjbUNxV0hyallId2VZUXpmQ1ZtdEd0VTN6Y2wzMWhBRzQtZmdVNkZaRWFLRnJBeTQ2aVphQ0NIaEVqZ3Bra0g4R2x1V0tZUDliN3RncnpYdFBjeUdsQnpTMXdtXzFqcF9kUlBCRTd1VG4ybXNxMFQ?oc=5",
+"url": "https://www.cnbc.com/video/2026/12/14/apple-delays-new-ai-features-for-apple-watch-after-customer-feedback-and-privacy-concerns.html",
+"pub": 1797275948.0,
+"time": "12/15 04:19",
+"run": "breaking",
+"added": 1797276569,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -1165,6 +1189,9 @@
 "뉴욕증시자금조달우려발ai관련주등락에도소폭상승출발": 1797262767.568391,
 "人行公布首11個月新增貸款1164萬億人幣11月増2200億勝預期224820261214即時財經新聞": 1797262027.1203032,
 "環聯資料外洩事件後信貸凍結服務客戶激增120倍信貸報告查詢量升70173420261214即時財經新聞": 1797264214.1164072,
-"속보李대통령반도체aidc피지컬ai등3대메가에과감투자": 1797271499.9206576
+"속보李대통령반도체aidc피지컬ai등3대메가에과감투자": 1797271499.9206576,
+"appledelaysnewaifeaturesforapplewatchaftercustomerfeedbackandprivacyconcerns": 1797276575.7049408,
+"appledelayscontroversialwatchailisteningfeaturesindefinitely": 1797276575.7049453,
+"appledelaysitscontroversialsmartwatchailisteningfeatures": 1797276575.7049463
 }
 }
