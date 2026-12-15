@@ -2044,6 +2044,52 @@
 "run": "breaking",
 "added": 1797336371,
 "pv": "2e3030f5"
+},
+{
+"key": "teslasassisteddrivingsystemwinseuwideapproval",
+"keys": [
+"teslasassisteddrivingsystemwinseuwideapproval",
+"teslasecuresapprovaltolaunchassisteddrivingacrosstheeutsla",
+"teslasharesriseasmusksevmakergetseuapprovalforassisteddrivingsystem"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Tesla's assisted driving system wins EU-wide approval",
+"show": "테슬라의 운전 보조 시스템, EU 전체 승인 획득",
+"source": "Reuters",
+"src_url": "https://www.reuters.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5",
+"url": "https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/",
+"pub": 1797336958.0,
+"time": "12/15 21:15",
+"run": "breaking",
+"added": 1797337089,
+"pv": "2e3030f5"
+},
+{
+"key": "鉅亨速報factset最新調查陶氏dowus的目標價調降至33元幅度約435",
+"keys": [
+"鉅亨速報factset最新調查陶氏dowus的目標價調降至33元幅度約435"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "tw",
+"region": "🇹🇼 대만",
+"title": "鉅亨速報 - Factset 最新調查：陶氏DOW-US的目標價調降至33元，幅度約4.35%",
+"show": "Juheng Express - 최신 조사 결과: 다우 DOW-US의 목표주가는 약 4.35% 범위인 NT$33으로 낮아졌습니다.",
+"source": "鉅亨網",
+"src_url": "https://m.cnyes.com",
+"sum": "거형망(Anue) 뉴스 센터 최신 FactSet 조사에 따르면 총 18명의 분석가가 다우(DOW-US)에 대한 목표주가 추정치를 제시했습니다. 중간값은 NT$34.5에서 NT$33으로 4.35% 감소하여 수정되었습니다. 그 중 가장 높은 평가액은 NT$41이고 가장 낮은 평가액은 NT$30입니다. 종합 등급 - 총 24명의 애널리스트가 다우에 평가를 내렸습니다. 8명은 긍정적이고 낙관적이었고, 14명은 중립적이었고, 2명은 보수적이고 비관적이었습니다. 오늘(15일) 다우 종가는 NT$25.48였습니다. 지난 5일 동안 주가는 4.35% 하락했고, S&P 지수는 3.29% 하락해 단기 주가 성과가 뚜렷하지 않았다. 출처: Factset, 데이터는 참고용일 뿐이며 투자 조언으로 사용되지 않습니다.",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pV2FkLWRoZU9vSVRpNDZsUlJyYkIzelRkd0Jqa1R6Smplb2hFbkg5VGZRZmVYZ3ZLX1VtVWExdDN6ZV9ScTZhbWc1UQ?oc=5",
+"url": "https://m.cnyes.com/news/id/6694661",
+"pub": 1797336926.0,
+"time": "12/15 21:15",
+"run": "breaking",
+"added": 1797337101,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -2602,6 +2648,10 @@
 "新台幣收盤續創近20個月新低續測332元關卡金融": 1797331993.983642,
 "股匯雙挫新台幣收33118元寫逾半個月新低產經": 1797331993.9836428,
 "台幣股匯雙殺貶78分收在33118元續探底部支撐": 1797331993.983644,
-"營收速報2026年12月15日台股大型公司11月營收一覽新增90家": 1797336371.450315
+"營收速報2026年12月15日台股大型公司11月營收一覽新增90家": 1797337101.8037074,
+"teslasassisteddrivingsystemwinseuwideapproval": 1797337095.1068275,
+"teslasecuresapprovaltolaunchassisteddrivingacrosstheeutsla": 1797337095.1068313,
+"teslasharesriseasmusksevmakergetseuapprovalforassisteddrivingsystem": 1797337095.1068323,
+"鉅亨速報factset最新調查陶氏dowus的目標價調降至33元幅度約435": 1797337101.800954
 }
 }
