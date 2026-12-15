@@ -2112,6 +2112,31 @@
 "run": "breaking",
 "added": 1797339285,
 "pv": "2e3030f5"
+},
+{
+"key": "eumemberstatesvotetobackteslaassisteddrivingacrossthebloc",
+"keys": [
+"eumemberstatesvotetobackteslaassisteddrivingacrossthebloc",
+"teslasassisteddrivinggetsgreenlightfromeumemberstates",
+"teslagetseuapprovalforassisteddriving",
+"teslawinseuapprovalforassisteddrivingrollout"
+],
+"count": 4,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "EU member states vote to back Tesla Assisted Driving across the bloc",
+"show": "EU 회원국들은 블록 전체에서 테슬라 Assisted Driving을 지원하기로 투표했습니다.",
+"source": "Startup Fortune",
+"src_url": "https://startupfortune.com",
+"sum": "EU 국가들은 12월 15일에 자격을 갖춘 다수로 테슬라 Assisted Driving(이전 FSD)을 지원했습니다. 위원회는 출시 전 1월에 이를 채택해야 합니다.",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdXRoMHlIZnBBLU5FN0paTG9JaDBzZUctWVRUdUNYZ29TWXVVY3JRdFhvSXp6Nm5ET1B2QmxlOHVFaWJlbjkyZUpvWkoxTWZRRGNWYVBUU0Q5WF8tcnhpdFVLOEZ4NWQ1TWJPWUJ3anI0ZTFNMWFMV2dhMWFubUgzSzJDY1VKeTBmVnlRTmNQZm9tY3hPRXROSHRKVTg?oc=5",
+"url": "https://startupfortune.com/eu-member-states-vote-to-back-tesla-assisted-driving-across-the-bloc/",
+"pub": 1797340073.0,
+"time": "12/15 22:07",
+"run": "breaking",
+"added": 1797340720,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -2671,10 +2696,16 @@
 "股匯雙挫新台幣收33118元寫逾半個月新低產經": 1797331993.9836428,
 "台幣股匯雙殺貶78分收在33118元續探底部支撐": 1797331993.983644,
 "營收速報2026年12月15日台股大型公司11月營收一覽新增90家": 1797338559.188118,
-"teslasassisteddrivingsystemwinseuwideapproval": 1797337095.1068275,
+"teslasassisteddrivingsystemwinseuwideapproval": 1797339998.3179493,
 "teslasecuresapprovaltolaunchassisteddrivingacrosstheeutsla": 1797337095.1068313,
 "teslasharesriseasmusksevmakergetseuapprovalforassisteddrivingsystem": 1797337095.1068323,
 "鉅亨速報factset最新調查陶氏dowus的目標價調降至33元幅度約435": 1797337101.800954,
-"快訊台指期夜盤v轉反攻急拉271點收復36k": 1797339285.2245343
+"快訊台指期夜盤v轉反攻急拉271點收復36k": 1797340727.5793812,
+"teslastockjumpsaftereuvotestoapproveassisteddriving": 1797339998.3179483,
+"teslawinseuwideapprovalvoteforassisteddrivingformerlyfsd": 1797339998.3179488,
+"eumemberstatesvotetobackteslaassisteddrivingacrossthebloc": 1797340726.2142959,
+"teslasassisteddrivinggetsgreenlightfromeumemberstates": 1797340726.2143,
+"teslagetseuapprovalforassisteddriving": 1797340726.214301,
+"teslawinseuapprovalforassisteddrivingrollout": 1797340726.2143016
 }
 }
