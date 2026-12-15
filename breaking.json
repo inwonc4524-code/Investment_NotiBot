@@ -2179,6 +2179,51 @@
 "time": "12/15 23:38",
 "run": "breaking",
 "added": 1797346542
+},
+{
+"key": "용인sk하이닉스반도체건설현장정전11시간만에복구",
+"keys": [
+"용인sk하이닉스반도체건설현장정전11시간만에복구",
+"sk하이닉스반도체클러스터건설현장정전11시간만에복구",
+"sk하이닉스반도체클러스터건설현장정전11시간만에복구종합"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "용인 SK하이닉스 반도체 건설 현장 정전, 11시간 만에 복구",
+"show": "용인 SK하이닉스 반도체 건설 현장 정전, 11시간 만에 복구",
+"source": "Chosunbiz",
+"src_url": "https://biz.chosun.com",
+"sum": "15일 정전이 발생했던 경기 용인시 SK하이닉스 반도체 클러스터 건설 현장에 약 11시간 만에 전력 공급이 재개됐다. 시공사인 SK에코플랜트 등에 따르면, 용인시 처인구 원삼면 SK하이닉스 반도체 클러스터 건설 현장의 정전 구역에 대한 전력 공급이 오후 10시 35분쯤 재개됐다. 앞서 이날 오전 11시쯤 SK에코플랜트가 시공 중인 첫 번째 팹(생산시설) 건설 현장에서 정전이 발생했다. 공사용 임시 전력 공급 선로가 끊어졌던 것으로 알려졌다.",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTm5tRXZSLThJU0dSQXNiWWxnZGFwR3NudXdTeUlBREFTd0UyZW40dUxIRmlZbzg5UGs5cVdLUjZwaFFCMU1YdHpUbm9UQ1FsN0xEdk1DSF9oNWRiaW9SUlp4MDE4NzNQanhSWFhmSTFIblNkYU1CT3ZsMXZHNXZNM1RHR082SjhEN0HSAZ4BQVVfeXFMT2xQYy12cUVQOHRIdC1ZYzB5VTJwTERwM1VjRzM2VG1ORjNIaFppN3l0U1pabVBtVkJ2aXJwNnd5TkduX3R3eDhtcUJ2dHI3WTg3VGFrbHdhdmhZY1lQM0Y0UE1pRmc0SUNUZUJWS1lCdWkzYWM5Q2VZdDNBN3l5X1VsWWhUTDhHTXdJV3NLaVhFWFhJMWNuSF9FWTVjY2c?oc=5",
+"url": "https://biz.chosun.com/topics/topics_social/2026/12/15/5UEBOEOFJVGHLP5IDTDXNBKM3E/",
+"pub": 1797346260.0,
+"time": "12/15 23:51",
+"run": "breaking",
+"added": 1797347265
+},
+{
+"key": "快訊美股開盤4大指數全紅費半大漲逾2輝達逆勢續跌",
+"keys": [
+"快訊美股開盤4大指數全紅費半大漲逾2輝達逆勢續跌"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "tw",
+"region": "🇹🇼 대만",
+"title": "快訊／美股開盤4大指數全紅！費半大漲逾2% 輝達逆勢續跌",
+"show": "뉴스/미국 4대 주가지수 모두 적자 출발! 필라델피아 반도체 지수는 2% 이상 상승, 엔비디아는 추세를 거스르고 하락세를 이어갔다.",
+"source": "TVBS新聞",
+"src_url": "https://news.tvbs.com.tw",
+"sum": "미국 11월 생산자물가지수(PPI)가 오늘(15일) 대만 시간 오후 9시 30분 발표됐다. 연간 성장률은 5.7%, 월간 감소율은 0.1%로 시장 예상치 5.9%를 하회했다. 인플레이션 데이터는 시장의 관심을 끌었습니다. 오늘(15일) 대만지수선물은 익일거래에서 변동폭이 큰 모습을 보였습니다. 36,034포인트에서 개장한 후 잠깐 상승했지만 이후 상승세로 수렴했습니다. 세션 중에 한 번 하락하여 35,783포인트까지 낮은 테스트를 했고, 다시 반격하여 한 번 36,448포인트에 도달했습니다. 오후 10시 36분쯤 현재 262포인트, 0.73% 오른 3만6246포인트에 일시적으로 거래되고 있다.",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMzVpUi1hSHJKODFjY0t5UEFaRkJlX0pyR3lVMEJRSW1fNmRFem1NLXR4TGVYcERhVUg4dW4zZ2JIOVZKS0ZvTHhsSFpCTTA?oc=5",
+"url": "https://news.tvbs.com.tw/money/4065785",
+"pub": 1797345960.0,
+"time": "12/15 23:46",
+"run": "breaking",
+"added": 1797347270,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -2750,6 +2795,10 @@
 "teslagetseuapprovalforassisteddriving": 1797340726.214301,
 "teslawinseuapprovalforassisteddrivingrollout": 1797340726.2143016,
 "속보美11월생산자물가전월比01예상부합": 1797344381.5557244,
-"속보뉴욕증시ai투자심리회복에상승출발나스닥09": 1797346542.3676138
+"속보뉴욕증시ai투자심리회복에상승출발나스닥09": 1797347265.3171716,
+"용인sk하이닉스반도체건설현장정전11시간만에복구": 1797347265.3171463,
+"sk하이닉스반도체클러스터건설현장정전11시간만에복구": 1797347265.317148,
+"sk하이닉스반도체클러스터건설현장정전11시간만에복구종합": 1797347265.3171484,
+"快訊美股開盤4大指數全紅費半大漲逾2輝達逆勢續跌": 1797347270.7341564
 }
 }
