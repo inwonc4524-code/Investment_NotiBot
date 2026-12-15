@@ -19,9 +19,16 @@
 "속보뉴욕증시은행주기술주약세에하락마감나스닥12",
 "뉴욕증시기술주강세속상승출발",
 "뉴욕증시기술주반등에일제히상승나스닥12",
-"뉴욕증시오라클실적발표앞두고상승출발나스닥127"
+"뉴욕증시오라클실적발표앞두고상승출발나스닥127",
+"굿모닝美증시ai투자우려에뉴욕증시일제히하락나스닥118sp5007000선붕괴",
+"뉴욕증시ai투자불안긴축부담에일제히하락오라클은실적호조",
+"마켓무버뉴욕증시ai투자불안긴축부담에일제히하락오라클은실적호조",
+"뉴욕증시ai투자고금리우려지속3대지수1대하락",
+"3분증시뉴욕증시기술주약세에반등실패3대지수1대",
+"속보뉴욕증시3대지수1대동반하락기술주대형은행주약세에장중꺾여",
+"뉴욕증시ai투자고금리장기화우려에3대지수1대"
 ],
-"count": 13,
+"count": 17,
 "theme": "🇺🇸 미국 S&P500",
 "region": "🇰🇷 한국",
 "title": "현지시간 11일 뉴욕증시 3대지수 혼조로 마감 [투자 노하우]",
@@ -79,6 +86,52 @@
 "pv": "2e3030f5"
 },
 {
+"key": "美股收盤科技股重摔費半重挫逾3台積電adr跌235",
+"keys": [
+"美股收盤科技股重摔費半重挫逾3台積電adr跌235",
+"美股盤後科技股銀行股雙殺道瓊挫近500點費半摔逾3台積adr跌超2",
+"美股道瓊瀉近500點費半挫3台積adr跌24"
+],
+"count": 4,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇹🇼 대만",
+"title": "美股收盤》科技股重摔！費半重挫逾3％ 台積電ADR跌2.35％",
+"show": "미국 증시 마감》기술주 급락! 필라델피아 반도체 지수는 3% 이상 하락했고, TSMC ADR은 2.35% 하락했습니다.",
+"source": "自由時報",
+"src_url": "https://stock.ltn.com.tw",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5USEdiczdjS2tjMDZ3ODdNT1FCcWZjRlN5VVZjbE84dXRTamZxcHFvQXl5aUZZejhENDZMTXlHbTBEQmUySjFHMXJLdFhxWG9WM0tOdmp5bzk?oc=5",
+"pub": 1797288065.0,
+"time": "12/15 07:41",
+"run": "202612142246",
+"added": 1797288401,
+"url": "https://stock.ltn.com.tw/article/c9xmbjrqykjj",
+"sum": "투자자들은 인공지능(AI)에 대한 투자수익률에 대해 여전히 의구심을 갖고 있다. 최근 사이버공격 위험이 높아지면서 기술주와 금융주 모두 매도세를 보였다. 미국 증시는 필라델피아 반도체 지수가 3% 이상 급락하는 등 14일 전반적으로 하락 마감했다. 종합 언론 보도에 따르면 정보 보안 위기로 인해 시장의 신뢰가 훼손되었습니다. 투자자들은 글로벌 금융 시스템이 사이버 공격의 위협에 직면해 있다고 우려하고 있습니다. 그들은 또한 AI 기술이 기존 디지털 보안 시스템에 대한 위협에 대해서도 의구심을 갖고 있습니다. 은행주는 지난달에도 하락세를 이어갔다.",
+"pv": "2e3030f5"
+},
+{
+"key": "마켓톡스오펜하이머내년말sp500지수전망치8550",
+"keys": [
+"마켓톡스오펜하이머내년말sp500지수전망치8550",
+"글로벌투자은행9곳sp500내년말8500선전망",
+"월가내년sp5008500선전망금리인상종료기업실적견인",
+"월가내년sp50020전망금리인상종료기업실적견인"
+],
+"count": 4,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇰🇷 한국",
+"title": "[마켓톡스]오펜하이머 \"내년 말 S&P500지수 전망치 8550\"",
+"show": "[마켓톡스]오펜하이머 \"내년 말 S&P500지수 전망치 8550\"",
+"source": "이데일리",
+"src_url": "https://www.edaily.co.kr",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2ItU09Iek94SGZxWm1IcldxaG1qbDktSEc5YkRkRTloM0FQZTJwd08tQjAzbHNsU3I4WGJlQWw3X0RpaDJJVU1HY0liRnBjckZYMktBcWNyTERVLW5fRHFJZGNpM2ZJMGZFXzZ6Q1kya3A1bFQ0TUFqWEo4TXotbw?oc=5",
+"pub": 1797260995.0,
+"time": "12/15 00:09",
+"run": "202612142246",
+"added": 1797288387,
+"url": "https://www.edaily.co.kr/News/Read?newsId=01088966645678848&mediaCodeNo=257",
+"sum": "오펜하이머가 내년 말까지 스탠더드앤드푸어스(S&P)500지수가 현재 수준에서 두 자릿수 상승률을 기록할 수 있다고 전망했다. 14일(현지시간) 오펜하이머는 내년 말 S&P500지수 목표치를 8550으로 제시했다. 이는 전 거래일 종가 대비 약 21% 상승 가능한 수..."
+},
+{
 "key": "美股還能再漲兩成oppenheimer看標普500指數2027年底衝8550點",
 "keys": [
 "美股還能再漲兩成oppenheimer看標普500指數2027年底衝8550點",
@@ -107,7 +160,9 @@
 "keys": [
 "美股走勢丨金融科技股拖累道指收市轉跌494點",
 "美股收盤道指收市反挫494點納指倒跌11科技及金融股受壓",
-"美股道指收市跌494點三大指數同挫逾1英偉達跌3"
+"美股道指收市跌494點三大指數同挫逾1英偉達跌3",
+"美股走勢丨金融科技股拖累道指轉跌500點",
+"美股走勢丨道指早段靠穩油價升1"
 ],
 "count": 3,
 "theme": "🇺🇸 미국 S&P500",
@@ -124,6 +179,52 @@
 "url": "https://m.hkej.com/landing/mobarticle2/id/4592336/%E7%BE%8E%E8%82%A1%E8%B5%B0%E5%8B%A2%E4%B8%A8%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80%E8%82%A1%E6%8B%96%E7%B4%AF%20%E9%81%93%E6%8C%87%E6%94%B6%E5%B8%82%E8%BD%89%E8%B7%8C494%E9%BB%9E",
 "sum": "기술주는 월요일 초반 반등했지만 빠르게 주춤했습니다. 다우지수는 25포인트 상승한 후 상승폭이 최대 150포인트까지 확대되어 최대 49,144포인트에 도달했다가 다시 1% 하락한 48,499포인트로 하락했습니다. S&P500 지수는 1.15% 하락했고, 기술주 중심의 나스닥 지수는 1.18% 하락했습니다. 대형주 가운데 엔비디아와 알파벳 주가는 각각 3%, 0.84% 하락한 반면, 테슬라는 3.8% 상승했다. 앤트로픽의 최대 3억300만주에 대한 락업 기간이 화요일 끝났고, 주가는 처음 하락했다가 1.3% 상승했다. 이와 동시에 인공지능",
 "pv": "2e3030f5"
+},
+{
+"key": "wallstreetfallswithchipstocksaiconcernslinger",
+"keys": [
+"wallstreetfallswithchipstocksaiconcernslinger",
+"wallstreetindexesfall1asaiconcernspersist"
+],
+"count": 3,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇸🇬 싱가포르",
+"title": "Wall Street falls with chip stocks; AI concerns linger",
+"show": "월스트리트는 반도체주로 하락했다. AI 우려는 여전",
+"source": "The Business Times",
+"src_url": "https://www.businesstimes.com.sg",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY09YRTlmS3hnMWxZa09iVUZVaHlKdjBIS2VKNEctN0pMaEVZN0Z3T2ExQUZlanF2YmxMVGRLZGpEb0RWSm11R2h1c2NYUTVNRThkc1ZvTVZZcERua1hNa0Q2aDVkcXlYTmhxTXg1YW0ySlFqTDViY1NZUjc3NXlZVU5rd0xDZlVNYWItdlVkZVc2ekxub3NCaFFmT2tPajhkdFJHa05wV0lKQ2hWTTZwam5Za0N0NzNTS2NDUXp2R21RUVNq?oc=5",
+"pub": 1797286200.0,
+"time": "12/15 07:10",
+"run": "202612142246",
+"added": 1797288416,
+"url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-falls-chip-stocks-ai-concerns-linger",
+"sum": "S&P500 기술 지수와 함께 반도체 회사 지수도 하락했습니다.",
+"pv": "2e3030f5"
+},
+{
+"key": "뉴욕증시오라클실적앞두고짙어진경계감3대지수동반하락",
+"keys": [
+"뉴욕증시오라클실적앞두고짙어진경계감3대지수동반하락",
+"뉴욕증시1보오라클실적앞두고짙어진경계감3대지수동반하락",
+"ai투자고금리우려뉴욕증시3대지수1대하락",
+"뉴욕증시오라클실적발표앞두고상승출발나스닥127",
+"속보뉴욕증시g20앞두고상승출발나스닥076"
+],
+"count": 3,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇰🇷 한국",
+"title": "[뉴욕증시] 오라클 실적 앞두고 짙어진 경계감…3대 지수 동반 하락",
+"show": "[뉴욕증시] 오라클 실적 앞두고 짙어진 경계감…3대 지수 동반 하락",
+"source": "연합인포맥스",
+"src_url": "https://news.einfomax.co.kr",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NY29FczZ5Q3VtMTd5OXpScUVqd01fMDdPem5WbS16d3RvR1VORkhrN1lSc05DdDlLY0hGUXdoN3E5SXVPMHl6dTNQYXdIbk5XelVSTThmR08zcmEyM1h6SmhiR1J4Y0lKVlVoRWhGYkg?oc=5",
+"pub": 1797283403.0,
+"time": "12/15 06:23",
+"run": "202612142246",
+"added": 1797288387,
+"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449534",
+"sum": "뉴욕증시 3대 주가지수가 동반 하락했다.인공지능(AI) 투자에 대한 불안감이 지속되는 가운데 오라클의 실적 발표를 앞두고 경계감이 고조되면서 주요 주가지수는 장 초반 상승 폭을 모두 반납하고 하락세로 돌아섰다.글로벌 금융시스템에 대한 사이버 공격 우려로 대형 은행주가 동반 약세를 나타낸 점도 증시에 하방 압력을 가했다.14일(미국 동부시간) 뉴욕증권거래소(NYSE)에서 다우존스30산업평균지수는 전장보다 494.33포인트(1.01%) 하락한 48,499.55에 마감했다. 4거래일 연속 내림세다.스탠더드앤드푸어스(S&P) 500지수는"
 },
 {
 "key": "市場關注g20峰會美股早盤走高那指勁揚12",
@@ -238,53 +339,77 @@
 "sum": "지난주 3대 지수 일제히 하락연준 추가 긴축 예고에 불안 커져11월 PPI 상승률, 인플레이션 가늠자▲9일(현지시간) 미국 뉴욕증권거래소(NYSE)에서 트"
 },
 {
-"key": "美股收盤科技股重摔費半重挫逾3台積電adr跌235",
+"key": "美股收盤三大指數跌1費半重挫3輝達與ai相關類股領跌大盤",
 "keys": [
-"美股收盤科技股重摔費半重挫逾3台積電adr跌235",
-"美股盤後科技股銀行股雙殺道瓊挫近500點費半摔逾3台積adr跌超2"
+"美股收盤三大指數跌1費半重挫3輝達與ai相關類股領跌大盤",
+"美股收盤三大指數跌1費半重挫3輝達與ai相關類股領跌大盤美股動態國際",
+"美股收盤三大指數跌1費半重挫3輝達與ai相關類股領跌大盤全球財經全球"
 ],
 "count": 2,
 "theme": "🇺🇸 미국 S&P500",
 "region": "🇹🇼 대만",
-"title": "美股收盤》科技股重摔！費半重挫逾3％ 台積電ADR跌2.35％",
-"show": "미국 증시 마감》기술주 급락! 필라델피아 반도체 지수는 3% 이상 하락했고, TSMC ADR은 2.35% 하락했습니다.",
-"source": "自由時報",
-"src_url": "https://stock.ltn.com.tw",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5USEdiczdjS2tjMDZ3ODdNT1FCcWZjRlN5VVZjbE84dXRTamZxcHFvQXl5aUZZejhENDZMTXlHbTBEQmUySjFHMXJLdFhxWG9WM0tOdmp5bzk?oc=5",
-"pub": 1797288065.0,
-"time": "12/15 07:41",
-"run": "202612142246",
-"added": 1797288401,
-"url": "https://stock.ltn.com.tw/article/c9xmbjrqykjj",
-"sum": "투자자들은 인공지능(AI)에 대한 투자수익률에 대해 여전히 의구심을 갖고 있다. 최근 사이버공격 위험이 높아지면서 기술주와 금융주 모두 매도세를 보였다. 미국 증시는 필라델피아 반도체 지수가 3% 이상 급락하는 등 14일 전반적으로 하락 마감했다. 종합 언론 보도에 따르면 정보 보안 위기로 인해 시장의 신뢰가 훼손되었습니다. 투자자들은 글로벌 금융 시스템이 사이버 공격의 위협에 직면해 있다고 우려하고 있습니다. 그들은 또한 AI 기술이 기존 디지털 보안 시스템에 대한 위협에 대해서도 의구심을 갖고 있습니다. 은행주는 지난달에도 하락세를 이어갔다.",
+"title": "美股收盤／三大指數跌1% 費半重挫3% 輝達與 AI 相關類股領跌大盤",
+"show": "미국 증시는 마감/3대 지수 1% 하락, 필라델피아 반도체 지수 3% 하락, 엔비디아와 AI 관련주가 시장 하락을 주도했다.",
+"source": "經濟日報",
+"src_url": "https://money.udn.com",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CMS1kS05QbnNCX3NjR01xOVBTYzdFTzRhLUVpbTlMbFJkUmVKbE9fUEdSXzdteVdUNkZXd1ZWTGJyWG0zQ3ctZThMdmhaYnR5T001YmdRY1hlQ3VR0gFiQVVfeXFMT3VMMEI3dEFRYk1mdGVQR0F6WUo1SlpIRUNhUU4wcmdOQVJITVBMcHhybE5DUEF5TXk0eGJCVFJTOVlTMXZMaGQ5eDE3LVpmTk9QNHVkU0pUYTl3Tl9VTkhpVFE?oc=5",
+"pub": 1797289966.0,
+"time": "12/15 08:12",
+"run": "202612142359",
+"added": 1797292779,
+"url_tried": 1,
 "pv": "2e3030f5"
 },
 {
-"key": "wallstreetfallswithchipstocksaiconcernslinger",
+"key": "ai熱潮及聯準會升息引發投資人疑慮美股收盤挫跌全球財經全球",
 "keys": [
-"wallstreetfallswithchipstocksaiconcernslinger"
+"ai熱潮及聯準會升息引發投資人疑慮美股收盤挫跌全球財經全球",
+"ai熱潮及聯準會升息引發投資人疑慮美股收盤挫跌證券"
 ],
 "count": 2,
 "theme": "🇺🇸 미국 S&P500",
-"region": "🇸🇬 싱가포르",
-"title": "Wall Street falls with chip stocks; AI concerns linger",
-"show": "월스트리트는 반도체주로 하락했다. AI 우려는 여전",
-"source": "The Business Times",
-"src_url": "https://www.businesstimes.com.sg",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY09YRTlmS3hnMWxZa09iVUZVaHlKdjBIS2VKNEctN0pMaEVZN0Z3T2ExQUZlanF2YmxMVGRLZGpEb0RWSm11R2h1c2NYUTVNRThkc1ZvTVZZcERua1hNa0Q2aDVkcXlYTmhxTXg1YW0ySlFqTDViY1NZUjc3NXlZVU5rd0xDZlVNYWItdlVkZVc2ekxub3NCaFFmT2tPajhkdFJHa05wV0lKQ2hWTTZwam5Za0N0NzNTS2NDUXp2R21RUVNq?oc=5",
-"pub": 1797286200.0,
-"time": "12/15 07:10",
+"region": "🇹🇼 대만",
+"title": "AI熱潮及聯準會升息引發投資人疑慮美股收盤挫跌| 全球財經| 全球",
+"show": "AI 열풍과 연준의 금리 인상으로 투자자 우려 커져 미 증시 하락 마감 | 글로벌 금융 | 글로벌",
+"source": "UDN",
+"src_url": "https://udn.com",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qdTUwUlRKTnBBT3FlTjY4MHBzdi1PbjE5RXEzZTUwRXlPa3pDYUlLMkJPNi1rTGtLRG5NamtWYmhWZWlFYmxxTlFvS2dpbWhM?oc=5",
+"pub": 1797289254.0,
+"time": "12/15 08:00",
+"run": "202612142359",
+"added": 1797292781,
+"url": "https://udn.com/news/story/6811/9940325",
+"sum": "분석가들은 인공지능(AI)에 대한 투자 붐과 미국 연방준비제도(연준)의 금리 인상 등으로 투자자들의 부정적인 심리가 남아있다고 지적했다. 월스트리트 4대 주가지수…",
+"pv": "2e3030f5"
+},
+{
+"key": "美股尾市跌幅擴大3大指數跌逾1收市",
+"keys": [
+"美股尾市跌幅擴大3大指數跌逾1收市",
+"美股三大指數收市跌逾1標指以近全日最低位收市"
+],
+"count": 2,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇭🇰 홍콩",
+"title": "美股尾市跌幅擴大 3大指數跌逾1%收市",
+"show": "미국 주식의 손실은 장 후반에 확대되었으며, 3대 지수는 1% 이상 하락했습니다.",
+"source": "香港電台新聞網",
+"src_url": "https://news.rthk.hk",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wdUQyT01ZelJiNG9VaXlrT3FxN3k2aGJhWkc2MmlqUG1fdlBlMVZrcEE1ZjJNUW5oandwcEp3MWJUcTZ5ZXh6ZUlaNVBURmtCaEZVNmpsdWhuckVHUDM4V1U4em1aTlRKV0liZDNVcw?oc=5",
+"pub": 1797286440.0,
+"time": "12/15 07:14",
 "run": "202612142246",
-"added": 1797288416,
-"url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-falls-chip-stocks-ai-concerns-linger",
-"sum": "S&P500 기술 지수와 함께 반도체 회사 지수도 하락했습니다.",
+"added": 1797288411,
+"url": "https://news.rthk.hk/rthk/ch/component/k2/1881535-20261215.htm",
+"sum": "미국 3대 주가지수는 처음에는 상승했다가 하락했으며 장 후반에 손실이 확대되다가 최종적으로 1% 이상 하락하며 마감되었습니다. 지난주 칩과 인공지능(AI) 관련주 매도압력이 이어졌고, 은행주도 약세를 이어갔다. 다우존스 지수는 초반 150포인트 이상 상승해 49,144포인트로 최고치를 기록했습니다. 이후 500포인트 가까이 하락해 최저치인 48,495포인트에 이르렀고, 494포인트 하락한 48,499포인트로 마감했습니다. 쇠퇴...",
 "pv": "2e3030f5"
 },
 {
 "key": "sp500drops12afteranearlygainforstocksquicklyevaporates",
 "keys": [
 "sp500drops12afteranearlygainforstocksquicklyevaporates",
-"usstockssinkafteranearlygainquicklyevaporates"
+"usstockssinkafteranearlygainquicklyevaporates",
+"sp500drops12afteranearlygainforusstocksquicklyevaporates"
 ],
 "count": 2,
 "theme": "🇺🇸 미국 S&P500",
@@ -325,6 +450,29 @@
 "pv": "2e3030f5"
 },
 {
+"key": "050055美股收盘三大指数高开低走均收跌超1英伟达跌超3创年内新低",
+"keys": [
+"050055美股收盘三大指数高开低走均收跌超1英伟达跌超3创年内新低",
+"美股收盘三大指数跌超1费半重挫3英伟达创一年半新低",
+"美股收盘三大指数高开低走均收跌超1英伟达跌超3创年内新低"
+],
+"count": 2,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇨🇳 중국",
+"title": "05:00:55【美股收盘：三大指数高开低走均收跌超1% 英伟达跌超3%创年内新低】",
+"show": "05:00:55 [미국 증시 마감: 3대 지수는 고점을 기록했다가 저점으로 이동하여 모두 1% 이상 하락했으며 엔비디아는 3% 이상 하락하여 올해 신저점을 기록했습니다.]",
+"source": "财联社",
+"src_url": "https://www.cls.cn",
+"link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82bHV4UEdjSUhKR2FKaXdLMlZSUGx4Ujhzajg1OTBJRnVienAtQ1ZCYkdyaUZqUHV6dG9pS1JMYnFUdG1naHNMMA?oc=5",
+"pub": 1797282055.0,
+"time": "12/15 06:00",
+"run": "202612142246",
+"added": 1797288394,
+"url": "https://www.cls.cn/detail/2562041",
+"sum": "미국 증시 마감: 3대 지수는 상승세로 출발했다가 하락세를 보이며 모두 1% 이상 하락세로 마감했습니다. 엔비디아는 3% 이상 하락해 올해 최저치를 경신했습니다. 중국 금융통신사(China 차이롄서), 12월 15일, 미국 증시는 상승세로 출발하고 하락세로 움직이며 3대 지수가 종합적으로 마감했습니다. 다우지수는 1.01%, S&P500지수는 1.15%, 나스닥지수는 1.18% 하락했다. 필라델피아 반도체 지수는 3% 이상 하락했으며 대부분의 대형 기술주가 하락했습니다. 메타는 4% 이상 하락했고, 엔비디아는 3% 이상 하락했으며, 마이크로소프트는 2% 이상 하락했고, 애플은 1% 이상 하락했고, 구글도 소폭 하락했다. 테슬라는 3% 이상 상승했고, 스페이스X는 1% 이상 상승했으며, 아마존은 소폭 상승했다. 그 중 엔비디아는 올해 최저치를 경신했습니다. 앤트로픽은 세션 동안 1% 이상 상승하여 새로운 최고치를 기록했습니다. 패러데이 퓨처(패러데이퓨처)는 20% 이상 상승했습니다. 회사는 자동차 사업 전체와 관련 자산을 매각할 계획이다. 스토리지 테마가 상승했다가 하락했습니다. SK하이닉스는 장중 3% 이상 하락했고 거의 3% 상승했습니다. 마이크론은 세션 동안 2% 이상 하락했고 6% 이상 상승했습니다. 샌디스크는 소폭 상승했으며 세션 동안 10% 이상 상승했습니다. 시게이트와 웨스턴디지털은 세션 동안 3% 이상 상승했으며 약 8% 상승했습니다.",
+"pv": "2e3030f5"
+},
+{
 "key": "stockspullbackeuroextendsdecline",
 "keys": [
 "stockspullbackeuroextendsdecline"
@@ -342,7 +490,7 @@
 "run": "202612142246",
 "added": 1797288387,
 "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -364,7 +512,7 @@
 "run": "202612142246",
 "added": 1797288392,
 "url": "https://www.cls.cn/detail/2562002",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -407,7 +555,7 @@
 "run": "202612142246",
 "added": 1797288393,
 "url": "https://www.jiemian.com/article/15446413.html",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -451,7 +599,7 @@
 "run": "202612142246",
 "added": 1797288388,
 "url": "https://www.reuters.com/business/oppenheimer-sees-sp-500-index-hitting-8550-by-end-2027-2026-12-14/",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -891,6 +1039,293 @@
 "pv": "2e3030f5"
 },
 {
+"key": "김대호진단2027년뉴욕증시대예측5가지관전포인트",
+"keys": [
+"김대호진단2027년뉴욕증시대예측5가지관전포인트"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇰🇷 한국",
+"title": "[김대호 진단] 2027년 뉴욕증시 대예측... 5가지 관전포인트",
+"show": "[김대호 진단] 2027년 뉴욕증시 대예측... 5가지 관전포인트",
+"source": "글로벌이코노믹",
+"src_url": "https://www.g-enews.com",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVEFLbFVFb3dLV2hsbEl6eHhwdC1ZMHZOSTlrSm9kekdtNU9Gd0tjNHZ0eUUtbGhhTVdpVE1IMHdJTC1Eb253RWNFUkxTWWFxSndTSmNiakxUVnNoQUE3cFpnTGxBeEs4YXNiMGxsQ2QxQ0hSbXlOSWd0azJqX3dHREp3SDU?oc=5",
+"pub": 1797292049.0,
+"time": "12/15 08:47",
+"run": "202612142359",
+"added": 1797292769,
+"url": "https://www.g-enews.com/article/Opinion/2026/12/202612150843381876906806b77b_1",
+"sum": "월가가 내다본 2027년 뉴욕증시 내년에 뉴욕증시가 20% 이상 오를 것이라는 낙관적 전망이 나왔다. 월가 주요 증권사들이 연말을 맞아 2027년 전망을 잇따라 내놓았는데, 상당수가 20% 안팎의 상승을 점쳤다. 도이체방크와 제프리스, UBS가 가장 적극적인 상승론을 폈고, 골드만삭스와"
+},
+{
+"key": "美증시따라추락비트코인45만달러대로코인모닝콜",
+"keys": [
+"美증시따라추락비트코인45만달러대로코인모닝콜"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇰🇷 한국",
+"title": "美증시 따라 추락…비트코인 4.5만달러대로[코인 모닝콜]",
+"show": "美증시 따라 추락…비트코인 4.5만달러대로[코인 모닝콜]",
+"source": "이데일리",
+"src_url": "https://www.edaily.co.kr",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVFtRzhaRXFiT0RyZmVwbmdNUjlTQlFMS1RRZWJFVUxaSzZuOWFkYUxiZUgyal9WNjAtLXhRODRHX1h1ckdfTUxma1VEQ09CenhMSUlsaFUtTmFTVThkTDF0NE5Ma01McmFQeWRNWnFuaEdKV1JUS3gzVklkdTJITg?oc=5",
+"pub": 1797291996.0,
+"time": "12/15 08:46",
+"run": "202612142359",
+"added": 1797292769,
+"url": "https://www.edaily.co.kr/News/Read?newsId=01994246645678848&mediaCodeNo=257",
+"sum": "비트코인이 4% 넘게 하락하며 4만5000달러대로 내려앉았다. 인공지능(AI) 투자와 고금리 장기화를 둘러싼 우려에 미국 증시와 가상자산 시장이 동반 약세를 보였다. 최근 비트코인과 미국 증시 간 동조화 현상이 뚜렷해진 가운데 현물 매수세마저 부진해 본격적인 가격 회..."
+},
+{
+"key": "米株の年末反発に慎重論",
+"keys": [
+"米株の年末反発に慎重論"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇯🇵 일본",
+"title": "米株の年末反発に慎重論",
+"show": "미주의 연말 반발에 신중론",
+"source": "バロンズ・ダイジェスト",
+"src_url": "https://barrons.jiji.com",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xZkZaUFEzVVRiaExYc1JHWmdVaDR1a29fMTZzNzY2ZDBnV3FsQXNyM2dqYU1LR2N5ejZ4MW5oSUJzblVSbGhXR29lWnExQQ?oc=5",
+"pub": 1797291832.0,
+"time": "12/15 08:43",
+"run": "202612142359",
+"added": 1797292793,
+"url": "https://barrons.jiji.com/article/9201",
+"sum": "월가는 주식 매입을 추천하고 있지만 투자자 매입 의욕은 고조되지 않은 것 같다. 그것에는 좋은 이유가 있다. 투자자가 타격을 받은 12월 초반에는 기술요인의 약점과 경기의 호흡 곤란, 연준(FRB)의 정책위험과 관련된 우려가 높아졌다. 월가가 주가 움직임이 거친 시장에 투자자를 불러들이려는 가운데, 이러한 우려는 연말에 걸쳐 주가지수의 중하가 될 것 같다. HSBC와 오펜하이머는 이번 주 S&P500 지수의 새로운 목표치를 밝혔다. 이익… 미주의 연말 반발에 신중론 기술 요인과 경제적 위험 Spencer Platt/Getty Images",
+"pv": "2e3030f5"
+},
+{
+"key": "美股跳水芯片股遭抛售英伟达跌超3金融板块深陷熊市金银再现惨烈杀跌",
+"keys": [
+"美股跳水芯片股遭抛售英伟达跌超3金融板块深陷熊市金银再现惨烈杀跌"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇨🇳 중국",
+"title": "美股跳水芯片股遭抛售！英伟达跌超3%，金融板块深陷熊市，金银再现惨烈杀跌",
+"show": "미국 증시는 반도체주가 매도되면서 급락합니다! 엔비디아는 3% 이상 하락했고 금융권은 깊은 약세장에 빠졌으며 금과 은은 다시 급락했다.",
+"source": "第一财经",
+"src_url": "https://www.yicai.com",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PWkphVjBOSkNiMURrWklybmxaZkVuaERYVnRpaDAyMzVVYnYyaF8tNHZhUEpaeEEwUWhaS3BZZUxmaER5RDZnRml0Vlh6U184VUln?oc=5",
+"pub": 1797291648.0,
+"time": "12/15 08:40",
+"run": "202612142359",
+"added": 1797292772,
+"url": "https://www.yicai.com/news/103482169.html",
+"sum": "*3대 주요 주가지수는 1% 이상 하락했습니다. *미국 중장기 채권수익률은 4일 연속 하락했습니다. *성. 루이스 연준 총재: 주식 시장 변동은 통화 정책의 부산물입니다. 미국 증시는 금융권이 기술주 매도세에 동참하면서 월요일 상승세를 보인 후 급락했습니다. 마감 기준, 다우존스 산업평균지수는 494.33포인트(1.01%) 하락한 48,499.55포인트를 기록했습니다. 나스닥종합지수는 1.18% 하락한 23308.75포인트, S&P500지수는 1.15% 하락한 6984.58포인트에 마감했다. 이날 나스닥은 1.4%나 올랐고, S&P500과 다우지수는 각각 0.9%, 0.3% 상승했다. [인기 주식 실적] 오라클은 장 마감 후 2분기 재무 결과를 발표했는데, 이는 조정 수익이 분석가들의 평균 기대치를 초과한 것으로 나타났습니다. 매출은 전년 대비 38% 증가한 220억 9천만 달러를 기록했으며 213억 1천만 달러를 예상했습니다. 영업이익은 전년 동기 대비 39% 증가한 93억4000만달러, 85억8000만달러를 예상했다. 조정된 주당순이익은 2.04달러로 전년 동기 2.26달러, 예상 1.89달러와 비교됩니다. 회사 주가는 장 마감 후 3% 이상 상승한 후 약 0.8%로 좁혀졌습니다.",
+"pv": "2e3030f5"
+},
+{
+"key": "asiantechstocksmaygetsupportfromoraclebeat",
+"keys": [
+"asiantechstocksmaygetsupportfromoraclebeat"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇸🇬 싱가포르",
+"title": "Asian tech stocks may get support from Oracle beat",
+"show": "아시아 기술주는 오라클 비트의 지원을 받을 수 있습니다.",
+"source": "The Edge Singapore",
+"src_url": "https://www.theedgesingapore.com",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOEJJZmwxRFJOTGpvMTVLTkxsZUtmOHhSTW9naHBYT0dSakZTYnJ1Mk4xakt4UndvN1VsSENlTlNoVk5Zc3NyUWphNnZ5TEc5S1FDYmpRNWRiZHFkaEp4Y09Yc2VMVk9VbS11cUJ6Uno3OTZNRGJHYTB3OVhPTGFnQkFjOXY3bVgyQy1rd2Fxai1zQ0M2c2VlRw?oc=5",
+"pub": 1797291080.0,
+"time": "12/15 08:31",
+"run": "202612142359",
+"added": 1797292795,
+"url": "https://www.theedgesingapore.com/news/highlight/asian-tech-stocks-may-get-support-oracle-beat",
+"sum_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "晨早新聞重點g20峰會召開習近平籲各國互相成就美股3大指數下跌",
+"keys": [
+"晨早新聞重點g20峰會召開習近平籲各國互相成就美股3大指數下跌"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇭🇰 홍콩",
+"title": "晨早新聞重點｜G20峰會召開 習近平籲各國互相成就／美股3大指數下跌",
+"show": "오전 뉴스 하이라이트｜G20 정상회담 개최, 시진핑 주석, 각국이 공동 성공 촉구/미 3대 주가지수 하락",
+"source": "Now 新聞",
+"src_url": "https://news.now.com",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14UkFFZldON1NWUFQydnZLSjQzZGp0X1dFcHpub1ZkbWRzQ0RONFl0NE42cHR2V2hwTHJZQ0xGUXF4SXNoR1ZTS2p0UEdGRFJSZ053U21XakhLZFhhUzVaQVBB?oc=5",
+"pub": 1797290189.0,
+"time": "12/15 08:16",
+"run": "202612142359",
+"added": 1797292786,
+"url": "https://news.now.com/home/local/player?newsId=673271",
+"sum_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "美債美股賣壓未歇避險買盤使殖利率續探低總體經濟新聞",
+"keys": [
+"美債美股賣壓未歇避險買盤使殖利率續探低總體經濟新聞"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇹🇼 대만",
+"title": "《美債》美股賣壓未歇 避險買盤使殖利率續探低 - 總體經濟 - 新聞",
+"show": "\"미국 채권\" 미국 주식 매도 압력 지속, 안전자산 매수로 수익률이 낮은 수준 유지 - 일반경제 - 뉴스",
+"source": "MoneyDJ",
+"src_url": "https://m.moneydj.com",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc2FkTkVrVTRFSzJKUVpwTWxkX1pqOERlTEFsVWhGQmR4aHZhN0FiZjhlaVltazF6eTgxVkRJb25rdUctc2hHM3VCMWNjb1hhcnlTWU0yMWNEZjRONWJmUEZBcDFoQmFlWUg1SGxaVVFQWFd6SFVDVENoc21ScTdPNHNFZTRlSkk?oc=5",
+"pub": 1797289860.0,
+"time": "12/15 08:11",
+"run": "202612142359",
+"added": 1797292782,
+"url": "https://m.moneydj.com/f1a.aspx?a=a5428ee7-5eb1-46c5-8890-fcfa0b06f98e&c=MB020000",
+"sum": "국내외 실시간 금융뉴스를 빠르게 파악할 수 있도록 전문 금융네트워크 정보서비스를 제공합니다. 대만 주식, 미국 주식, 펀드, 홍콩 주식, 워런트, ETF 및 기타 투자 채널에 대한 독점적인 투자 채널 외에도 독점적이고 전문적인 주식 선택 상품이 있어 쉽게 부자가 되고 금융 전문가가 될 수 있는 기회를 얻을 수 있습니다.",
+"pv": "2e3030f5"
+},
+{
+"key": "netflixstockjumpedinaweekwhenthesp500sankhistorysayswhatcamenexttheother6timesit",
+"keys": [
+"netflixstockjumpedinaweekwhenthesp500sankhistorysayswhatcamenexttheother6timesit"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🌍 세계",
+"title": "Netflix Stock Jumped in a Week When the S&P 500 Sank. History Says What Came Next the Other 6 Times It Happened.",
+"show": "S&P500이 폭락한 일주일 만에 넷플릭스 주가가 급등했다. 역사는 그 다음에 무슨 일이 일어났는지 6번이나 말해줍니다.",
+"source": "The Globe and Mail",
+"src_url": "https://www.theglobeandmail.com",
+"link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWEt4bTRTQ0FyclBDRkpoSW9PY1JUUGpzdFFMRXJiclhpSlY0b3JQM2RlYnJfTzUzV2FDY0c2Y3VLelQzaV9GTE56VlBDTXdNdFFqUHpkWmhyRHlYS3RxWVdkRTltczUtSUFENlBUck40cUZBWXVWZ1pubUdnSjNyQlFteFFNWFJWQ2Fwam1KR0FLWjFOQjhsQ2htVDFVbHIycDcwRTgzWTROR1Zxd1B2dWxXWEpWQlY3SHV1dDZ6b3BrckwwazlzdEZybjdwUHlmQXNCV0hRMkh2WTBkYncxWVJTQkxqdjBscmdQNThmc09LWk1Jcmo2SEpfSVRPLUtQX2NHZkN6WUpXajRoai1xRjJJaHVHNlE?oc=5",
+"pub": 1797289642.0,
+"time": "12/15 08:07",
+"run": "202612142359",
+"added": 1797292796,
+"url_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "강달러에뉴욕증시도급락환율상승압력외환브리핑",
+"keys": [
+"강달러에뉴욕증시도급락환율상승압력외환브리핑"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇰🇷 한국",
+"title": "강달러에 뉴욕증시도 급락…환율 상승 압력[외환브리핑]",
+"show": "강달러에 뉴욕증시도 급락…환율 상승 압력[외환브리핑]",
+"source": "이데일리",
+"src_url": "https://www.edaily.co.kr",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc1E2akVVMy1nMVJ5cFR3Y3NsakxMM3NZeHR3RUhRY3RoMHFzcnl1cVBTU3dMR3lRWGp5OXIxOU9yd0FINWJKS3hYYmlOeWRzdEpGcGdvLWNzaGVBeUxhVUpWS1Z4Tm9tM3RnR0wtYnB0R0Q0a3dseUxJNTE5MXlRQg?oc=5",
+"pub": 1797289494.0,
+"time": "12/15 08:04",
+"run": "202612142359",
+"added": 1797292769,
+"url": "https://www.edaily.co.kr/News/Read?newsId=01843366645678848&mediaCodeNo=257",
+"sum": "미국의 추가 금리 인상 가능성에 달러화가 강세를 보이고 인공지능(AI) 투자 우려로 위험자산 투자심리도 위축되면서 15일 원·달러 환율은 1320원대에서 상승 압력을 받을 전망이다. 반도체 수출기업을 중심으로 한 연말 달러 매도 물량은 환율 상승폭을 제한할 것으로 보..."
+},
+{
+"key": "deutschebankandbofarevealwheretheusstockmarketisheadedin2027",
+"keys": [
+"deutschebankandbofarevealwheretheusstockmarketisheadedin2027"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇺🇸 미국",
+"title": "Deutsche Bank and BofA Reveal Where the US Stock Market Is Headed in 2027",
+"show": "도이체방크와 뱅크오브아메리카는 2027년 미국 증시가 어디로 향할지 밝힙니다.",
+"source": "Yahoo Finance",
+"src_url": "https://finance.yahoo.com",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3pQbHJnazhDQ3ZXQ2pmSkZBQkpYZkRNMFlCTXN5Z3ZwT2JsNjE0MThmVmxpMnU0cVVJcS04ZmEwMGx3QVAyZDQzcUJCMzlKT0k1bVJ5Z2hoTmlFS1VkT2tKU2RZLTBIT0RENENVVXBlUXJ5V1EtdFRNVHBXYzJMWmpkd1NiYUlWTWpneG5pb1I5WWdPTm4ycTJfUjE?oc=5",
+"pub": 1797289200.0,
+"time": "12/15 08:00",
+"run": "202612142359",
+"added": 1797292769,
+"url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-bofa-reveal-where-230000039.html",
+"sum": "모든 주요 월스트리트 은행은 2027년에 미국 증시가 상승할 것으로 예상합니다. 어느 정도까지 상승할지에 대해서는 1,200 지수 포인트 차이가 납니다. S&P500은 금요일 7,066.17로 마감했습니다. 거기에서 도이체방크의 목표 9,000은 27%의 이익을 의미하고 모건스탠리의 8,700은 23%, 뱅크오브아메리카의 7,800은 10%를 의미합니다.",
+"pv": "2e3030f5"
+},
+{
+"key": "美股輝達摔1年半低費半挫耶誕行情恐落空新聞",
+"keys": [
+"美股輝達摔1年半低費半挫耶誕行情恐落空新聞"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇹🇼 대만",
+"title": "《美股》輝達摔1年半低、費半挫耶誕行情恐落空- 新聞",
+"show": "\"미국 주식\" 엔비디아는 1년 반 만에 최저치로 떨어졌고 필라델피아 반도체 지수는 크리스마스 시장을 잃었을 수도 있습니다.",
+"source": "MoneyDJ",
+"src_url": "https://www.moneydj.com",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDZub05pZURpTXA5VHNzSl94RXRET19hU0loN3J5OF9CRGRiRkM1bzgxank4WHpYUlQwRVpVazh2VHpYSm5YZmJRYkhNZ1E3UXhyamxLZDRNX2lQd1R6RVFvRElFNDlMOGcyc1lsclI2MUVubGxyclBibENRNVNGUWRRRk9yWndEcGttMDVZX0hxZw?oc=5",
+"pub": 1797289200.0,
+"time": "12/15 08:00",
+"run": "202612142359",
+"added": 1797292783,
+"url_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "shouldinvestorsbuythedipinindonesianstocks",
+"keys": [
+"shouldinvestorsbuythedipinindonesianstocks"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇸🇬 싱가포르",
+"title": "Should investors buy the dip in Indonesian stocks?",
+"show": "투자자들은 인도네시아 주식 하락세를 매수해야 할까요?",
+"source": "The Business Times",
+"src_url": "https://www.businesstimes.com.sg",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmFlWXhhTUhaSXFpY0RKMVRLXzVSQ2JqaEZSV0ZSRlNtU2lyVEx5WkkxUnZjR2dOTEs5b1Nyc0pLVmFLZTU2dWhlN3NpeHJxcmE2eWhDWk1iRlFuTnNMWFZFNEFkM3hSMlNsZVI4QmN0TmliSTVlTVVXNkZfSzlfb09ycTVBXzlDaTV5dF9jOXU0VmI2YWtF?oc=5",
+"pub": 1797289200.0,
+"time": "12/15 08:00",
+"run": "202612142359",
+"added": 1797292795,
+"url": "https://www.businesstimes.com.sg/opinion-features/should-investors-buy-dip-indonesian-stocks",
+"sum": "상대적으로 낮은 미래수익률은 자카르타의 자본을 매력적으로 보이게 하지만 유동성과 투명성도 고려해야 합니다. The Business Times에서 자세히 읽어보세요.",
+"pv": "2e3030f5"
+},
+{
+"key": "早报深夜美股全线跳水中央财办证监会发声事关资本市场又一半导体股被etf举牌",
+"keys": [
+"早报深夜美股全线跳水中央财办证监会发声事关资本市场又一半导体股被etf举牌"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇨🇳 중국",
+"title": "【早报】深夜，美股全线跳水；中央财办、证监会发声，事关资本市场；又一半导体股被ETF举牌",
+"show": "[모닝포스트] 밤늦게 미국 증시가 전반적으로 급락했다. 중앙재정국과 중국증권감독관리위원회가 자본시장과 관련된 내용을 밝혔습니다. 또 다른 반도체 주식이 ETF에 상장됐다.",
+"source": "财联社",
+"src_url": "https://www.cls.cn",
+"link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE00U1pWdUJ3eGRTR2p2X25iRmtBWTVyeDZHbWlWQ3BwZGNnU2JXdTVIMWRjc2pJNTZPbE94dmtlejlqR2JBVThtSQ?oc=5",
+"pub": 1797288000.0,
+"time": "12/15 07:40",
+"run": "202612142359",
+"added": 1797292773,
+"url": "https://www.cls.cn/detail/2562077",
+"sum": "① 중앙재정국: 중요할 때 조치를 취하고 중앙휘진의 '안정기금' 기능을 충분히 발휘 ② 중국증권감독관리위원회: 시장 안정을 위한 '국가대표' 역할을 강화 ③ 미국 증시는 오르락 내리락 시세를 보였고 3대 지수는 종합적으로 마감했다. ④ 내년부터 일부 소비세 징수 링크가 소매 링크로 이동될 예정이다. ⑤ Kechuang Semiconductor ETF China는 Huahai Qingke를 출시했다. 매크로뉴스 1. 현지시간 12월 14일 오전, 시진핑 국가주석이 마이애미에서 열린 제21차 G20 정상회의에 참석했다. '성장과 규제완화'를 주제로 진행된 정상회담 1단계에서 시진핑 주석은 '세계 경제 성장 촉진을 위한 협력 파트너십 구축'이라는 제목으로 중요한 연설을 했습니다. 시진핑 주석은 G20이 세계경제의 안정자이자 국제협력의 촉매자로서 중요한 역할을 한다고 지적했습니다. 현재 세계경제는 많은 어려움에 직면해 있습니다. G20 회원국들은 마땅한 책임을 보여야 하며 세계 경제를 위한 성장을 추구하고 글로벌 거버넌스를 추진하며 모든 국가 사람들에게 혜택을 주어야 합니다.",
+"pv": "2e3030f5"
+},
+{
+"key": "오라클에안도앤트로픽에열광월가의ai투자공식이렇게바뀌었다",
+"keys": [
+"오라클에안도앤트로픽에열광월가의ai투자공식이렇게바뀌었다"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇰🇷 한국",
+"title": "오라클에 안도·앤트로픽에 열광...월가의 AI 투자 공식 '이렇게' 바뀌었다",
+"show": "오라클에 안도·앤트로픽에 열광...월가의 AI 투자 공식 '이렇게' 바뀌었다",
+"source": "YTN",
+"src_url": "https://www.ytn.co.kr",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQMkVvU0NXaWpMOGpuRlFKdC1PUVktbG8zR2VqWENsWEJSU1RVazVwWTd4N0dydmVERTY3SVJETG9zai14RDhBa21ZdkY4bDlubllBSVZFQzVQMkhPSEE?oc=5",
+"pub": 1797287580.0,
+"time": "12/15 07:33",
+"run": "202612142359",
+"added": 1797292769,
+"url_tried": 1
+},
+{
 "key": "美股業績甲骨文次季業績勝預期雲基建收入倍增",
 "keys": [
 "美股業績甲骨文次季業績勝預期雲基建收入倍增",
@@ -913,6 +1348,26 @@
 "pv": "2e3030f5"
 },
 {
+"key": "서학개미숨통트이나월가내년sp5008500뛴다",
+"keys": [
+"서학개미숨통트이나월가내년sp5008500뛴다"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇰🇷 한국",
+"title": "서학개미 숨통 트이나…월가 \"내년 S&P500 8500 뛴다\"",
+"show": "서학개미 숨통 트이나…월가 \"내년 S&P500 8500 뛴다\"",
+"source": "이데일리",
+"src_url": "https://www.edaily.co.kr",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdk9XRXlYWHFWd2h0V08yRl9XMEpydkl0X280NzJIWEdfdm9PUDB0U1JaQm1wcGhlSFhWUnNaekQwOGRTVHZBcHhPVDdKeExNRFktNkY0V3ZOZ2tFUkN3bWpCc3NqaGc0TFJ1Q05maUZzWmZYZGg5QXdCTmxCd21FWQ?oc=5",
+"pub": 1797286951.0,
+"time": "12/15 07:22",
+"run": "202612142359",
+"added": 1797292769,
+"url": "https://www.edaily.co.kr/News/Read?newsId=01636726645678848&mediaCodeNo=257",
+"sum": "올해 부진한 흐름을 보인 미국 증시가 내년에는 큰 폭으로 반등할 것이라는 월스트리트 주요 투자은행(IB)들의 전망이 나왔다. 매파적 통화정책 기조와 인공지능(AI) 투자 둔화 우려에도 상승 여력이 충분하다는 분석이다. 미국 뉴욕 월스트리트 표지판 모습. (사진=로이..."
+},
+{
 "key": "美股收市美股先升後挫大行紛唱淡英偉達不斷更新",
 "keys": [
 "美股收市美股先升後挫大行紛唱淡英偉達不斷更新"
@@ -930,28 +1385,7 @@
 "run": "202612142246",
 "added": 1797288410,
 "url": "https://inews.hket.com/article/4240723/%E3%80%90%E7%BE%8E%E8%82%A1%E6%94%B6%E5%B8%82%E3%80%91%E7%BE%8E%E8%82%A1%E5%85%88%E5%8D%87%E5%BE%8C%E6%8C%AB%20%E5%A4%A7%E8%A1%8C%E7%B4%9B%E5%94%B1%E6%B7%A1%E8%8B%B1%E5%81%89%E9%81%94%EF%BC%88%E4%B8%8D%E6%96%B7%E6%9B%B4%E6%96%B0%EF%BC%89",
-"sum_tried": 1,
-"pv": "2e3030f5"
-},
-{
-"key": "美股尾市跌幅擴大3大指數跌逾1收市",
-"keys": [
-"美股尾市跌幅擴大3大指數跌逾1收市"
-],
-"count": 1,
-"theme": "🇺🇸 미국 S&P500",
-"region": "🇭🇰 홍콩",
-"title": "美股尾市跌幅擴大 3大指數跌逾1%收市",
-"show": "미국 주식의 손실은 장 후반에 확대되었으며, 3대 지수는 1% 이상 하락했습니다.",
-"source": "香港電台新聞網",
-"src_url": "https://news.rthk.hk",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wdUQyT01ZelJiNG9VaXlrT3FxN3k2aGJhWkc2MmlqUG1fdlBlMVZrcEE1ZjJNUW5oandwcEp3MWJUcTZ5ZXh6ZUlaNVBURmtCaEZVNmpsdWhuckVHUDM4V1U4em1aTlRKV0liZDNVcw?oc=5",
-"pub": 1797286440.0,
-"time": "12/15 07:14",
-"run": "202612142246",
-"added": 1797288411,
-"url": "https://news.rthk.hk/rthk/ch/component/k2/1881535-20261215.htm",
-"sum": "미국 3대 주가지수는 처음에는 상승했다가 하락했으며 장 후반에 손실이 확대되다가 최종적으로 1% 이상 하락하며 마감되었습니다. 지난주 칩과 인공지능(AI) 관련주 매도압력이 이어졌고, 은행주도 약세를 이어갔다. 다우존스 지수는 초반 150포인트 이상 상승해 49,144포인트로 최고치를 기록했습니다. 이후 500포인트 가까이 하락해 최저치인 48,495포인트에 이르렀고, 494포인트 하락한 48,499포인트로 마감했습니다. 쇠퇴...",
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -973,7 +1407,7 @@
 "run": "202612142246",
 "added": 1797288387,
 "url": "https://www.hankyung.com/article/2026121597406",
-"sum_tried": 1
+"sum_tried": 2
 },
 {
 "key": "dowjonesfuturessp500nasdaqnvidiaselloffbutanthropicspacexteslarallyoracleclimbso",
@@ -994,6 +1428,27 @@
 "added": 1797288390,
 "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/",
 "sum": "다우 존스 선물: S&P500, 나스닥 및 엔비디아 주식은 월요일에 매도되었으며 앤트로픽, 스페이스X 및 테슬라는 반등했습니다.",
+"pv": "2e3030f5"
+},
+{
+"key": "重磅预警高盛恐慌指数逼近最大值美股下周恐还有一波大规模抛售",
+"keys": [
+"重磅预警高盛恐慌指数逼近最大值美股下周恐还有一波大规模抛售"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇨🇳 중국",
+"title": "重磅预警！高盛“恐慌指数”逼近最大值：美股下周恐还有一波大规模抛售",
+"show": "큰 경고! 골드만삭스 '공포지수' 최고치에 근접",
+"source": "财联社",
+"src_url": "https://www.cls.cn",
+"link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pOVVWR0FpX2FDWVJUTU5kM1VWX0dMQWx2dnJVUWJ4VmFDejFyVzdLN1Y0VkpiVlZFUEMxeG1DbEppWVY1UTdoeA?oc=5",
+"pub": 1797285569.0,
+"time": "12/15 06:59",
+"run": "202612142359",
+"added": 1797292775,
+"url": "https://www.cls.cn/detail/2540778",
+"sum": "①골드만삭스 트레이딩 부서는 매도 물결이 이른바 시스템 투자자들에게 확산돼 은행의 '패닉 지수'가 9까지 올라 최대값이 10이라고 밝혔다. ②이는 다음 주에 또 한번의 대규모 매도 물결이 있을 것임을 나타냅니다. 차이롄서, 11월 21일(황준지 편집자) 골드만삭스그룹 트레이더들에 따르면 지난 금요일 미국 증시가 폭락하면서 골드만삭스그룹의 '공포지수'가 최고치 부근까지 올라 다음 주에도 대규모 매도세가 이어질 것임을 시사했다. 골드만삭스 트레이딩 부서는 매도세가 이른바 시스템 투자자들에게까지 확산되면서 은행의 '공포 지수'가 9로 올라 최대치가 10이 됐다고 밝혔다. 골드만삭스는 상품 트레이딩 어드바이저스(CTA)를 비롯한 모멘텀 트레이더들이 지난 한 달 동안 570억 달러의 주식을 매도했고, 이들의 미국 주식 포지션은 190억 달러의 순매도 상태로 전환한 것으로 추산하고 있다.",
 "pv": "2e3030f5"
 },
 {
@@ -1038,25 +1493,66 @@
 "pv": "2e3030f5"
 },
 {
-"key": "뉴욕증시오라클실적앞두고짙어진경계감3대지수동반하락",
+"key": "usstocksfallastechfearsfedoutlookcastlongshadow",
 "keys": [
-"뉴욕증시오라클실적앞두고짙어진경계감3대지수동반하락",
-"뉴욕증시1보오라클실적앞두고짙어진경계감3대지수동반하락"
+"usstocksfallastechfearsfedoutlookcastlongshadow"
 ],
 "count": 1,
 "theme": "🇺🇸 미국 S&P500",
-"region": "🇰🇷 한국",
-"title": "[뉴욕증시] 오라클 실적 앞두고 짙어진 경계감…3대 지수 동반 하락",
-"show": "[뉴욕증시] 오라클 실적 앞두고 짙어진 경계감…3대 지수 동반 하락",
-"source": "연합인포맥스",
-"src_url": "https://news.einfomax.co.kr",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NY29FczZ5Q3VtMTd5OXpScUVqd01fMDdPem5WbS16d3RvR1VORkhrN1lSc05DdDlLY0hGUXdoN3E5SXVPMHl6dTNQYXdIbk5XelVSTThmR08zcmEyM1h6SmhiR1J4Y0lKVlVoRWhGYkg?oc=5",
-"pub": 1797283403.0,
-"time": "12/15 06:23",
-"run": "202612142246",
-"added": 1797288387,
-"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449534",
-"sum": "뉴욕증시 3대 주가지수가 동반 하락했다.인공지능(AI) 투자에 대한 불안감이 지속되는 가운데 오라클의 실적 발표를 앞두고 경계감이 고조되면서 주요 주가지수는 장 초반 상승 폭을 모두 반납하고 하락세로 돌아섰다.글로벌 금융시스템에 대한 사이버 공격 우려로 대형 은행주가 동반 약세를 나타낸 점도 증시에 하방 압력을 가했다.14일(미국 동부시간) 뉴욕증권거래소(NYSE)에서 다우존스30산업평균지수는 전장보다 494.33포인트(1.01%) 하락한 48,499.55에 마감했다. 4거래일 연속 내림세다.스탠더드앤드푸어스(S&P) 500지수는"
+"region": "🇺🇸 미국",
+"title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+"show": "기술 공포로 미국 주식 하락, 연준 전망에 긴 그림자 드리워져",
+"source": "WSJ",
+"src_url": "https://www.wsj.com",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
+"pub": 1797284340.0,
+"time": "12/15 06:39",
+"run": "202612142359",
+"added": 1797292770,
+"url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa",
+"sum_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "2027年第一季美股股市摘要",
+"keys": [
+"2027年第一季美股股市摘要"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇭🇰 홍콩",
+"title": "2027年第一季美股股市摘要",
+"show": "2027년 1분기 미국 증시 요약",
+"source": "信報網站",
+"src_url": "https://m.hkej.com",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNy0ybFo2OFpoQmdKR0l6ODc5cHNQU1ExZzFwT0h0ZWJLRW95VE1mTC1ibTdPOWowTVI1TmZyRzlLd3UtM3N4UUJjZGRzTGkxVldIUVJFLXh3Y3pxRG0zcndwVzhMNFFZMFVlSnZWc1VrUEF5RDBqRHJUaEREcDdSb0pETzV2N2t5NlA4V0Qta3I2cFl2Tk5OX0t1SHhaSlNCYjhWUzZ0V3NJVFQyS3ViMEY3cGtpRHZvTS1FeTgzaWNpX3FGWWNzWDF5UVFnQ3lWenBRR0d5UjJKSTVJ?oc=5",
+"pub": 1797284166.0,
+"time": "12/15 06:36",
+"run": "202612142359",
+"added": 1797292787,
+"url_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "usstockssettoreboundasinvestorsbracefororacleearnings",
+"keys": [
+"usstockssettoreboundasinvestorsbracefororacleearnings"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇺🇸 미국",
+"title": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings",
+"show": "투자자들이 오라클 수익을 기대하면서 미국 증시는 반등할 예정",
+"source": "Bloomberg.com",
+"src_url": "https://www.bloomberg.com",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkQ1VllhUTRGQU9sRFNCVXVVRHpfYkMtdVdfV0phUFV6Y2x2ZEpxa3RhSVNVc2V0NHhPSTlnVkVVQ3llLUo5c0pjNGhjNHh5TWE5NS1RZzF6STg2X2pjSzJ5dUJwbU1HN2dxR2ViWjNaR3V2X0RpUVJaNjVDN1FDRE04cU5mcVVVeExVLTl3N1NUUUJlcDVoLXNLVEhYaWVUeVdvTG5uTmV4U3FhUEJHX0V6bjM?oc=5",
+"pub": 1797283961.0,
+"time": "12/15 06:32",
+"run": "202612142359",
+"added": 1797292770,
+"url": "https://www.bloomberg.com/news/articles/2026-12-14/us-stocks-set-to-rebound-as-investors-brace-for-oracle-earnings",
+"sum_tried": 1,
+"pv": "2e3030f5"
 },
 {
 "key": "뉴욕증시하락마감76년만에첫연말4개월연속하락위기",
@@ -1099,28 +1595,6 @@
 "sum": "[뉴욕증권거래소(NYSE) 트레이더 (UPI=연합)]인공지능(AI) 투자와 고금리 장기화를 둘러싼 우려가 지속되면서 뉴욕증시 3대 지수가 현지시간 14일 일제히 1% 넘게 하락했습니다. 이날 뉴욕증권거래소(NYSE)에서 다우존스30 산업평균지수는 전 거래일보다 494.33포인트(1.01%) 내린 48,499.55에 거…"
 },
 {
-"key": "050055美股收盘三大指数高开低走均收跌超1英伟达跌超3创年内新低",
-"keys": [
-"050055美股收盘三大指数高开低走均收跌超1英伟达跌超3创年内新低",
-"美股收盘三大指数跌超1费半重挫3英伟达创一年半新低"
-],
-"count": 1,
-"theme": "🇺🇸 미국 S&P500",
-"region": "🇨🇳 중국",
-"title": "05:00:55【美股收盘：三大指数高开低走均收跌超1% 英伟达跌超3%创年内新低】",
-"show": "05:00:55 [미국 증시 마감: 3대 지수는 고점을 기록했다가 저점으로 이동하여 모두 1% 이상 하락했으며 엔비디아는 3% 이상 하락하여 올해 신저점을 기록했습니다.]",
-"source": "财联社",
-"src_url": "https://www.cls.cn",
-"link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82bHV4UEdjSUhKR2FKaXdLMlZSUGx4Ujhzajg1OTBJRnVienAtQ1ZCYkdyaUZqUHV6dG9pS1JMYnFUdG1naHNMMA?oc=5",
-"pub": 1797282055.0,
-"time": "12/15 06:00",
-"run": "202612142246",
-"added": 1797288394,
-"url": "https://www.cls.cn/detail/2562041",
-"sum": "미국 증시 마감: 3대 지수는 상승세로 출발했다가 하락세를 보이며 모두 1% 이상 하락세로 마감했습니다. 엔비디아는 3% 이상 하락해 올해 최저치를 경신했습니다. 중국 금융통신사(China 차이롄서), 12월 15일, 미국 증시는 상승세로 출발하고 하락세로 움직이며 3대 지수가 종합적으로 마감했습니다. 다우지수는 1.01%, S&P500지수는 1.15%, 나스닥지수는 1.18% 하락했다. 필라델피아 반도체 지수는 3% 이상 하락했으며 대부분의 대형 기술주가 하락했습니다. 메타는 4% 이상 하락했고, 엔비디아는 3% 이상 하락했으며, 마이크로소프트는 2% 이상 하락했고, 애플은 1% 이상 하락했고, 구글도 소폭 하락했다. 테슬라는 3% 이상 상승했고, 스페이스X는 1% 이상 상승했으며, 아마존은 소폭 상승했다. 그 중 엔비디아는 올해 최저치를 경신했습니다. 앤트로픽은 세션 동안 1% 이상 상승하여 새로운 최고치를 기록했습니다. 패러데이 퓨처(패러데이퓨처)는 20% 이상 상승했습니다. 회사는 자동차 사업 전체와 관련 자산을 매각할 계획이다. 스토리지 테마가 상승했다가 하락했습니다. SK하이닉스는 장중 3% 이상 하락했고 거의 3% 상승했습니다. 마이크론은 세션 동안 2% 이상 하락했고 6% 이상 상승했습니다. 샌디스크는 소폭 상승했으며 세션 동안 10% 이상 상승했습니다. 시게이트와 웨스턴디지털은 세션 동안 3% 이상 상승했으며 약 8% 상승했습니다.",
-"pv": "2e3030f5"
-},
-{
 "key": "大摩再喊買美股債市鷹派預期見頂標普獲利明年估增14",
 "keys": [
 "大摩再喊買美股債市鷹派預期見頂標普獲利明年估增14",
@@ -1141,7 +1615,11 @@
 "美股異動武田製藥盤前漲超2新藥orzeyful在美開局強勁美股usstocksquote外圍新聞內容golbalnewscontent",
 "美股異動丨甲骨文盤前漲近3即將發佈財報美股usstocksquote外圍新聞內容golbalnewscontent",
 "高盛標普見底條件尚未齊備美股usstocksquote外圍新聞內容golbalnewscontent",
-"經濟新西蘭11月bnz服務業psi回落至51美股usstocksquote外圍新聞內容golbalnewscontent"
+"經濟新西蘭11月bnz服務業psi回落至51美股usstocksquote外圍新聞內容golbalnewscontent",
+"紐約時報白宮幕後背書促成黃仁勛迴歸英偉達ceo美股usstocksquote外圍新聞內容golbalnewscontent",
+"蘋果無限期推遲手錶ai對話功能美股usstocksquote外圍新聞內容golbalnewscontent",
+"美股跌逾1費半指數大跌3英偉達創一年半新低美股usstocksquote外圍新聞內容golbalnewscontent",
+"谷歌在gemini應用中推出ai智能體美股usstocksquote外圍新聞內容golbalnewscontent"
 ],
 "count": 1,
 "theme": "🇺🇸 미국 S&P500",
@@ -1157,6 +1635,190 @@
 "added": 1797288405,
 "url": "https://news.cnyes.com/news/id/6693487",
 "sum": "윌슨은 S&P500이 급락하고 3주 전에 최저치를 재시험하면서 두 번째 매수 기회가 생겼다고 말했습니다. 그는 미국 2년 만기 국채 금리가 4.89%에서 약 4.78%로 하락했고, 채권시장에는 연준의 매파 성향이 정점에 이르렀다는 점을 지적했다. 모건스탠리는 2027년 S&P500의 이익이 14% 증가할 것으로 추정하지만, 주가에는 5%의 이익 감소가 반영돼 PER이 16배로 낮다.",
+"pv": "2e3030f5"
+},
+{
+"key": "美股業績甲骨文年內累跌逾五成ai巨額投資及債務壓力成財報焦點",
+"keys": [
+"美股業績甲骨文年內累跌逾五成ai巨額投資及債務壓力成財報焦點"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇭🇰 홍콩",
+"title": "美股業績 | 甲骨文年內累跌逾五成，AI巨額投資及債務壓力成財報焦點",
+"show": "미국 주식 실적 | 오라클은 AI에 대한 막대한 투자와 부채 압박이 실적 보고서의 초점이 되면서 한 해 동안 50% 이상 하락했습니다.",
+"source": "etnet 經濟通",
+"src_url": "https://www.etnet.com.hk",
+"link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQdDhqS3hNZUo1cS1yUkw4dEI2eU03RFRDbHluaHByNDFsR0NwdllFRlE0QkJEN2hRU19Mb3NZZEpjOFVESVpTRUtlOE1uNWxHY1p6VTBYRi1vRExmR1F3YlVLaFNPeG11bzFlUFcxRTVzVkxlNUNURFZyMG1DMnAxX2Zib3ZXaDVZd3VrdGVRTzlDV3hFMnpLeml1LUNJMW5Oc0JTbGdGQ0tCcVdObEliVVFDLU5UX0htM1FLYVRrTVZnX1JMSTUwaFFsWGREZ1lmTkZvcFVHVEVxV2dJc2NSZzVwUUhTT0xlU183QXh0QkdsTkhjRTZDckhsQ1hjZ2F3eFBqRGdwM1lUdkowN1dmR3JVMGhReUwxempGZ0RsN2M2TDN1TF9BZUNkZkxDNFBZSE90WXJIbVBtWFVUdEtRUm9ObzdKRU1uTXVOWTBpWGE4UGUzZ1FhUWxoSEVZNFo3UERvT3F1Z1VKbUREZ3Y3bzkyb3h3M0ZDMTVBSkt0NmNVVDdkR2cxVUNxUTBqakdtbnJkY2M0WW9uYkNMOVhlWHNLclhxLTV5OS1ldExZakhYV0R1QmxCUWNoU0F5bHFIdlhqb0w2WFJzZTVzSTJTLWRULWo?oc=5",
+"pub": 1797281040.0,
+"time": "12/15 05:44",
+"run": "202612142359",
+"added": 1797292788,
+"url_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "美股動向美國兩黨議員促盧特尼克嚴查英偉達晶片出口",
+"keys": [
+"美股動向美國兩黨議員促盧特尼克嚴查英偉達晶片出口"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇭🇰 홍콩",
+"title": "美股動向 | 美國兩黨議員促盧特尼克嚴查英偉達晶片出口",
+"show": "미국 증시 동향 | 양당의 미국 국회의원들은 러트닉에게 엔비디아 칩 수출을 엄격하게 조사할 것을 촉구했습니다.",
+"source": "etnet 經濟通",
+"src_url": "https://www.etnet.com.hk",
+"link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOdk1fcFMzV0N4US1hSVBWVy1FNjJOOFBSaVdZSzRVVHl2TGtpVkFHTDEtY1N5LXlJZ2VEWHg1OVNfSVJPaW9lMnlPbWdQYnRydUd1U2Z2WVF1TmtTX0hSYnVZT0hydlBTdmFYVXczU2NXUFVXZDhXeE9xNmhWMlFJNXR0SEZmUFBWeHp2NUJPaXpnVjY1WE1uTTVQbTJGSzdCTXotS0lsZ2wtZE5JcWZ5a0ZvZVhuS1dTcTJveGJ0bURJN2Rfc24yLWFtMnBDOEJvNTNzdXNqY1dLWFN2YkVxT0xOUERmdzBVbVpOV1Qyc2lJMFZJbW5OXzFKU2hzSEw3Q3A1MmYzQktQSERFQktIazNFT0tZa0FyTmxGNnVNOVJoVUt0bFhBek9SV3pWZGIwdV93SHZwLWNOTjZtaTFuMnk4eXdqLUJhWXBxRTRDQ1cxcGF1Y09Wbkg1T0xrS0VMX0ZLZC1QaUJtM0VMTlZiOWRyX1NJa1o0cjl1S3pjaXluRVNzZHNhRkczZTh4ai10dzlTTGVn?oc=5",
+"pub": 1797280080.0,
+"time": "12/15 05:28",
+"run": "202612142359",
+"added": 1797292790,
+"url_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "美股動向stellantis首季削減北美9間工廠產量",
+"keys": [
+"美股動向stellantis首季削減北美9間工廠產量"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇭🇰 홍콩",
+"title": "美股動向 | Stellantis首季削減北美9間工廠產量",
+"show": "미국 증시 동향 | 스텔란티스, 1분기 북미 9개 공장 감산",
+"source": "etnet 經濟通",
+"src_url": "https://www.etnet.com.hk",
+"link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOVTB6TTlZNmExb0phNEJvbTFyZmN5Ym8xYzZRbjFKdmFYMDJvaGp2dGEtOWZ3dGdzV2pXRFFTeEFNRWRBMklnb0Roa20tcGFLUkVIejQ4OGlZR0VJRjRCc1NSaW5IQ0hIWGo2anlLX2dmWW9GUHZGTDlpNHJCSmJUX3JwWlAwQkpfY0o1aXBOaVNnVnlNWnZoSWFtdFZSekotd1VmTmRycXh2enlEQXZwQ250Y1hCUWgwUV8zSVE4OGU1cXZfUkNYT0lLamdIZnJ6WkhQNVQtR0sxVHZacFg5UHBLTjJyWk91RlJiaVRQSURLaDEtTndyZzFrRzBHMWJqYWRkeXJlZWZtT2c3V1BIQmZ2MlFDLTlBQ2puVTRpaFhvWnhNRm04eGx6ZTJIN2ZoSUR0YmJyYks?oc=5",
+"pub": 1797279240.0,
+"time": "12/15 05:14",
+"run": "202612142359",
+"added": 1797292791,
+"url_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "美股動向標指7個月來首現關鍵訊號歷史預示2027年前將迎重大轉折",
+"keys": [
+"美股動向標指7個月來首現關鍵訊號歷史預示2027年前將迎重大轉折"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇭🇰 홍콩",
+"title": "美股動向｜標指7個月來首現關鍵訊號，歷史預示2027年前將迎重大轉折",
+"show": "미국 증시 동향 | S&P500 지수는 7개월 만에 처음으로 핵심 신호를 보여줬고, 역사는 2027년 이전에 주요 전환점이 될 것으로 예상한다.",
+"source": "etnet 經濟通",
+"src_url": "https://www.etnet.com.hk",
+"link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNNEpQTm4tRmg2NnNQWW9mZE14RlNzZTVwY2dLRFJYYkhqRUtKTUpTcHI4LV93enRPQUhVOGhkVHMyaGdQaDVWWXBtMVI4R21xZmM2bGs3WGJYT2hoUS1LZFZvM2EwYmtWeEtIRy1BdE9xX2hhM2JRRFFJNmlkamduTkg0YmJNY0s3Mjd0eGZwNjBIbUFnYUlZM3VrMGZIOHo1NndER0t1WWJWUnlZYmdKWXgzMVNrOGJIRmxkVE03N0c2ZGVsNC03dFNGN0NXTExydHh5X1VMbm9tQzg2cHczOVFaRm9rc0xlVWw4NEIzYmhteWJUVXU1dW0yS0FKQk16b0FfZkpZOWw4Q2R2UEpJUk5TaVZRal93aTU1VWVzdWVEN204MjA3d2tjWW1yWHp2Wk1lQzgySHhZdWZ3WE9TaGpVNllVQ001VTE5Q3BscmRaTEdZNUQ0MklEZ3d1MHJlUEF3cU5xc3lXWkMtUWpLODRNd2lRaHNDNGFBcTJMQkJrV0pCaVZFc1R1MzQyOHZubFljSjcxX3hOZGdvMEVlNUtlTGhMQzI1aFBlcEwwbEN3b2VpY2hCd2t4Vkl5aU1xNWUtbGR2VmtzZw?oc=5",
+"pub": 1797279000.0,
+"time": "12/15 05:10",
+"run": "202612142359",
+"added": 1797292792,
+"url_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "926oflargecapfundmanagerstrailedthesp500over20years",
+"keys": [
+"926oflargecapfundmanagerstrailedthesp500over20years"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇺🇸 미국",
+"title": "92.6% of Large-Cap Fund Managers Trailed the S&P 500 Over 20 Years",
+"show": "대형 펀드매니저의 92.6%가 20년 동안 S&P500을 추종했습니다.",
+"source": "Yahoo Finance",
+"src_url": "https://finance.yahoo.com",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcERRYzNwcjgwd2hXZFNqVkcyM3BHNDRwY3VFbDNZYzhmSm8yY0d2TkNDc2R4cnpOVU0zYUE3WllUU3FIUnJYcEhHdF8xSlBUdTZVZ0VVLUFJYU5xeDdRdEpkTnlTYVQyNG83a3p5aEJqV2xzYUU0cFl3eF9DREZTMHYwQUtPTWdzYV85aA?oc=5",
+"pub": 1797277202.0,
+"time": "12/15 04:40",
+"run": "202612142359",
+"added": 1797292770,
+"url": "https://finance.yahoo.com/markets/stocks/articles/92-6-large-cap-fund-194002639.html",
+"sum": "20년 동안의 데이터에 따르면 전문 지식에 비용을 지불하면 대부분 성과가 저조해집니다.",
+"pv": "2e3030f5"
+},
+{
+"key": "usstockssliptostarttheweek",
+"keys": [
+"usstockssliptostarttheweek"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇺🇸 미국",
+"title": "U.S. Stocks Slip to Start the Week",
+"show": "미국 증시가 하락하며 한 주를 시작했습니다.",
+"source": "WSJ",
+"src_url": "https://www.wsj.com",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2JxVllTN0JQd0ItN0t3UkNtSmNfRFhrbnlubXNZMFlDRzlLbEFlMGt3QmlxaFc0ZWRVSzlUREhRRkZxT1J4MG9lSE5vcE9ybHZVRndoZkJCYmhrS0dxMUFDMGdKeVJNOC1sdmUwTV9mdHI3WndMbXRSaHdoczVpSmh1Nk04Z00wVUFuWm5fdWl0NU5JR25rLXd5UUxuNm0yQWU3N2haYU5xTGtMMmZqaA?oc=5",
+"pub": 1797276420.0,
+"time": "12/15 04:27",
+"run": "202612142359",
+"added": 1797292771,
+"url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38",
+"sum_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "已開發歐洲回流擴大美股基金吸金連四周下滑日報",
+"keys": [
+"已開發歐洲回流擴大美股基金吸金連四周下滑日報"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇹🇼 대만",
+"title": "已開發歐洲回流擴大美股基金吸金連四周下滑- 日報",
+"show": "유럽발 수익률 흐름은 4주 연속 하락세를 보인 미국 주식형 펀드의 자금 유치 규모를 확대하기 위해 전개됐다.",
+"source": "工商時報",
+"src_url": "https://www.ctee.com.tw",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsWDVtcm1LcnlDWGtiYlMtc2Itb0REakMwX3pFODliakd3bllwQzJ0eGM5eHRKWWZMVElkS19HZmJuVTNScEdkUzNYdl81bDI3SEtZV2xocDFZLV9LVXNZ?oc=5",
+"pub": 1797274800.0,
+"time": "12/15 04:00",
+"run": "202612142359",
+"added": 1797292783,
+"url_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "meta大當機歐亞美哀號美股動態國際",
+"keys": [
+"meta大當機歐亞美哀號美股動態國際"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇹🇼 대만",
+"title": "Meta 大當機 歐亞美哀號 | 美股動態 | 國際",
+"show": "메타 크래시, 유럽, 아시아, 미국의 통곡 | 미국 증시 동향 | 국제",
+"source": "經濟日報",
+"src_url": "https://money.udn.com",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sbzF2WEdRVlBsal9MVGphWnR3UGRKRmxPVUdVbzJzNS0ydGZ4OHpCd2Q4d0NLb2lvbXVKQklMbENWd1lrRW9lV01ob0JUWlAwa2RQX3ZNVUx3MFRr?oc=5",
+"pub": 1797270745.0,
+"time": "12/15 02:52",
+"run": "202612142359",
+"added": 1797292784,
+"url": "https://money.udn.com/money/story/123398/9940036",
+"sum": "메타플랫폼은 지난 14일 아시아, 유럽, 미국 등에서 큰 폭의 폭락을 겪으며 수천 명의 사용자가 인스타그램, 페이스북, AI 에이전트 뮤즈 등을 이용할 수 없게 됐다. 메타는 이제 정상으로 돌아왔다고 밝혔다.",
+"pv": "2e3030f5"
+},
+{
+"key": "美股盘前丨股指期货齐涨特斯拉fsd订阅地区名单新增中国",
+"keys": [
+"美股盘前丨股指期货齐涨特斯拉fsd订阅地区名单新增中国"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇨🇳 중국",
+"title": "美股盘前丨股指期货齐涨 特斯拉FSD订阅地区名单新增中国",
+"show": "미국 증시 사전시장 | 주가 지수 선물 상승, 테슬라 FSD 구독 지역 목록에 중국 추가",
+"source": "第一财经",
+"src_url": "https://www.yicai.com",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16am9ZUWR5UDNZYVJGeGpKVGtsNzB2aTNfN0Zmd09uZEVqUy1lWE9BSmlZSVJCRXdjVmw4ZUNkRUJHUFppanh4NkZZLTl5eFV6cXVF?oc=5",
+"pub": 1797270306.0,
+"time": "12/15 02:45",
+"run": "202612142359",
+"added": 1797292775,
+"url": "https://www.yicai.com/news/103481992.html",
+"sum_tried": 1,
 "pv": "2e3030f5"
 },
 {
@@ -1184,6 +1846,27 @@
 "pv": "2e3030f5"
 },
 {
+"key": "调查逾八成经济学家预计美联储本周加息明年3月底前有望再出手",
+"keys": [
+"调查逾八成经济学家预计美联储本周加息明年3月底前有望再出手"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇨🇳 중국",
+"title": "调查：逾八成经济学家预计美联储本周加息 明年3月底前有望再出手！",
+"show": "설문 조사: 경제학자의 80% 이상이 연준이 이번 주와 내년 3월 말 전에 다시 금리를 인상할 것으로 예상합니다!",
+"source": "财联社",
+"src_url": "https://www.cls.cn",
+"link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PRXFTMjJMVXpldlgzeFVJNXdiMVlrdGJENjdxXzhwQm1HdHFVd2poeEIyekN5a1NpQy1Xb0dFZnRDRjc3MWRrQQ?oc=5",
+"pub": 1797267058.0,
+"time": "12/15 01:50",
+"run": "202612142359",
+"added": 1797292776,
+"url": "https://www.cls.cn/detail/2483155",
+"sum": "① 인플레이션이 여전히 완고하다는 것을 보여주는 지난 금요일 공식 미국 CPI 데이터의 영향을 받은 최근 업계 조사에 따르면, 이번 달 금리를 동결하지 않겠다는 이전의 상대적 주류 연준의 약한 합의는 \"붕괴를 선언\"했습니다. ② 현재 조사에 참여한 대부분의 경제학자들은 연준이 수요일에 금리 인상을 발표하고 내년 3월 말 이전에 적어도 한 번 금리를 인상할 것이라고 믿고 있습니다. 차이롄서, 9월 15일(편집자 Xiaoxiang) 인플레이션이 여전히 완고하다는 것을 보여주는 지난 금요일 공식 미국 CPI 데이터의 영향을 받은 최근 업계 조사에 따르면, 이전에는 상대적으로 주류였던 연준이 이번 달 금리를 동결하지 않겠다는 강력한 합의가 \"붕괴를 선언\"했습니다. 조사에 참여한 대부분의 경제학자들은 현재 연준이 수요일에 금리 인상을 발표하고 내년 3월 말 이전에 적어도 한 번 더 금리 인상을 발표할 것으로 믿고 있습니다.",
+"pv": "2e3030f5"
+},
+{
 "key": "051014甲骨文美股盘后涨超4",
 "keys": [
 "051014甲骨文美股盘后涨超4"
@@ -1201,7 +1884,7 @@
 "run": "202612142246",
 "added": 1797288396,
 "url": "https://www.cls.cn/detail/2562045",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -1222,7 +1905,7 @@
 "run": "202612142246",
 "added": 1797288417,
 "url": "https://www.theedgesingapore.com/news/us-stocks/us-stocks-rise-investors-await-oracle-results-economic-data",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -1243,7 +1926,7 @@
 "run": "202612142246",
 "added": 1797288418,
 "url": "https://www.reuters.com/legal/legalindustry/pepsico-shares-climb-potential-ceo-shakeup-fuels-turnaround-hopes-2026-12-14/",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -1289,26 +1972,6 @@
 "pv": "2e3030f5"
 },
 {
-"key": "마켓톡스오펜하이머내년말sp500지수전망치8550",
-"keys": [
-"마켓톡스오펜하이머내년말sp500지수전망치8550"
-],
-"count": 1,
-"theme": "🇺🇸 미국 S&P500",
-"region": "🇰🇷 한국",
-"title": "[마켓톡스]오펜하이머 \"내년 말 S&P500지수 전망치 8550\"",
-"show": "[마켓톡스]오펜하이머 \"내년 말 S&P500지수 전망치 8550\"",
-"source": "이데일리",
-"src_url": "https://www.edaily.co.kr",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2ItU09Iek94SGZxWm1IcldxaG1qbDktSEc5YkRkRTloM0FQZTJwd08tQjAzbHNsU3I4WGJlQWw3X0RpaDJJVU1HY0liRnBjckZYMktBcWNyTERVLW5fRHFJZGNpM2ZJMGZFXzZ6Q1kya3A1bFQ0TUFqWEo4TXotbw?oc=5",
-"pub": 1797260995.0,
-"time": "12/15 00:09",
-"run": "202612142246",
-"added": 1797288387,
-"url": "https://www.edaily.co.kr/News/Read?newsId=01088966645678848&mediaCodeNo=257",
-"sum": "오펜하이머가 내년 말까지 스탠더드앤드푸어스(S&P)500지수가 현재 수준에서 두 자릿수 상승률을 기록할 수 있다고 전망했다. 14일(현지시간) 오펜하이머는 내년 말 S&P500지수 목표치를 8550으로 제시했다. 이는 전 거래일 종가 대비 약 21% 상승 가능한 수..."
-},
-{
 "key": "uswallstreetopensmutedasaisectorseesawsafterlosses",
 "keys": [
 "uswallstreetopensmutedasaisectorseesawsafterlosses"
@@ -1330,6 +1993,25 @@
 "pv": "2e3030f5"
 },
 {
+"key": "뉴욕증시자금조달우려발ai관련주등락에도소폭상승출발",
+"keys": [
+"뉴욕증시자금조달우려발ai관련주등락에도소폭상승출발"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇰🇷 한국",
+"title": "뉴욕증시, 자금 조달 우려발 AI 관련주 등락에도 소폭 상승 출발",
+"show": "뉴욕증시, 자금 조달 우려발 AI 관련주 등락에도 소폭 상승 출발",
+"source": "Chosunbiz",
+"src_url": "https://biz.chosun.com",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcHN4OU1hd21qSUUwdVIzM3ItMG9mUktJVHRLbDNHNml5Mlo0M29uSndwUUJYSXA1bG1qX0tVeXdseWgyOFhqSkU2N0R2anNsYUh5UmJMUEpueWlubV9CbmFmTVN6TTItUkFmQUlhUkFrbWVtTmJwck1PMWZLY3dvX0ZIa3lHOWZrUUsyczcxOS1PN1dKem9FVVFkYU5OQdIBsgFBVV95cUxPUW45d0NzWXIxUHRvandidjRiZU5tZi1vMk8zMmpiWHFoT20zX01TelBZY1gzYW9xTmk2ME8tTjNqTFhOcDJXcTNSbFl3S1F3ejRTTlVOc1hoUnVPb2tfSm1ici03MW1FMk9SSjBGeXNCSklmT09vY2NBdVlXQXA5aDVKdnNBVWJ5TGdyV3FpYktwRmpEVzdKc3dRZE9FRkxxeHVWUHctZnMyMWd0enJ2NDRn?oc=5",
+"pub": 1797259560.0,
+"time": "12/14 23:46",
+"run": "202612142359",
+"added": 1797292769,
+"url_tried": 1
+},
+{
 "key": "美股存储板块走高闪迪涨超6",
 "keys": [
 "美股存储板块走高闪迪涨超6"
@@ -1347,7 +2029,7 @@
 "run": "202612142246",
 "added": 1797288397,
 "url": "https://www.jiemian.com/article/15446418.html",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -1390,6 +2072,27 @@
 "added": 1797288416,
 "url": "https://s.kabutan.jp/news/n202612141166/",
 "sum": "【당 사이트에서 제공하는 정보에 대해】 당 사이트 「주탐(카부탄)」에서 제공하는 정보는 투자 권유 또는 투자에 관한 조언을 하는 것을 목적으로 하고 있지 않습니다. 투자 결정은 자신의 판단으로 이루어지도록 부탁드립니다. 당 사이트에 있어서의 데이터는, 도쿄 증권 거래소, 오사카 거래소, 나고야 증권 거래소, JPX 총연, 재팬 넥스트 증권, 도지마 거래소, China Investment Information Services, CME Group Inc. 등으로부터의 정보의 제공을 받고 있습니다. 닛케이평균주가의 저작권은 일본경제신문사에 귀속됩니다.",
+"pv": "2e3030f5"
+},
+{
+"key": "美股收盘科技重挫纳指跌超2红利能源巨头再创新高",
+"keys": [
+"美股收盘科技重挫纳指跌超2红利能源巨头再创新高"
+],
+"count": 1,
+"theme": "🇺🇸 미국 S&P500",
+"region": "🇨🇳 중국",
+"title": "美股收盘：科技重挫纳指跌超2% 红利、能源巨头再创新高",
+"show": "미국 증시 마감: 기술 하락, 나스닥 지수 2% 이상 하락, 배당금, 에너지 거대 기업이 신기록 달성",
+"source": "财联社",
+"src_url": "https://www.cls.cn",
+"link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FVjZ6SUdpZnlzNDRpeEZ5a0hSWXZrS0FjVFd4dUc0YklzTWc5Y0UyQmdiMEZLZHRMcUQ1VkxGN1ZjZDI0MGNnLQ?oc=5",
+"pub": 1797259127.0,
+"time": "12/14 23:38",
+"run": "202612142359",
+"added": 1797292778,
+"url": "https://www.cls.cn/detail/2507375",
+"sum": "① 젠슨 황은 시장을 위로했습니다. 모든 것이 지나갈 것입니다. ② 필라델피아 반도체 지수는 2008년 이후 가장 긴 연속 하락세를 기록했습니다. ③ '미국산 마오타이' 코카콜라가 최고치를 경신했다. ④ 애플의 폴더블 스크린은 첫날 사전예약을 받고 내년까지 출하가 예정돼 있다. 차이롄서, 10월 17일(편집자 스정청) 어젯밤과 오늘 아침, 미국 증시를 다시 기술주 매도세가 휩쓸었고, 나스닥 지수는 2% 이상 하락했습니다. 동시에, 유가 상승은 에너지 부문을 뒷받침했고, 안전자산 자금은 제약, 소매업과 같은 방어 대상에 계속해서 쏟아졌습니다. 마감 기준 S&P500 지수는 1.09% 하락한 7659.44포인트를 기록했습니다. 나스닥 종합지수는 2.14% 하락한 26140.03포인트를 기록했습니다. 다우존스 산업평균지수는 0.34% 하락한 52002.41포인트를 기록했습니다. S&P와 나스닥도 금요일에 다시 50일 이동평균선 아래로 떨어졌습니다.",
 "pv": "2e3030f5"
 },
 {
@@ -2276,7 +2979,7 @@
 "run": "202612142246",
 "added": 1797288418,
 "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -3443,7 +4146,8 @@
 {
 "key": "美股收盘三大指数小幅收涨甲骨文现金流指引提振ai云计算股",
 "keys": [
-"美股收盘三大指数小幅收涨甲骨文现金流指引提振ai云计算股"
+"美股收盘三大指数小幅收涨甲骨文现金流指引提振ai云计算股",
+"美股收盘pce通胀略超预期三大指数小幅收跌市场静待更多政策信号"
 ],
 "count": 1,
 "theme": "🇺🇸 미국 S&P500",
@@ -4111,27 +4815,6 @@
 "pv": "2e3030f5"
 },
 {
-"key": "usopenstariffprobesintoimportedbatteriesstoragesystems",
-"keys": [
-"usopenstariffprobesintoimportedbatteriesstoragesystems"
-],
-"count": 3,
-"theme": "🔋 2차전지",
-"region": "🇺🇸 미국",
-"title": "US opens tariff probes into imported batteries, storage systems",
-"show": "미국, 수입 배터리, 저장 시스템에 대한 관세 조사 시작",
-"source": "Reuters",
-"src_url": "https://www.reuters.com",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUJWRE5kYThhdzY2YmpwY09pTVZrdzAxejN3V20xVHl3NkdvdW5NcjE5Z09uUVR1UkJCaUMxUkZQMlNVTU5Va2N4QldEYWI4bzhGVHBrbnNuWnQzQjJ0ZHJPMXJOdHF2d2h0cDIyZXdRamxWblpyNkotUW5RZF9wNXNLNndUMUpGUFZrbGFmNndYV3hrRmc0NTBqaU92ZjFTM0pDZW96UGpYZlE?oc=5",
-"pub": 1797030549.0,
-"time": "12/12 08:09",
-"run": "202612120111",
-"added": 1797037954,
-"url": "https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/",
-"sum_tried": 2,
-"pv": "2e3030f5"
-},
-{
 "key": "피지티코스닥상장추진이차전지전해질생산능력두배확대",
 "keys": [
 "피지티코스닥상장추진이차전지전해질생산능력두배확대",
@@ -4198,6 +4881,47 @@
 "pv": "2e3030f5"
 },
 {
+"key": "모닝리포트반도체숨고르기바이오이차전지순환매전망",
+"keys": [
+"모닝리포트반도체숨고르기바이오이차전지순환매전망"
+],
+"count": 1,
+"theme": "🔋 2차전지",
+"region": "🇰🇷 한국",
+"title": "[모닝 리포트] \"반도체 숨 고르기…바이오·이차전지 순환매 전망\"",
+"show": "[모닝 리포트] \"반도체 숨 고르기…바이오·이차전지 순환매 전망\"",
+"source": "뉴스핌",
+"src_url": "https://www.newspim.com",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VHZyNlp5ZDJ2OUR5RVpVeElkUlJaaW9FaTRtTjVXSVE4b1lXNmVfWDNEWEpjRVg5dGlEbjVqRkc4bGl4NFJ5YXpkYjlmVzRwY2JaMnVLanhGNGxi?oc=5",
+"pub": 1797290280.0,
+"time": "12/15 08:18",
+"run": "202612142359",
+"added": 1797292818,
+"url": "https://www.newspim.com/news/view/20261215000051",
+"sum": "[서울=뉴스핌] 양태훈 기자 = 키움증권은 15일 국내 증시가 미국 기술주 약세와 오라클의 실적 발표 이후 시간외 주가 변동성 확대, 주중 주요 이벤트에 대한 경계심리 등으로 상승폭이 제한될 것으로 전망했다.반도체와 정보기술(IT) 하드웨어 등 인공지능(AI)"
+},
+{
+"key": "catlceojoinswaveofdonationsamidbeijingseducationpush",
+"keys": [
+"catlceojoinswaveofdonationsamidbeijingseducationpush"
+],
+"count": 1,
+"theme": "🔋 2차전지",
+"region": "🇸🇬 싱가포르",
+"title": "CATL CEO joins wave of donations amid Beijing’s education push",
+"show": "CATL CEO, 베이징의 교육 추진 속에 기부 물결에 합류",
+"source": "South China Morning Post",
+"src_url": "https://www.scmp.com",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYjFqNnlXSHJ4SmxZMk5TT2JIa1BocVg3S3ZVcmxzaUdtc3hzTmNDdGtUVmE2UU80RzNGcDFob0lCOTZ5bjBleEVPTkpOSUdycUItTElZOHA0MnRzM0lEbG1NbUhUSm53Uk5OaXdzdElMUkFnem83c2ZRMVFyZlR1bW12cl9NWDQ5cTNPclNET2NwWXNvMzFQOXJVQ0V4WEdfT2xieGxNSzRpWG9ObFczdWZ6MjdBbWdVX0RXNHdXTTlram5Wa0I4VnFBcXRIOVdBTTNBM0Y4ONIB1wFBVV95cUxNNHp5SHlJdFpER0c4ZEhHUjFGdUQyV2NRVl8zaVIxVGN6ZDc5eGluMWJsUDVLbkdYQzhjV3JzWWtucW5TZEU3MXh4Z1dKSU1laks0elFldGRmS3VNd2ZBa09RQ2cyckVLVTdqWnB4OFFvemVsN3Bkb3pFMVJOa2VlVmU1WUtUaWt1cllXOGYzMkJ2XzNOU0Iwei1PM2lNeWNENmNIb0JyWTNJZTNvSzk1aHlmSlc2S3ozcEg0bnhHdmxWYXo3YlNqUUpQRmk2SnNaM1QzMmE2WQ?oc=5",
+"pub": 1797289210.0,
+"time": "12/15 08:00",
+"run": "202612142359",
+"added": 1797292819,
+"url": "https://www.scmp.com/business/money/wealth/article/3378028/catl-ceos-gift-joins-wave-education-support-beijing-prioritises-home-grown-talent",
+"sum": "쩡위췬은 Nongfu Spring 창립자를 따라 교육에 주식을 기부했는데, 이는 미국의 억만장자들이 트럼프 계좌로 기부한 것과는 극명한 대조를 이룹니다.",
+"pv": "2e3030f5"
+},
+{
 "key": "indiaaheadofchinausinglobalevbatterymakersracebutthereisafundingcatch",
 "keys": [
 "indiaaheadofchinausinglobalevbatterymakersracebutthereisafundingcatch"
@@ -4215,7 +4939,7 @@
 "run": "202612142246",
 "added": 1797288440,
 "url": "https://auto.economictimes.indiatimes.com/news/industry/india-ahead-of-china-us-in-global-ev-battery-makers-race-but-there-is-a-funding-catch/136731494",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -4299,7 +5023,7 @@
 "run": "202612142246",
 "added": 1797288440,
 "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
-"sum_tried": 1,
+"sum_tried": 2,
 "pv": "2e3030f5"
 },
 {
@@ -4548,26 +5272,6 @@
 "url": "https://www.caixinglobal.com/2026-12-14/catl-starts-making-batteries-at-new-indonesia-plant-102515176.html",
 "sum": "연간 용량이 6.9기가와트시인 6억 7천만 달러 규모의 이 공장은 광물 자원을 국내 제조 산업으로 전환하려는 동남아시아 국가의 노력을 발전시킵니다.",
 "pv": "2e3030f5"
-},
-{
-"key": "에이치와이티씨이차전지금형공급계약해지미이행잔여금액58억원",
-"keys": [
-"에이치와이티씨이차전지금형공급계약해지미이행잔여금액58억원"
-],
-"count": 1,
-"theme": "🔋 2차전지",
-"region": "🇰🇷 한국",
-"title": "에이치와이티씨, 이차전지 금형 공급계약 해지…미이행 잔여금액 58억 원",
-"show": "에이치와이티씨, 이차전지 금형 공급계약 해지…미이행 잔여금액 58억 원",
-"source": "파이낸스투데이",
-"src_url": "https://www.fntoday.co.kr",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BS3ZDVGdkNlgtV3hDeDJ1aGpvekFWU1BoN1c2MGpGTkJTZU9GcVNXOV9UN002S0hieVVmTFAyVFVkOW9RRy1oX0ZlZjdnaWQyUHJfMXlVc1dZNW81a0dGa2ViNkNZTzdPQlVUYw?oc=5",
-"pub": 1797227805.0,
-"time": "12/14 14:56",
-"run": "202612140658",
-"added": 1797231551,
-"url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406662",
-"sum": "코스닥 상장사 에이치와이티씨(148930)가 HLBMA LLC와 체결한 이차전지 제조용 노칭금형 및 부품 공급계약의 미이행 잔여 물량을 합의 해지했다고 14일 공시했다. 해지금액은 58억 8,955만 원으로, 2023년 말 연결재무제표 기준 최근 매출액 406억 2,853만 9,637원의 14.50%에 해당한다. 해지금액은 부가가치세를 제외한 금액이며, 이미 발행된 개별 발주서(PO)의 최종 정산 결과에 따라 일부 변동될 수 있다. 이번 해지는 2024년 10월 10일 공시한 공급계약의 잔여 물량에 대한 것이다. 총 계약금액은 65"
 },
 {
 "key": "锂电与储能需求共振行业有望进入新一轮增长周期新能源etf嘉实159875一键布局新能源龙头",
@@ -4930,26 +5634,6 @@
 "pv": "2e3030f5"
 },
 {
-"key": "lg화학전기차뜯어소재탐구고객사초청행사개최",
-"keys": [
-"lg화학전기차뜯어소재탐구고객사초청행사개최"
-],
-"count": 1,
-"theme": "🔋 2차전지",
-"region": "🇰🇷 한국",
-"title": "LG화학, 전기차 뜯어 소재 탐구…고객사 초청 행사 개최",
-"show": "LG화학, 전기차 뜯어 소재 탐구…고객사 초청 행사 개최",
-"source": "지디넷코리아",
-"src_url": "https://zdnet.co.kr",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4Y19WQV9DNW1OYUZabTdDenp2WFdqNmlJa0FRTWVjNThFczFXSGdtZmhZeEdWNW4zNkFJbEJqbW1XZFJLaGYxRmh4cnAwZ1c5c1BHZmtR?oc=5",
-"pub": 1797126128.0,
-"time": "12/13 10:42",
-"run": "202612130357",
-"added": 1797134311,
-"url": "https://zdnet.co.kr/view/?no=20261213103400",
-"sum": "LG화학이 고객사를 초청해 글로벌 전기차를 함께 통째로 뜯어보며, 차세대 전기차에 필요한 소재를 고민하는 시간을 가졌다.LG화학은 10일 경기 오산 CS캠퍼스에서 국내외 고객사 관계자 70여명이 참석한 가운데 '제2회 오픈 티어다운 컨퍼런스'를 열었다고 12일 밝..."
-},
-{
 "key": "조정장세속소외업종반짝k팝바이오2차전지etf반등",
 "keys": [
 "조정장세속소외업종반짝k팝바이오2차전지etf반등",
@@ -5095,26 +5779,6 @@
 "url": "https://www.jiemian.com/article/15439165.html",
 "sum": "ST Guosheng의 태양광 자회사 3곳은 생산을 재개하지 않았습니다. ST Guosheng은 12월 11일 저녁에 회사의 주가가 2026년 12월 9일부터 12월 11일까지 3거래일 연속 20% 이상 하락했다고 발표했는데, 이는 주식 거래의 비정상적인 변동이었습니다. 회사의 태양광 사업 부문 주요 자회사인 Anhui Guosheng New Energy, Jiangsu Guosheng New Energy, Anhui Yuchen New Energy는 진행 중인 생산 주문이 없어 2026년 9월 8일에 생산을 중단했습니다. 본 발표일 현재 위에 언급된 자회사의 운영은 공식적으로 생산을 재개하지 않았습니다. 2026년 12월 9일, 회사의 주식은 상하이 증권 거래소에서 시행한 기타 위험 경고를 받았습니다. 기타 위험경고가 시행된 후 해당 회사의 주식은 위험경고판에서 거래되었습니다. 또한 당사의 지배주주인 국성에너지가 보유하고 있는 당사의 주식은 질권, 동결, 동결대기자명단, 사법부 표시 등에 관여되어 있어 향후 사법처분 대상이 될 가능성도 배제할 수 없으며, 당사의 지배력 안정성에 영향을 미칠 수 있는 위험이 있습니다.",
 "pv": "2e3030f5"
-},
-{
-"key": "배터리공장87시간올스톱사이버공격반도체등향한다면",
-"keys": [
-"배터리공장87시간올스톱사이버공격반도체등향한다면"
-],
-"count": 1,
-"theme": "🔋 2차전지",
-"region": "🇰🇷 한국",
-"title": "배터리 공장 87시간 올스톱…사이버 공격, 반도체 등 향한다면?",
-"show": "배터리 공장 87시간 올스톱…사이버 공격, 반도체 등 향한다면?",
-"source": "머니투데이",
-"src_url": "https://www.mt.co.kr",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZLTR6VFZJcEJXb3djaTVKRXoyaGw1bWF4Zmk1RDRvTE9fTUdZcFJnZ3VoSHpsSjhNOHdVblV6Ri1pcGM2S2x4bnBQZ2haNUhObVVBRU9TcFZVOHpWaHhHaDlrUTlBUGowQ1NnWNIBckFVX3lxTE9WaTdzRGM1NmlrdTdYRzVEdHFXN2h6VXhPX2pWanVaV0VxbzkxRWMzMmhoWkVCcU1yWWJZR1JyeVVzYUQ4RXAxVmMwbm04SjRyc0tSVGpwOTVwcTVzWmF0eHg4bWtSLUdFbDlLbHk4WjBpUQ?oc=5",
-"pub": 1797030000.0,
-"time": "12/12 08:00",
-"run": "202612120001",
-"added": 1797033794,
-"url": "https://www.mt.co.kr/industry/2026/12/12/2026121114475742268",
-"sum": "지난 6일 오전 4시30분쯤 LG에너지솔루션의 온라인 시스템은 랜섬웨어로 추정되는 사이버 공격을 받았다. 7일 LG에너지솔루션은 \"글로벌 생산시설의 생산활동 중단을 결정했다\"고 공시하기에 이르렀다."
 },
 {
 "key": "美수입배터리등국가안보조사착수對중국추가관세포석",
@@ -5299,6 +5963,47 @@
 "pv": "2e3030f5"
 },
 {
+"key": "钠离子电池产业化按下加速键",
+"keys": [
+"钠离子电池产业化按下加速键"
+],
+"count": 1,
+"theme": "⚡ 전고체배터리·ESS",
+"region": "🇨🇳 중국",
+"title": "钠离子电池产业化按下“加速键”",
+"show": "나트륨이온전지 산업화, '가속버튼' 누른다",
+"source": "Jiemian.com",
+"src_url": "https://www.jiemian.com",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wMko4SkdMaHp1cUlFcDhPbFZ4T1k3X01mY1dDLTdaT1U3TE8zN1JJSjk2bW04VlJjVGdrZlBMNUVUQy1kX1hVLXhiRWlZZjRRZHdqZzlVVk0?oc=5",
+"pub": 1797290820.0,
+"time": "12/15 08:27",
+"run": "202612142359",
+"added": 1797292828,
+"url_tried": 1,
+"pv": "2e3030f5"
+},
+{
+"key": "储能出货火热30余家上市公司晒订单",
+"keys": [
+"储能出货火热30余家上市公司晒订单"
+],
+"count": 1,
+"theme": "⚡ 전고체배터리·ESS",
+"region": "🇨🇳 중국",
+"title": "储能出货火热 30余家上市公司晒订单",
+"show": "에너지 저장장치 출하량은 30개 이상의 상장 기업이 주문하는 등 호황을 누리고 있습니다.",
+"source": "证券时报",
+"src_url": "https://www.stcn.com",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jVWdNdTdUbTM5OU9BUENuV3YtakF1aDZTZ0dpUjVCc3AyYVFwZmFIM0owdUFTZ2NnN2k1cl9GeUxvQ2hLUzB4UUt1NTM3RVk3dUd6ZnVjR2NyRVkw?oc=5",
+"pub": 1797289020.0,
+"time": "12/15 07:57",
+"run": "202612142359",
+"added": 1797292829,
+"url": "https://www.stcn.com/article/detail/4380899.html",
+"sum_tried": 2,
+"pv": "2e3030f5"
+},
+{
 "key": "三星sdi再添10gwh儲能訂單美國廠產線轉向ess",
 "keys": [
 "三星sdi再添10gwh儲能訂單美國廠產線轉向ess"
@@ -5358,8 +6063,8 @@
 "run": "202612141314",
 "added": 1797254121,
 "url": "https://www.stcn.com/article/detail/4380716.html",
-"sum": "인민일보가 주최하는 증권시보, 증권시보 네트워크는 증권시장의 권위 있는 정보공개 매체이자 중국 자본시장의 중요한 정보공개 플랫폼입니다. 타임스 익스프레스, 주식시장 뉴스, 금융정보, 펀드순자산, 채권, 선물, 상장회사 공지사항 등 풍부한 컨텐츠로 금융 및 증권정보를 24시간 365일 제공하여 사용자에게 종합적이고 최신의 금융정보를 제공합니다. 세워짐",
-"pv": "2e3030f5"
+"pv": "2e3030f5",
+"sum_tried": 2
 },
 {
 "key": "tessengineeringdelivers163mwhofgridbatterystorage",
@@ -5990,27 +6695,6 @@
 "pv": "2e3030f5"
 },
 {
-"key": "scatechasreachedfinancialcloseandstartsconstructionofbatterystorageprojectinsout",
-"keys": [
-"scatechasreachedfinancialcloseandstartsconstructionofbatterystorageprojectinsout"
-],
-"count": 1,
-"theme": "⚡ 전고체배터리·ESS",
-"region": "🌍 세계",
-"title": "Scatec has reached financial close and starts construction of battery storage project in South Africa",
-"show": "Scatec은 재무 마감을 완료하고 남아프리카에서 배터리 저장 프로젝트 건설을 시작합니다.",
-"source": "Financial Times",
-"src_url": "https://markets.ft.com",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHFlQUUtUVJ5VmptT3F5LVIyLU5UQVFWZEZBRmh2c0pMRHNwN3FkR29RV3RMZjEzNm1LbDM1X3hveG1scXo0Wjl4NFVKVGhVTkJvQkQ2a0QtLXRVemdZODlnbldjRnEzcmd2MkZKR0xxNGtpUExjZEdLdS1ReWVTQThxMDdmeUo3d29mMHh6OG9GXzBnVTNHaU42SHUzWlRJWEJBVlNrMGJFeTI2NHhvLTlRMUhvaDdSY1Y4?oc=5",
-"pub": 1797029640.0,
-"time": "12/12 07:54",
-"run": "202612120001",
-"added": 1797033805,
-"url": "https://markets.ft.com/data/announce/detail?dockey=3272-b8741136_05cb_424a_b327_629e4576aa3b-0CSIL1A49FT8F1S0BPQIEN77A1",
-"sum_tried": 2,
-"pv": "2e3030f5"
-},
-{
 "key": "新北獼猴侵擾農地動保處明年設10電網防農損地方",
 "keys": [
 "新北獼猴侵擾農地動保處明年設10電網防農損地方",
@@ -6139,7 +6823,7 @@
 "run": "202612142246",
 "added": 1797288469,
 "url": "https://www.news1.kr/industry/general-industry/6386423",
-"sum_tried": 1
+"sum_tried": 2
 },
 {
 "key": "엔비디아800v직류전환추진에한국전력기기경쟁본격화",
@@ -6286,26 +6970,6 @@
 "url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/malaysia-scrutinizes-data-center-power-allocations-amid-phantom-demand-concerns/136727493",
 "sum": "말레이시아 정부는 확인된 고객 없이 데이터 센터 개발자로부터 전력 할당을 회수할 수 있습니다. 이 정책은 계획된 용량이 23GW에 가까워짐에 따라 인공 지능 기반 그리드 부담과 과잉 투자 위험을 해결하는 것을 목표로 합니다.",
 "pv": "2e3030f5"
-},
-{
-"key": "대우건설11년원전시공공백체코재입찰고심",
-"keys": [
-"대우건설11년원전시공공백체코재입찰고심"
-],
-"count": 1,
-"theme": "🏭 AI 전력",
-"region": "🇰🇷 한국",
-"title": "대우건설, 11년 원전 시공 공백…체코 재입찰 ‘고심’",
-"show": "대우건설, 11년 원전 시공 공백…체코 재입찰 ‘고심’",
-"source": "서울경제TV",
-"src_url": "https://www.sentv.co.kr",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdkRyc2tpaG53OHRFSzdlSlNVUzUtUXVwUlV0eWFucWR4ZDlfNVBKUlJadVFabnRSTnByQ3phTF81clRMczBWNVZvVnNwYUFxRWd4bnRXMGtKQ2VwbVl4Ql81U3I?oc=5",
-"pub": 1797245021.0,
-"time": "12/14 19:43",
-"run": "202612141201",
-"added": 1797249827,
-"url": "https://www.sentv.co.kr/article/view/sentv202612140139",
-"sum": "체코 두코바니 원전의 시공사 재선정 절차가 본격화했습니다. 협상 결렬로 시공권을 놓친 대우건설이 다시 도전할지 관심이 쏠리는데요. 11년 넘게 이"
 },
 {
 "key": "진시스템자회사경보전기에55억대여전력기기사업투자",
@@ -6783,27 +7447,6 @@
 "sum": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까 내년 상반기 제정 목표…분쟁조정위 등 제도적 장치 검토 장보인 입력 : 2026.12.12 09:05:00 (서울=연합뉴스) 장보인 기자 = 원전 수출 체계를 정비하기 위한 원전수출진흥법이 이달 발의될 전망이다. 최근 체코 두코바니 원전 시공계약 협상 과정에서 '팀코리아' 내 갈등이 불거졌지만 적극적으로 중재에 나서지 못했던 정부가 기업 간 이견을 조율할 법적 기반을 갖출 수 있을지 주목된다."
 },
 {
-"key": "中科曙光flashnexus以100份額中標南方電網高端存儲",
-"keys": [
-"中科曙光flashnexus以100份額中標南方電網高端存儲"
-],
-"count": 1,
-"theme": "🏭 AI 전력",
-"region": "🇭🇰 홍콩",
-"title": "中科曙光：FlashNexus以100%份額中標南方電網高端存儲",
-"show": "Sugon: FlashNexus는 China Southern Power Grid의 고급 스토리지에 대한 입찰에서 100% 점유율로 승리했습니다.",
-"source": "AAstocks",
-"src_url": "https://www.aastocks.com",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcEpYa0dXOG9pY05TRFRIeTFaT3dJY0MzclM3NWJrbjNLZmVrYkIxdXFfSzhlY1NNcFozSkFIOUd4VFd4RVJPc01IM1U2NUxrSkJlTW5sVHMxU3ZqSmg4VEo4MWFuOHRfVkt6MWpmTEh2ZEF1TUVhblJNY2ptOGVBUkFxT0U0OThhWldpUzAxRVVqWl9sekFMWWVkc2tKSWZ5NmRtT3JEZk4?oc=5",
-"pub": 1797032160.0,
-"time": "12/12 08:36",
-"run": "202612121158",
-"added": 1797076822,
-"url": "https://www.aastocks.com/tc/stocks/analysis/china-hot-topic-content.aspx?id=GLH2807309L&catg=4&source=GLH",
-"sum": "게롱희 뉴스 추천 0 긍정 0 부정 0 공매도 주가 12월 12일 | Zhongke Shuguang News에 따르면 최근 2026년 China Southern Power Grid Company의 정보 소프트웨어 및 하드웨어 장비에 대한 두 번째 프레임워크 조달 결과가 발표되었습니다. 디스크 어레이(하이엔드 스토리지) 패키지 입찰에서 수곤의 하이엔드 올플래시 스토리지 플래시넥서스(FlashNexus) 시리즈가 100% 점유율로 낙찰됐다. 우승한 제품은 FlashNexus8100 이중 제어 스토리지와 FlashNexus9200 4컨트롤러 스토리지였습니다. Sugon의 스토리지 제품이 중국 남부 전력망(China Southern Power Grid)의 입찰에서 낙찰된 것은 이번이 처음이며, FlashNexus9000 4 제어 고급 스토리지에 대한 최초의 대규모 주문이기도 합니다.",
-"pv": "2e3030f5"
-},
-{
 "key": "차량넘어로봇얼굴까지lgdces서휴머노이드용패널첫선",
 "keys": [
 "차량넘어로봇얼굴까지lgdces서휴머노이드용패널첫선",
@@ -6882,6 +7525,28 @@
 "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454351",
 "sum_tried": 1,
 "sum": "[비즈니스포스트] LG디스플레이가 새로운 휴머노이드 로봇용 디스플레이를 선보인다. LG디스플레이는 2027년 1월 미국 라스베이거스에서 열리는 CES2027에서 차세대 디스플레이 설루션을 최초로 공개한다고 13일 밝혔다. CES는 세계 최대 정보기술(IT)·가전 전시회다. LG디스플레이는 휴머노이드 전용 ‘리얼 페이스 디스플레이’를 공개한다. 이는 CES2027 로보틱스 부문 혁신상을 받은 로봇용 디스플레이 설루션이다."
+},
+{
+"key": "네오오토휴머노이드부품공급망에서주목할부품사목표가19만원ibk",
+"keys": [
+"네오오토휴머노이드부품공급망에서주목할부품사목표가19만원ibk",
+"ibk증권네오오토기업분석개시휴머노이드기어진출주목",
+"모닝리포트네오오토휴머노이드용정밀기어시장진출기대"
+],
+"count": 4,
+"theme": "🤖 로봇",
+"region": "🇰🇷 한국",
+"title": "네오오토, 휴머노이드 부품 공급망에서 주목할 부품사…목표가 1.9만원-IBK",
+"show": "네오오토, 휴머노이드 부품 공급망에서 주목할 부품사…목표가 1.9만원-IBK",
+"source": "머니투데이",
+"src_url": "https://www.mt.co.kr",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zY1BQU1pVV1MyNFpBa3Y3dnpRNXc4dzBlbEdMNWlPeGtqcFk3cEY4bDYzaEtKZXVrQ2dsWFFGbFJ2MEw3VEhvYnhIaDFYdi1yZVl0MnFrWkp1VE9OMWhDMVQyVUN3eUM50gFuQVVfeXFMTzZOb1Z1VVlTUl9hZmgtMVBKTll2cERQS2FVNGRYdGVQQnlickdHMjZWR3ZvUmNELU5iZUowdER1T0RHaVR4WGI5TzdtMXJxbVZwUjN3OG9ub0kteGM4RUVRdjZMU19BaXJqcHI3N3c?oc=5",
+"pub": 1797291851.0,
+"time": "12/15 08:44",
+"run": "202612142359",
+"added": 1797292848,
+"url": "https://www.mt.co.kr/stock/2026/12/15/2026121508430562330",
+"sum": "현대차그룹의 정말 기어 전문 협력사 네오오토가 휴머노이드 로봇 기어 시장 진출을 통한 시장 다변화에 성공할 것이라는 분석이 나왔다. 김혜빈 IBK투자증권 연구원은 15일 리포트에서 \"네오오토에 대해 목표주가 1만9000원으로 커버리지를 개시\"한다며 \"목표주가는 오토인더스트리 편입 전 기준 자동차 부문 가치 1163억원과 로봇 기어 부문 가치 1529억원을 합산해 산출했다\"고 밝혔다."
 },
 {
 "key": "第三屆北京亦莊人形機械人半馬明年4月18日舉行",
@@ -7132,6 +7797,27 @@
 "sum": "AI(인공지능) 기술주 비중이 높은 미국 휴머노이드 ETF가 마이너스 수익률을 기록한 것과 대조적이다. 삼성전자와 LG전자 등 국내 대기업들이 휴머노이드 시장에 진출하고 중국이 로봇 관련 품목을 수출 통제하기로 발표하면서 국내 로봇 부품업체들이 수혜를 입을 거란 기대감이 커지고 있다."
 },
 {
+"key": "ヒューマノイドや移動型ロボットに求められる真空ハンドリングを考える",
+"keys": [
+"ヒューマノイドや移動型ロボットに求められる真空ハンドリングを考える"
+],
+"count": 1,
+"theme": "🤖 로봇",
+"region": "🇯🇵 일본",
+"title": "ヒューマノイドや移動型ロボットに求められる真空ハンドリングを考える",
+"show": "휴머노이드나 이동형 로봇에 요구되는 진공 핸들링을 생각한다",
+"source": "MONOist",
+"src_url": "https://monoist.itmedia.co.jp",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51Y3B6TGZxTTZoY1RhTTdpekw0SHh4ZHpFZEFTZGhWMUEwa0s5QndNaXB2ZFBjUlNZM25RUWdQTnpEOW9jUDdheExoZDhRZ0FiN2FIWG4tVUxwcjdRNU03M3A4NHpfcUllSzB5bHJSSQ?oc=5",
+"pub": 1797289200.0,
+"time": "12/15 08:00",
+"run": "202612142359",
+"added": 1797292848,
+"url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news019.html",
+"sum": "협동 로봇이나 AGV/AMR에 로봇 암을 탑재한 모바일 매니퓰레이터, 나아가 휴머노이드의 등장에 의해, 「고정 설비」로부터 모빌리티(기동성)를 가진 「분산형」으로 크게 전환하고 있는 FA의 현장에 있어서, 진공 흡착 반송 시스템도 공장의 압축 에어에 의존하지 않는 「완전 전동화」가 강하게 요구 본고에서는 차세대 로봇에 요구되는 진공 핸들링의 존재 방식과 DC 구동의 전동 진공 펌프가 가지는 우위성을 설명한다.",
+"pv": "2e3030f5"
+},
+{
 "key": "2027出貨上看20萬台高盛專家會議觸覺數據將是人形機器人產業最稀缺資源",
 "keys": [
 "2027出貨上看20萬台高盛專家會議觸覺數據將是人形機器人產業最稀缺資源"
@@ -7299,27 +7985,6 @@
 "pv": "2e3030f5",
 "url": "https://news.rthk.hk/rthk/ch/component/k2/1881474-20261214.htm",
 "sum": "제3회 베이징 이좡 휴머노이드 로봇 하프 마라톤 대회는 내년 4월 18일에 개최되며, 이제부터 정식으로 등록을 접수하게 됩니다. 베이징 경제기술개발구 관리위원회 부국장 Li Quan은 이번 행사가 계속해서 \"말을 이끌다\"라는 주제를 사용하여 행사를 \"속도 경쟁\"에서 \"전차원적인 기술 능력 테스트\"로 업그레이드하는 것을 촉진하고 인간과 휴머노이드 로봇이 함께하는 \"인간-기계 공동 달리기\" 모델을 계속 채택할 것이라고 말했습니다."
-},
-{
-"key": "휴머노이드공장대신무대위로79억달러엔터시장정조준",
-"keys": [
-"휴머노이드공장대신무대위로79억달러엔터시장정조준"
-],
-"count": 1,
-"theme": "🤖 로봇",
-"region": "🇰🇷 한국",
-"title": "휴머노이드, 공장 대신 무대 위로...79억달러 엔터시장 정조준",
-"show": "휴머노이드, 공장 대신 무대 위로...79억달러 엔터시장 정조준",
-"source": "MTN 머니투데이방송",
-"src_url": "https://news.mtn.co.kr",
-"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jSERqREo4S0hoSFVXaWd6WWlRdlVNR1ZqcEZyb19TRzR6eU5KSDVCZUQ2S2oyREJJVmtRQk1PWTgyUkhpTEZkUHF0RmtCdlowWHJrSV9yZUhQX1I5?oc=5",
-"pub": 1797237403.0,
-"time": "12/14 17:36",
-"run": "202612141314",
-"added": 1797254144,
-"url_tried": 1,
-"url": "https://news.mtn.co.kr/video/2026121416145181685",
-"sum": "[앵커멘트] 휴머노이드를 비롯한 로봇이 엔터 분야에 확대·도입되고 있습니다. 기술적 난이도가 상대적으로 낮고 인력 대체 우려가 적기 때문인데요. 윤석진기자가 전합니다. [기사내용] 두 대의 로봇이 음악에 맞춰 춤을 춥니다. 한 몸처럼 움직이며 같은 동작을 정확하게 구현…"
 },
 {
 "key": "2m넘는높이선반작업도척척로봇기대감커지는ces",
@@ -7805,7 +8470,8 @@
 "key": "价格砍到六折海外大厂抢着买中国机器人真相却没那么光鲜",
 "keys": [
 "价格砍到六折海外大厂抢着买中国机器人真相却没那么光鲜",
-"中国机器人价格砍至六折遭海外大厂抢购火爆背后真相并不光鲜"
+"中国机器人价格砍至六折遭海外大厂抢购火爆背后真相并不光鲜",
+"价格砍到六折海外大厂抢着买中国机器人真相却没那么光鲜36氪"
 ],
 "count": 1,
 "theme": "🤖 로봇",
@@ -8047,26 +8713,6 @@
 "added": 1797134340,
 "url": "https://www.newsis.com/view/NISX20261211_0003904777",
 "sum": "[청주=뉴시스]박정영 기자 = 지난 10일 오후 충북 청주시 한국폴리텍대학 청주캠퍼스 메카트로닉스과 실습실. 사람처럼 두 팔과 두 다리를 갖춘 은빛 휴머노이드 로봇과 분홍색 받침대를 얹은 바퀴 달린 물류 로봇이 분주하게 움직이고 있었다.휴머노이드 로봇은 학습한 데이터를 바탕으로 반도체 웨이퍼를 담는 트레이를 인식해 집어 옮기고, 물류 로봇은 공정 사이를 오.."
-},
-{
-"key": "피지컬ai로봇시대엔비디아삼성lg공략법갈렸다",
-"keys": [
-"피지컬ai로봇시대엔비디아삼성lg공략법갈렸다"
-],
-"count": 1,
-"theme": "🤖 로봇",
-"region": "🇰🇷 한국",
-"title": "피지컬 AI 로봇 시대…엔비디아·삼성·LG 공략법 갈렸다",
-"show": "피지컬 AI 로봇 시대…엔비디아·삼성·LG 공략법 갈렸다",
-"source": "서울경제TV",
-"src_url": "https://www.sentv.co.kr",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Tbzd0NjRtVmhWbk5QandmZU9CcDY5NmRmdEZTc1Y2WVZBU0FoRGQ0M3ZQdy0yMk1RbE0ydXA5dmVnaVljNTdOalgyUjFpMThoUUxhb2w4cGxBT2FOVExDWGluR20?oc=5",
-"pub": 1797121145.0,
-"time": "12/13 09:19",
-"run": "202612130041",
-"added": 1797122558,
-"url": "https://www.sentv.co.kr/article/view/sentv202612130008",
-"sum": "피지컬 AI 로봇 시대…엔비디아·삼성·LG 공략법 갈렸다 경제·산업 입력 2026-12-13 09:19:05 수정 2026-12-13 09:19:05 황태규 기자 0개 엔비디아는 개발 플랫폼·반도체, LG전자는 액추에이터 외부 판매 삼성전자는 자체 공장 자동화 [서울경제TV=황태규기자] 인공지능(AI)이 로봇을 움직이는 '피지컬 AI' 시장을 두고 엔비디아, 삼성전자, LG전자가 서로 다른 방식으로 사업을 키우고 있다."
 },
 {
 "key": "공장출근시작한휴머노이드내년승부는실전",
