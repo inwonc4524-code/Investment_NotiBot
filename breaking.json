@@ -2090,6 +2090,28 @@
 "run": "breaking",
 "added": 1797337101,
 "pv": "2e3030f5"
+},
+{
+"key": "快訊台指期夜盤v轉反攻急拉271點收復36k",
+"keys": [
+"快訊台指期夜盤v轉反攻急拉271點收復36k"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "tw",
+"region": "🇹🇼 대만",
+"title": "快訊／台指期夜盤V轉反攻！急拉271點「收復36K」",
+"show": "뉴스/대만지수선물, 야간거래에서 V전환하며 역습! 271포인트 빠르게 당겨 \"36K 복구\"",
+"source": "TVBS新聞",
+"src_url": "https://news.tvbs.com.tw",
+"sum": "오늘(15일) 오후 9시 30분(대만 시간) 미국 11월 생산자물가지수(PPI)가 발표됩니다. 인플레이션 압력이 시장의 주목을 끌었습니다. 오늘(15일) 대만지수 선물가격이 밤새 거래되면서 등락세를 보였다. 36034포인트에서 개장한 뒤 한동안 상승세를 보였습니다. 하지만 이후 상승폭이 수렴해 한동안 하락해 장중 35783포인트를 기록했다가 다시 반격에 나섰다. 오후 8시 34분경 현재 대만지수선물은 야간거래에서 36,255포인트에 도달해 271포인트(0.75%) 상승해 장중 최고치를 기록했다.",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMzVpUi1hSHJKODFjY0t5UEFaRkJlX0pyR3lVMEJRSW1fNmRFem1NLXR4TGVYcERhVUg4dW4zZ2JIOVZKS0ZvTHhsSFpCTTA?oc=5",
+"url": "https://news.tvbs.com.tw/money/4065785",
+"pub": 1797338460.0,
+"time": "12/15 21:41",
+"run": "breaking",
+"added": 1797339285,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -2648,10 +2670,11 @@
 "新台幣收盤續創近20個月新低續測332元關卡金融": 1797331993.983642,
 "股匯雙挫新台幣收33118元寫逾半個月新低產經": 1797331993.9836428,
 "台幣股匯雙殺貶78分收在33118元續探底部支撐": 1797331993.983644,
-"營收速報2026年12月15日台股大型公司11月營收一覽新增90家": 1797338530.2630966,
+"營收速報2026年12月15日台股大型公司11月營收一覽新增90家": 1797338559.188118,
 "teslasassisteddrivingsystemwinseuwideapproval": 1797337095.1068275,
 "teslasecuresapprovaltolaunchassisteddrivingacrosstheeutsla": 1797337095.1068313,
 "teslasharesriseasmusksevmakergetseuapprovalforassisteddrivingsystem": 1797337095.1068323,
-"鉅亨速報factset最新調查陶氏dowus的目標價調降至33元幅度約435": 1797337101.800954
+"鉅亨速報factset最新調查陶氏dowus的目標價調降至33元幅度約435": 1797337101.800954,
+"快訊台指期夜盤v轉反攻急拉271點收復36k": 1797339285.2245343
 }
 }
