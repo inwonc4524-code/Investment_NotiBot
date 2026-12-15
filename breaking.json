@@ -1359,6 +1359,50 @@
 "run": "breaking",
 "added": 1797307269,
 "pv": "2e3030f5"
+},
+{
+"key": "恒指半日跌275點北水流入58億元新股坦博爾跌5120420261215即時財經新聞",
+"keys": [
+"恒指半日跌275點北水流入58億元新股坦博爾跌5120420261215即時財經新聞"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "hk",
+"region": "🇭🇰 홍콩",
+"title": "恒指半日跌275點 北水流入58億元 新股坦博爾跌5% (12:04) - 20261215 - 即時財經新聞",
+"show": "항셍지수 반나절 만에 275포인트 하락, 남향 자본유입 58억위안 달성, 신규주 탬버 5% 하락(12:04) - 20261215 - 실시간 금융뉴스",
+"source": "明報財經網",
+"src_url": "https://finance.mingpao.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNYzhqRERmdXNrRm5QM0U2WHF1bGc4RHFJLWVmM2t5YmZNNjZneVN6YnlMZ3BPZ1NmaDN2SmpUMWpKRlJTVUFUQ1UzYWVoSFB1Nzg4bl82b0pxYkNoRW1nc1p6LUFTa0pma01GTzlpUU15d2xRVFdaVDFFTGpMWlZ1Y04ySUlzNHBxXzNBejNxdkxfQXFzd3JXUndncnp0TjlBX1RDdE9oV3JWRENkOExELTNWWHBCSGZsaFdBMXMwb1BNbTI1XzBmOVNEaDI3Y1dLaXg0elhfeWNBQzkzWjZYQzJXQ2NhODRkTEdlUkVIdHJIbzhjb2tnS1A0MzRzRzM0aUxsY2JLbUZyRHVPZDh0aUpVT1NUM3UzODhLR1ZfX05QcDBfUXJpWnBUX3I5Y1hLN0FuWWNySjcxYnJVN1ZLczItZC1kLWFOTlpqZWwxMUhkS1Mw?oc=5",
+"url": "https://finance.mingpao.com/fin/instantf/20261215/1797307284208/%E6%81%92%E6%8C%87%E5%8D%8A%E6%97%A5%E8%B7%8C275%E9%BB%9E-%E5%8C%97%E6%B0%B4%E6%B5%81%E5%85%A558%E5%84%84%E5%85%83-%E6%96%B0%E8%82%A1%E5%9D%A6%E5%8D%9A%E7%88%BE%E8%B7%8C5",
+"pub": 1797307988.0,
+"time": "12/15 13:13",
+"run": "breaking",
+"added": 1797308708,
+"pv": "2e3030f5"
+},
+{
+"key": "半日速報恆指跌275點恆生科技指數跌56點創科實業跌逾6頤海國際創新高",
+"keys": [
+"半日速報恆指跌275點恆生科技指數跌56點創科實業跌逾6頤海國際創新高"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "hk",
+"region": "🇭🇰 홍콩",
+"title": "《半日速報》恆指跌275點; 恆生科技指數跌56點 創科實業跌逾6% 頤海國際創新高",
+"show": "'반일특급' 항셍지수는 275포인트 하락했다. 항셍테크지수는 56포인트 하락했다. Chuangke Industrial은 6% 이상 하락했습니다. Yihai International이 새로운 최고치를 기록했습니다.",
+"source": "AAstocks",
+"src_url": "https://www.aastocks.com",
+"sum": "항셍지수는 반나절 275포인트(1.2%) 하락한 22,056포인트로 마감했다. 항셍테크지수는 56포인트(1.6%) 하락한 3,576포인트를 기록했다. 전국지수는 65포인트(0.9%) 하락한 7로…",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0b2dtdHVrQmZuR1FMRm1zXzN1STNHM0N2NE9kM3k1eVo5RlBKOHFEbXRHaGlwOHdCOUs0RjhXZHpBM2tBVDNPcFlueUNLRG5kNTNvYmhuNlZ3YUVSSE5UWnl0ZXNIeEdZbTE2aVJsRG0?oc=5",
+"url": "https://www.aastocks.com/tc/stocks/news/aafn-news/NOW.1559651/2",
+"pub": 1797307920.0,
+"time": "12/15 13:12",
+"run": "breaking",
+"added": 1797308713,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -1721,6 +1765,8 @@
 "한국연구재단반도체인프라지원으로강원의료바이오연구개발초석": 1797306542.2073047,
 "강원의료바이오산업에반도체dna심는다": 1797306542.2073054,
 "日経平均株価が反落午前終値は382円安の5万8300円": 1797305076.8925154,
-"兵庫県尼崎市海外同性婚国内でも有効判断に即時抗告": 1797307269.3635044
+"兵庫県尼崎市海外同性婚国内でも有効判断に即時抗告": 1797308714.1957576,
+"恒指半日跌275點北水流入58億元新股坦博爾跌5120420261215即時財經新聞": 1797308708.4051557,
+"半日速報恆指跌275點恆生科技指數跌56點創科實業跌逾6頤海國際創新高": 1797308713.7612333
 }
 }
