@@ -2137,6 +2137,27 @@
 "run": "breaking",
 "added": 1797340720,
 "pv": "2e3030f5"
+},
+{
+"key": "속보美11월생산자물가전월比01예상부합",
+"keys": [
+"속보美11월생산자물가전월比01예상부합"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보]美 11월 생산자물가 전월比 0.1%↓…예상 부합",
+"show": "[속보]美 11월 생산자물가 전월比 0.1%↓…예상 부합",
+"source": "edaily.co.kr",
+"src_url": "https://www.edaily.co.kr",
+"sum": "미국의 11월 생산자물가가 휘발유 가격 급락에 힘입어 소폭 하락했다. 다만 에너지와 식품 등을 뺀 근원 물가는 여전히 오름세를 이어갔다. 미국 공장 노동자 (사진=AFP)미국 노동통계국(BLS)은 15일(현지시간) 11월 최종수요 생산자물가지수(PPI)가 전월보다 ...",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMzRBdGFPZ2JndmxFNW9oaGFWZmh4emdTYzhLdExpNEROdjVibEhyaFdhSnJVMVZMYzRUV01ab3h3Rl9HRmh5dzM2UnJjaVZXUktSa2JhaUt4bFVra0dPc2w1SG9VU0ZvcGVUcEdHaXRvZVV3akt5UEtqUHkxZmhhOQ?oc=5",
+"url": "https://www.edaily.co.kr/News/Read?newsId=04857686645678848&mediaCodeNo=257",
+"pub": 1797341509.0,
+"time": "12/15 22:31",
+"run": "breaking",
+"added": 1797344351
 }
 ],
 "seen": {
@@ -2706,6 +2727,7 @@
 "eumemberstatesvotetobackteslaassisteddrivingacrossthebloc": 1797340726.2142959,
 "teslasassisteddrivinggetsgreenlightfromeumemberstates": 1797340726.2143,
 "teslagetseuapprovalforassisteddriving": 1797340726.214301,
-"teslawinseuapprovalforassisteddrivingrollout": 1797340726.2143016
+"teslawinseuapprovalforassisteddrivingrollout": 1797340726.2143016,
+"속보美11월생산자물가전월比01예상부합": 1797344351.1633055
 }
 }
