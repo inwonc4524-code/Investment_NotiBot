@@ -3587,6 +3587,50 @@
 "run": "breaking",
 "added": 1797446589,
 "pv": "2e3030f5"
+},
+{
+"key": "애플마이크론115조美반도체동맹5g모뎀용메모리공동개발",
+"keys": [
+"애플마이크론115조美반도체동맹5g모뎀용메모리공동개발",
+"애플마이크론과115조원美반도체동맹삼전sk하닉도촉각",
+"애플마이크론과115조원美반도체동맹5g모뎀메모리공급"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "애플·마이크론 11.5조 '美 반도체 동맹'… 5G 모뎀용 메모리 공동개발",
+"show": "애플·마이크론 11.5조 '美 반도체 동맹'… 5G 모뎀용 메모리 공동개발",
+"source": "뉴시스",
+"src_url": "https://www.newsis.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UU05qWDd1R2VYVllXcUF0N0pBeVlhZ2hGd3VsQzNGVnVPOUk5OHcxdnFKYzdaM0ttc25pYmRyQWsySWp0UUs4LXhLRWpzeHRxWkFjMnlOUHI3QWJDczRDag?oc=5",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UU05qWDd1R2VYVllXcUF0N0pBeVlhZ2hGd3VsQzNGVnVPOUk5OHcxdnFKYzdaM0ttc25pYmRyQWsySWp0UUs4LXhLRWpzeHRxWkFjMnlOUHI3QWJDczRDag?oc=5",
+"pub": 1797454922.0,
+"time": "12/17 06:02",
+"run": "breaking",
+"added": 1797455342
+},
+{
+"key": "속보美증시반도체반등에일제히상승마이크론8",
+"keys": [
+"속보美증시반도체반등에일제히상승마이크론8"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보]美증시, 반도체 반등에 일제히 상승…마이크론 8%↑",
+"show": "[속보]美증시, 반도체 반등에 일제히 상승…마이크론 8%↑",
+"source": "이데일리",
+"src_url": "https://www.edaily.co.kr",
+"sum": "뉴욕증시 3대 지수가 16일(현지시간) 일제히 상승 마감했다. 반도체주가 반등을 이끌며 이틀간의 하락에서 벗어났다. 사진=로이터이날 뉴욕증시에서 나스닥종합지수는 전 거래일 대비 1.48% 오른 2만3448.50에 장을 마쳤다. 스탠더드앤드푸어스(S&P)500지수는 ...",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3ZTVGJsVVZncHFWTmlBU0MwNWRBcFpUc1Z5MmJ3NFVyTVJqOER6alFqZ19zcWY2OHlCYjZxVFRYeUVjdjBDVS16UVpWOUc4UEMyUk1BcWRHVUNJRXJBd21uTEFsRG81LTFDdnZKT1JvMzlabGphUUhBNGthWm1DNw?oc=5",
+"url": "https://www.edaily.co.kr/News/Read?newsId=01305446645679504&mediaCodeNo=257",
+"pub": 1797455029.0,
+"time": "12/17 06:03",
+"run": "breaking",
+"added": 1797455344
 }
 ],
 "seen": {
@@ -4266,10 +4310,14 @@
 "삼성전자美텍사스에공장더짓는다투자181조원으로확대": 1797450266.5931504,
 "삼성전자美투자180조원으로확대tsmc와텍사스대전": 1797450266.5931506,
 "삼성전자텍사스투자181조원으로확대공장3곳추가건설": 1797449546.842335,
-"삼성전자美반도체투자181조원으로확대공장3곳추가건설": 1797452426.884087,
+"삼성전자美반도체투자181조원으로확대공장3곳추가건설": 1797453181.969227,
 "삼성전자美텍사스에첨단팹3곳신설투자최대180조원으로확대": 1797450987.5398095,
-"삼성전자美반도체투자180조로확대텍사스공장3곳추가건설": 1797452426.8840876,
-"삼성전자텍사스반도체투자181조원으로확대트럼프행정부투자확대환영": 1797452426.8840864,
-"삼성전자미텍사스에181조원투자확대공장3곳증설": 1797452426.8840873
+"삼성전자美반도체투자180조로확대텍사스공장3곳추가건설": 1797453181.9692285,
+"삼성전자텍사스반도체투자181조원으로확대트럼프행정부투자확대환영": 1797453181.9692261,
+"삼성전자미텍사스에181조원투자확대공장3곳증설": 1797453181.969228,
+"애플마이크론115조美반도체동맹5g모뎀용메모리공동개발": 1797455342.4805639,
+"애플마이크론과115조원美반도체동맹삼전sk하닉도촉각": 1797455342.4805653,
+"애플마이크론과115조원美반도체동맹5g모뎀메모리공급": 1797455342.4805753,
+"속보美증시반도체반등에일제히상승마이크론8": 1797455344.0221891
 }
 }
