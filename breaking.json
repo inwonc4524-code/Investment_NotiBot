@@ -3396,6 +3396,78 @@
 "run": "breaking",
 "added": 1797422424,
 "pv": "2e3030f5"
+},
+{
+"key": "micronstockrallieson85billionappledealmemorychipsarentjustforai",
+"keys": [
+"micronstockrallieson85billionappledealmemorychipsarentjustforai",
+"micronapplesign85billiondealforusmadememorychips",
+"appleannounces85billiondealwithmicronformemory"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Micron Stock Rallies on $8.5 Billion Apple Deal. Memory Chips Aren’t Just for AI.",
+"show": "마이크론 주가는 85억 달러 규모의 애플 거래로 반등했습니다. 메모리 칩은 AI만을 위한 것이 아닙니다.",
+"source": "Barron's",
+"src_url": "https://www.barrons.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0MXZxMWNqbXRPUGU1aTQ1NFUwT21BU2Npb0JJcV9kN0QyeHM4TUs3WUZ6clZ4OWdZV2daRjIySmF5S18wWU1TSGZ4TURCRnI5TVk0UnV0NHdEeTFpUGRmZ2ZfdTJtTVZjWTBaQmxYRzNaaXZSVnROa1l5Q1M?oc=5",
+"url": "https://www.barrons.com/articles/micron-stock-apple-deal-memory-f1a1e4e5",
+"pub": 1797431700.0,
+"time": "12/16 23:35",
+"run": "breaking",
+"added": 1797432048,
+"pv": "2e3030f5"
+},
+{
+"key": "stolennvidiachipsworth200mrecoveredbypolice",
+"keys": [
+"stolennvidiachipsworth200mrecoveredbypolice",
+"policerecover200mworthofnvidiachipsafterchasingstolentractorintheus",
+"policerecoveranestimated200minstolennvidiachipsafterpursuingafleeingtractortrail"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Stolen Nvidia chips worth $200M recovered by police",
+"show": "경찰이 2억 달러 상당의 도난당한 엔비디아 칩을 회수했습니다.",
+"source": "Axios",
+"src_url": "https://www.axios.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpMlQ1bjFlU1RTc3oxUE5nY29TdS1qeXJYU0xDcHozeXVFbldqNHRaTGdSQTFLS2gxVjVrUnZVTUhmZk05emlwbWNfOG5UXzVpcEFzdFNoUGtvcXZSQTRGZFRtS3JLblRCMHd6NEE4UXl4bGptZHIzMlNR?oc=5",
+"url": "https://www.axios.com/2026/12/16/nvidia-chips-stolen-california-police",
+"pub": 1797431101.0,
+"time": "12/16 23:25",
+"run": "breaking",
+"added": 1797432055,
+"pv": "2e3030f5"
+},
+{
+"key": "국정원에韓반도체기술中유출제보했다징역8년형",
+"keys": [
+"국정원에韓반도체기술中유출제보했다징역8년형",
+"반도체기술유출제보구금된韓엔지니어에中징역8년형",
+"반도체기술유출제보한한국인中구금3년만에징역8년종합",
+"반도체기술유출국정원에제보한국인엔지니어중국구금3년만에징역8년형"
+],
+"count": 4,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "국정원에 '韓 반도체 기술 中 유출' 제보했다 징역 8년형",
+"show": "국정원에 '韓 반도체 기술 中 유출' 제보했다 징역 8년형",
+"source": "한국일보",
+"src_url": "https://www.hankookilbo.com",
+"sum": "① 중국 법원은 한국 반도체 기술 유출을 제보한 한국인 기술자에게 간첩 혐의로 징역 8년과 벌금 10만 위안을 선고했습니다. ② 중국 법원은 CXMT 내부 자료를 한국 정보기관 관계자에게 건넸다는 혐의를 유죄로 인정했으나 가족은 핵심 기밀 접근이 어려웠다고 반박했습니다. ③ 이번 사건은 2023년 시행된 중국 개정 반간첩법의 첫 외국인 구금 사례로 알려졌으며 반도체 기술 경쟁 속에서 자의적 법 집행 우려가 커졌습니다.",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wTUo3WjItcW13eWJrYm52ejI5VFptS1hILXdsdklDbm53N201SjFsU1VERTZBSmlhbHRkdjh2b3ZhWUViUkFlZHI3T0hrSy1CeEJEU0pyTTIzUkJUb1lHdFpOUk5sdVVmZjZFd2hB0gFzQVVfeXFMTy1QYUw4bzlHWWpqeTZ6bnY1ZFUwZGhOSUlTU25MZHNGZnpJenBMbzYxNEM4MlY0Uk5lSDR0UV9OSTQtNERDSEtQdzJTOGpUd0k3cjhlQVpQT3dIRGRqdDVvWm5XTFBab1VpOEVteW5tWkhBYw?oc=5",
+"url": "https://www.hankookilbo.com/news/article/A2026121623090000044",
+"pub": 1797430800.0,
+"time": "12/16 23:20",
+"run": "breaking",
+"added": 1797432061
 }
 ],
 "seen": {
@@ -4046,6 +4118,16 @@
 "nvidiastocksslideasceohuangreportedlyadmitsmoreaffairs": 1797421697.1704118,
 "huangadmitstomoreaffairsaspressurepilesonnvidia": 1797421697.1704125,
 "jensenhuangadmitstoyetmoreaffairsarenvidiastroublesmounting": 1797421697.1704128,
-"快訊台指期夜盤拉鋸戰上漲後又急殺一度失守37k大關": 1797425331.849336
+"快訊台指期夜盤拉鋸戰上漲後又急殺一度失守37k大關": 1797425331.849336,
+"micronstockrallieson85billionappledealmemorychipsarentjustforai": 1797432054.5420446,
+"micronapplesign85billiondealforusmadememorychips": 1797432054.542049,
+"appleannounces85billiondealwithmicronformemory": 1797432054.5420501,
+"stolennvidiachipsworth200mrecoveredbypolice": 1797432060.6409228,
+"policerecover200mworthofnvidiachipsafterchasingstolentractorintheus": 1797432060.6409252,
+"policerecoveranestimated200minstolennvidiachipsafterpursuingafleeingtractortrail": 1797432060.6409261,
+"국정원에韓반도체기술中유출제보했다징역8년형": 1797432061.496324,
+"반도체기술유출제보구금된韓엔지니어에中징역8년형": 1797432061.4963257,
+"반도체기술유출제보한한국인中구금3년만에징역8년종합": 1797432061.4963257,
+"반도체기술유출국정원에제보한국인엔지니어중국구금3년만에징역8년형": 1797432061.4963264
 }
 }
