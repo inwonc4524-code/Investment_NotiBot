@@ -2379,6 +2379,75 @@
 "time": "12/16 08:00",
 "run": "breaking",
 "added": 1797379422
+},
+{
+"key": "stocksfallwithenergysharesustreasuryyieldsdip",
+"keys": [
+"stocksfallwithenergysharesustreasuryyieldsdip"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Stocks fall with energy shares, US Treasury yields dip",
+"show": "주식은 에너지주로 인해 하락하고 미국 국채 금리는 하락합니다.",
+"source": "Euronext Markets: Real-time Stock Market Data | live",
+"src_url": "https://live.euronext.com",
+"sum": "Caroline Valetkevitch 및 Johann M Cherian 12월 15일 (로이터) - 유가와 함께 에너지 관련 주가가 하락하면서 화요일 주요 주가지수가 하락했고, 주식 매도세가 안전자산 수요를 촉진하면서 미 국채 금리도 하락했습니다.",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1NGcGV0U1pna3lOTVlSMm5OczNuam5hLVZMWHFHSThxX19RVW1ra1BwVHo0eTdTZmMtdEt1MkNUS0dZUDFBNUhxTEZSdFRJdjVNTE1lT0JQakIzQWhyYW1IWVRmNWJJdEZYZnlzZXhfeHRLdUFIUlBVci1BaVpVcGg0M1FvRXpGRXZ1MDBMZ0U4OV9JeVow?oc=5",
+"url": "https://live.euronext.com/en/financial-news/stocks-fall-energy-shares-us-treasury-yields-dip",
+"pub": 1797379096.0,
+"time": "12/16 08:58",
+"run": "breaking",
+"added": 1797380176,
+"pv": "2e3030f5"
+},
+{
+"key": "코스피외인기관동반매도에24급락4800대로밀려",
+"keys": [
+"코스피외인기관동반매도에24급락4800대로밀려",
+"속보코스피장초반2대하락4천800대로밀려코스닥1대",
+"코스피장초반2대하락4800대로밀려코스닥1대",
+"속보코스피2대하락출발5천피아래로",
+"속보코스피253내린488331출발코스닥은73176",
+"코스피美증시부진에253하락한488331출발"
+],
+"count": 5,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] 코스피 장초반 2%대 하락 4천800대로 밀려…코스닥 1%대↓",
+"show": "[속보] 코스피 장초반 2%대 하락 4천800대로 밀려…코스닥 1%대↓",
+"source": "news.sbs.co.kr",
+"src_url": "https://news.sbs.co.kr",
+"sum": "코스피가 오늘 장 초반 2% 넘게 하락해 4천800대로 밀렸습니다. 오늘 오전 9시 2분 현재 코스피 지수는 전장보다 143.18포인트 내린 4,866.86입니다.",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjZzcW1YVlN6TkpHVnM2eGJKbHl3ZEZNZzlZRHBGU2o5eVFDU3NzR2VtQVBpZHRzc0tab3ZIZEZrSHNyRnowWmdzRFBsSlJPc05kSDUwNzExbVgzU21mVDZxT0kxN2w1OUZxbnIyUnlQLWVWMkhtSWNBdHl1UWdRakZkUkhoRGhHVFlQMDJ0MA?oc=5",
+"url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895084&plink=RSSLINK&cooper=GSTAND",
+"pub": 1797379575.0,
+"time": "12/16 09:06",
+"run": "breaking",
+"added": 1797380183
+},
+{
+"key": "속보코스피25하락한4880선에서출발",
+"keys": [
+"속보코스피25하락한4880선에서출발"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] 코스피, 2.5% 하락한 4880선에서 출발",
+"show": "[속보] 코스피, 2.5% 하락한 4880선에서 출발",
+"source": "Chosunbiz",
+"src_url": "https://biz.chosun.com",
+"sum": "입력 2026.12.16. 09:00 조선비즈 구글 검색 먼저 보기 연선옥 기자 편집국 증권부 코스닥팀장 연선옥 기자 편집국 증권부 코스닥팀장 연선옥 기자 편집국 증권부 코스닥팀장 오늘의 핫뉴스 \"젠슨 황이 잘못했는데 우린 왜…\" 삼전닉스도 숨죽인 이유 \"국산차 때문에 환자 죽을 판\" 좁아도 너무 좁은 119 구급차 16년 만에 귀환한 '이마트의 상징', 다시 사라진 이유 \"해외에선 AI가 다",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXczUE5lUXVzanZoazd4U0xreU81RlRCU1BVSFZqbHhWcVRqai1INGhFVnp2bzduWUJGMi1aYnJYRWxlMUc0VHJ6VGk5T21xLVVSSzVlc2JoTVhGZ2xob3pFNlI0OGVqRThFWkhnc1VaYTg4Uy0wd1ZXQlRjQzJ6M1pkMkJBSW4t0gGcAUFVX3lxTE5RTmE4RzZFSzh3UHhfcWRaYklSbmJSWHdud0w0eFd1bGdUdUxveVJiX1FmYVdTaFBHZGZnQW5iWjRVU2xPaW1BR2lEU19JM0pYTUlGcXFKeU9FLThyUkVfUWNObDhUU1pXa3RrLUFjZUdGNV94S3FaUGxxd0ozdTFoelVCTEhVUGdhNkxRX3NVR2llNkhCRVJyUHdxUw?oc=5",
+"url": "https://biz.chosun.com/stock/stock_general/2026/12/16/YOMNID2H3FE2JKD2VUZX6BYFHU/",
+"pub": 1797379573.0,
+"time": "12/16 09:06",
+"run": "breaking",
+"added": 1797380183
 }
 ],
 "seen": {
@@ -2985,6 +3054,14 @@
 "뉴욕마켓워치다우나스닥올해상승분다토해내주식달러채권혼조": 1797379420.7803442,
 "뉴욕증시이틀째하락다우나스닥올해상승분반납": 1797379420.780346,
 "뉴욕증시인플레우려에하락올해상승분전부반납글로벌마켓모닝브리핑": 1797379420.7803464,
-"속보지난달취업자94만명증가청년층146만명60세이상133만명": 1797379422.0399435
+"속보지난달취업자94만명증가청년층146만명60세이상133만명": 1797379422.0399435,
+"stocksfallwithenergysharesustreasuryyieldsdip": 1797380181.8139074,
+"코스피외인기관동반매도에24급락4800대로밀려": 1797380183.1973348,
+"속보코스피장초반2대하락4천800대로밀려코스닥1대": 1797380183.1973352,
+"코스피장초반2대하락4800대로밀려코스닥1대": 1797380183.1973367,
+"속보코스피2대하락출발5천피아래로": 1797380183.1973372,
+"속보코스피253내린488331출발코스닥은73176": 1797380183.1973372,
+"코스피美증시부진에253하락한488331출발": 1797380183.1973376,
+"속보코스피25하락한4880선에서출발": 1797380183.9235582
 }
 }
