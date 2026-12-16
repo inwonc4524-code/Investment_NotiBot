@@ -3563,11 +3563,34 @@
 "run": "breaking",
 "added": 1797441516,
 "pv": "2e3030f5"
+},
+{
+"key": "newyorkattorneygeneralletitiajamesopensnvidiainvestigation",
+"keys": [
+"newyorkattorneygeneralletitiajamesopensnvidiainvestigation",
+"newyorksattorneygeneralopensinvestigationintonvidia",
+"newyorkattorneygeneralletitiajamesopenedprobeintonvidia"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "New York Attorney General Letitia James opens Nvidia investigation",
+"show": "뉴욕 법무장관 레티티아 제임스(Letitia James)가 엔비디아 조사에 착수했습니다.",
+"source": "Politico",
+"src_url": "https://www.politico.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTTVYY1J3ZVFmQTZnSV95UWE0M3FtVm1fbWRvZFktcXpqbk9iblNMZnhDQUs1Zzdac0wwLVNkMFdLZXFkTkdMblBTYU5KNnZtUlNtZTBhdGNXcFlJaVZ0a3RIQU80NktubFZBTk1JOHlTdmxoXzVHWjZRR2tEM0dhQ2lVWXZHZFpwNTBfV25Zek1KR180M193d3FfaVhndDVfbVh2aXVmTWpyaVZVMnd6NEFDNmx1UlU?oc=5",
+"url": "https://www.politico.com/news/2026/12/16/new-york-attorney-general-letitia-james-opens-nvidia-investigation-01215559",
+"pub": 1797446160.0,
+"time": "12/17 03:36",
+"run": "breaking",
+"added": 1797446589,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
 "米中建前の融和と水面下の攻防今年4度目首脳会談を現地速報解説": 1797302163.9646192,
-"속보李대통령반도체aidc피지컬ai등3대메가에과감투자": 1797271499.9206576,
 "appledelaysnewaifeaturesforapplewatchaftercustomerfeedbackandprivacyconcerns": 1797278038.45966,
 "appledelayscontroversialwatchailisteningfeaturesindefinitely": 1797278038.4596605,
 "appledelaysitscontroversialsmartwatchailisteningfeatures": 1797278038.459661,
@@ -4239,6 +4262,9 @@
 "삼성전자美텍사스반도체투자1330억달러로확대": 1797441523.0320559,
 "anthropicintalkstobuy17billioninnvidiachips": 1797442233.108526,
 "goldmanapollointalksforanthropics17billionchipfinancingbloombergnewsreports": 1797442233.1085267,
-"goldmanapolloweigh17billionchipdebtdealforanthropic": 1797442233.1085272
+"goldmanapolloweigh17billionchipdebtdealforanthropic": 1797442233.1085272,
+"newyorkattorneygeneralletitiajamesopensnvidiainvestigation": 1797446594.8948073,
+"newyorksattorneygeneralopensinvestigationintonvidia": 1797446594.8948116,
+"newyorkattorneygeneralletitiajamesopenedprobeintonvidia": 1797446594.8948133
 }
 }
