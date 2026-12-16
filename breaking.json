@@ -3491,6 +3491,29 @@
 "time": "12/16 23:40",
 "run": "breaking",
 "added": 1797432770
+},
+{
+"key": "뉴욕증시기술주저가매수에일제히상승나스닥092",
+"keys": [
+"뉴욕증시기술주저가매수에일제히상승나스닥092",
+"뉴욕증시기술주저가매수세에혼조출발마이크론6상승",
+"뉴욕증시기술주저가매수속혼조출발"
+],
+"count": 4,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "뉴욕증시, 기술주 저가 매수에 일제히 상승…나스닥 0.92%↑",
+"show": "뉴욕증시, 기술주 저가 매수에 일제히 상승…나스닥 0.92%↑",
+"source": "블루밍비트",
+"src_url": "https://bloomingbit.io",
+"sum": "혼조세로 출발한 뉴욕증시 3대 지수가 장중 모두 상승세를 나타내고 있다. 반도체주를 중심으로 저가 매수세가 유입되면서 나스닥의 상승폭이 확대됐다. 17일 인베스팅닷컴에 따르면 나스닥 종합지수는 전장 대비 212.84포인트(0.92%) 오른 2만3319.27에 거래되고",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zdmhRbkpsR3VhNEhzMWZub0ZYNkN5clprVUp3ZTljOXZQTTVna1I1M01xRjdnWWxrMDJDNENLbno3YUxBVTl4eW1MNDEwc1dM?oc=5",
+"url": "https://bloomingbit.io/feed/news/126739",
+"pub": 1797434788.0,
+"time": "12/17 00:26",
+"run": "breaking",
+"added": 1797435691
 }
 ],
 "seen": {
@@ -3498,7 +3521,6 @@
 "뉴욕증시기술주반등에일제히상승나스닥12": 1797264208.0341616,
 "뉴욕증시기술주강세속상승출발": 1797264208.0341625,
 "뉴욕증시오라클실적발표앞두고상승출발나스닥127": 1797264208.0341628,
-"뉴욕증시자금조달우려발ai관련주등락에도소폭상승출발": 1797262767.568391,
 "環聯資料外洩事件後信貸凍結服務客戶激增120倍信貸報告查詢量升70173420261214即時財經新聞": 1797264214.1164072,
 "속보李대통령반도체aidc피지컬ai등3대메가에과감투자": 1797271499.9206576,
 "appledelaysnewaifeaturesforapplewatchaftercustomerfeedbackandprivacyconcerns": 1797278038.45966,
@@ -4140,9 +4162,9 @@
 "huangadmitstomoreaffairsaspressurepilesonnvidia": 1797421697.1704125,
 "jensenhuangadmitstoyetmoreaffairsarenvidiastroublesmounting": 1797421697.1704128,
 "快訊台指期夜盤拉鋸戰上漲後又急殺一度失守37k大關": 1797425331.849336,
-"micronstockrallieson85billionappledealmemorychipsarentjustforai": 1797434929.6910968,
-"micronapplesign85billiondealforusmadememorychips": 1797434929.6910958,
-"appleannounces85billiondealwithmicronformemory": 1797434929.691098,
+"micronstockrallieson85billionappledealmemorychipsarentjustforai": 1797434970.3232892,
+"micronapplesign85billiondealforusmadememorychips": 1797434970.3232882,
+"appleannounces85billiondealwithmicronformemory": 1797435690.193831,
 "stolennvidiachipsworth200mrecoveredbypolice": 1797432768.7986197,
 "policerecover200mworthofnvidiachipsafterchasingstolentractorintheus": 1797432768.79862,
 "policerecoveranestimated200minstolennvidiachipsafterpursuingafleeingtractortrail": 1797432768.7986202,
@@ -4153,12 +4175,15 @@
 "micronsstockzoomshigherasthecompanyrevealsan85billionchipdealwithapple": 1797432768.7986076,
 "中한국인반도체기술자에징역8년외교부영사조력지속": 1797434209.5936315,
 "반도체기술유출알린한국인中서징역8년": 1797434209.5936315,
-"애플마이크론과85억달러계약美메모리생산확대": 1797434930.1167006,
-"美특징주애플마이크론85억弗메모리반도체공급계약마이크론급등": 1797434930.1167014,
-"마이크론애플美메모리반도체생산협력85억달러규모계약": 1797434930.1167018,
-"micronapplestrike85busmadememorydealwithproductionsetfor2028mustocksurges": 1797434929.6910956,
-"appleandmicronenter85billionpartnershipformemory": 1797434929.6910968,
-"애플과85억달러계약에마이크론6급등엔비디아도반등월가업다운": 1797434930.1167004,
-"appleannouncedamemorydealwithmicronthechipmakersstockissoaring": 1797434929.691095
+"애플마이크론과85억달러계약美메모리생산확대": 1797434970.7632742,
+"美특징주애플마이크론85억弗메모리반도체공급계약마이크론급등": 1797434970.763275,
+"마이크론애플美메모리반도체생산협력85억달러규모계약": 1797434970.763275,
+"micronapplestrike85busmadememorydealwithproductionsetfor2028mustocksurges": 1797435690.1938298,
+"appleandmicronenter85billionpartnershipformemory": 1797434970.3232887,
+"애플과85억달러계약에마이크론6급등엔비디아도반등월가업다운": 1797434970.763274,
+"appleannouncedamemorydealwithmicronthechipmakersstockissoaring": 1797435690.1938293,
+"뉴욕증시기술주저가매수에일제히상승나스닥092": 1797435691.440447,
+"뉴욕증시기술주저가매수세에혼조출발마이크론6상승": 1797435691.4404485,
+"뉴욕증시기술주저가매수속혼조출발": 1797435691.4404492
 }
 }
