@@ -3539,6 +3539,30 @@
 "time": "12/17 01:24",
 "run": "breaking",
 "added": 1797438609
+},
+{
+"key": "anthropicintalkstobuy17billioninnvidiachips",
+"keys": [
+"anthropicintalkstobuy17billioninnvidiachips",
+"goldmanapollointalksforanthropics17billionchipfinancingbloombergnewsreports",
+"goldmanapolloweigh17billionchipdebtdealforanthropic"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Anthropic in talks to buy $17 billion in Nvidia chips",
+"show": "앤트로픽, 엔비디아 칩 170억 달러 구매 협상 중",
+"source": "Yahoo Finance",
+"src_url": "https://finance.yahoo.com",
+"sum": "앤트로픽은 약 170억 달러 상당의 엔비디아 칩을 구매하기 위해 협상 중인 것으로 알려졌습니다.",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5",
+"url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html",
+"pub": 1797441207.0,
+"time": "12/17 02:13",
+"run": "breaking",
+"added": 1797441516,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -4206,12 +4230,15 @@
 "뉴욕증시기술주저가매수에일제히상승나스닥092": 1797437131.5701234,
 "뉴욕증시기술주저가매수세에혼조출발마이크론6상승": 1797437131.5701244,
 "뉴욕증시기술주저가매수속혼조출발": 1797437131.570125,
-"삼성전자美텍사스투자1330억달러로확대공장3곳추가": 1797440763.7699728,
-"삼성전자美반도체에최대180조원투자테일러공장3곳추가globalmoneyclub": 1797440763.769973,
+"삼성전자美텍사스투자1330억달러로확대공장3곳추가": 1797441523.0320563,
+"삼성전자美반도체에최대180조원투자테일러공장3곳추가globalmoneyclub": 1797441523.0320568,
 "삼성美반도체투자36배로확대텍사스에추가2나노공장건설": 1797438609.549745,
-"삼성전자美텍사스투자최대180조원공장3곳추가cnbc": 1797440763.7699747,
+"삼성전자美텍사스투자최대180조원공장3곳추가cnbc": 1797440794.3122947,
 "삼성전자텍사스투자1330억달러로확대추진첨단반도체공장3곳추가": 1797440043.1794248,
-"hbm수주올인삼성전자美텍사스반도체투자36배로확대": 1797440763.7699742,
-"삼성전자美텍사스반도체투자1330억달러로확대": 1797440763.7699723
+"hbm수주올인삼성전자美텍사스반도체투자36배로확대": 1797441523.032057,
+"삼성전자美텍사스반도체투자1330억달러로확대": 1797441523.0320559,
+"anthropicintalkstobuy17billioninnvidiachips": 1797441521.9758303,
+"goldmanapollointalksforanthropics17billionchipfinancingbloombergnewsreports": 1797441521.975835,
+"goldmanapolloweigh17billionchipdebtdealforanthropic": 1797441521.9758368
 }
 }
