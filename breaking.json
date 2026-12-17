@@ -1,27 +1,6 @@
 {
 "items": [
 {
-"key": "속보李대통령반도체aidc피지컬ai등3대메가에과감투자",
-"keys": [
-"속보李대통령반도체aidc피지컬ai등3대메가에과감투자"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보]李대통령 \"반도체·AIDC·피지컬 AI 등 3대 메가에 과감 투자\"",
-"show": "[속보]李대통령 \"반도체·AIDC·피지컬 AI 등 3대 메가에 과감 투자\"",
-"source": "파이낸셜뉴스",
-"src_url": "https://www.fnnews.com",
-"sum": "이재명 대통령 14일(현지시간) 미국 마이애미 트럼프 내셔널 도럴 클럽하우스 G20 제1세션 참석. cjk@fnnews.com 최종근 기자",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82VjBlbFcybHdwaWczcFZIaFVBZG9fNktGaHo3YlhFVm9DN0YzcTRHeE9nOC1YcTNYOXRxbUZlYTAyQzgycU9TMmhmeEJJbnZBZllOcUp0NkM4QQ?oc=5",
-"url": "https://www.fnnews.com/news/202612150154298203",
-"pub": 1797268158.0,
-"time": "12/15 02:09",
-"run": "breaking",
-"added": 1797268556
-},
-{
 "key": "appledelaysnewaifeaturesforapplewatchaftercustomerfeedbackandprivacyconcerns",
 "keys": [
 "appledelaysnewaifeaturesforapplewatchaftercustomerfeedbackandprivacyconcerns",
@@ -3883,6 +3862,28 @@
 "run": "breaking",
 "added": 1797526066,
 "pv": "2e3030f5"
+},
+{
+"key": "央行升息潮突發變數英國央行維持4基準利率不變投票數據54此前升息機率高達近八成",
+"keys": [
+"央行升息潮突發變數英國央行維持4基準利率不變投票數據54此前升息機率高達近八成"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "tw",
+"region": "🇹🇼 대만",
+"title": "「央行升息潮」突發變數：英國央行維持4%基準利率不變，投票數據5：4，此前升息機率高達近八成",
+"show": "“중앙은행 금리 인상 물결”의 급격한 변화: 영란은행은 기준 금리를 5:4로 투표하여 4%로 그대로 유지했습니다. 금리 인상 가능성은 과거 80%까지 높았다.",
+"source": "鉅亨網",
+"src_url": "https://news.cnyes.com",
+"sum": "Planet Daily Odaily Planet Daily News 현지 시간으로 12월 17일, 영국 은행은 올해 마지막 통화 정책 결정을 발표하며 기준 금리를 4%로 유지하겠다고 발표했습니다. 올해 11월 영란은행은 3년여 만에 처음으로 금리를 인상했습니다. 그러나 불과 6주 뒤 영란은행은 금리 인상 '일시정지' 버튼을 눌렀다. 12월 금리 성명서에 따르면 영란은행 통화정책위원회 위원 9명 중 5명은 금리를 동결하지 않을 것을 지지했고, 4명은 금리를 0.25%포인트 인상해 4.25%로 주장했다. 이번 결정은 많은 시장 참여자들의 기대를 뛰어넘었습니다. 금리 결정이 발표되기 하루 전만 해도 시장에서는 영란은행이 금리를 인상할 가능성이 여전히 80%에 가까울 것으로 예상했다. (파이낸셜타임스) 발행인은 이 기사의 내용에 대해 전적인 책임을 집니다. 암호화폐에 투자하기 전에 철저한 조사를 수행하고 관련 위험을 이해하며 위험 허용 범위를 신중하게 평가하십시오. 높은 단기 수익에 대한 유혹으로 인해 상당한 손실이 발생할 가능성이 있다는 사실을 깨닫지 못하게 하십시오.",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5laC1fNjNsbVJlV0VKYkdmNkhIN2NqMmw2OVg5MGlGeWM2eVhodWp6YzAySUQxQTNkZENBOXRjSTJXVGpqVVZTUDRPM01WQVE?oc=5",
+"url": "https://news.cnyes.com/news/id/6697457",
+"pub": 1797527109.0,
+"time": "12/18 02:05",
+"run": "breaking",
+"added": 1797527511,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -4542,6 +4543,7 @@
 "盤中速報moonriver大漲4936報023美元": 1797523875.8115425,
 "lutnicksaysindictmentcomingforalicehuangovernvidiascandal": 1797526071.6304977,
 "lutnicksaysalicehuangchinesebusinesswomaninnvidiascandalwillsoonbeindicted": 1797526071.6305027,
-"ustoindictalicehuangchinesebusinesswomaninnvidiascandalcommercesecretarysays": 1797526071.6305037
+"ustoindictalicehuangchinesebusinesswomaninnvidiascandalcommercesecretarysays": 1797526071.6305037,
+"央行升息潮突發變數英國央行維持4基準利率不變投票數據54此前升息機率高達近八成": 1797527511.633184
 }
 }
