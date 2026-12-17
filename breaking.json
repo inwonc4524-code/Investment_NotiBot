@@ -1,28 +1,6 @@
 {
 "items": [
 {
-"key": "快訊台指期夜盤37000點拉鋸高低震盪逾500點",
-"keys": [
-"快訊台指期夜盤37000點拉鋸高低震盪逾500點"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "tw",
-"region": "🇹🇼 대만",
-"title": "快訊／台指期夜盤37000點拉鋸 高低震盪逾500點",
-"show": "뉴스/대만 지수 선물은 야간 거래에서 37,000포인트에서 시소를 보이며 500포인트 이상 변동했습니다.",
-"source": "TVBS新聞",
-"src_url": "http://news.tvbs.com.tw",
-"sum": "대만증시는 오늘(14일) 상승세를 보이며 3만7천선 부근에서 장단기 줄다리기 국면에 빠졌다. 오후 8시 40분쯤 대만지수선물은 야간거래에서 51포인트(0.14%) 상승한 37,155포인트에 마감했고, 고점과 저점 변동 폭도 한때 500포인트를 넘었다.",
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14ZENyZnM3YnhSaUJnT1k0ekJVdmExUmFidUJMQ1N3M1ZMWGZYNUdGVWd5bUNpLUFQRkdfdHYwVzVwbnAzNzd6aFFUWUVpQQ?oc=5",
-"url": "http://news.tvbs.com.tw/money/4065249",
-"pub": 1797253080.0,
-"time": "12/14 21:58",
-"run": "breaking",
-"added": 1797254018,
-"pv": "2e3030f5"
-},
-{
 "key": "속보뉴욕증시g20앞두고상승출발나스닥076",
 "keys": [
 "속보뉴욕증시g20앞두고상승출발나스닥076"
@@ -3812,13 +3790,34 @@
 "run": "breaking",
 "added": 1797511502,
 "pv": "2e3030f5"
+},
+{
+"key": "clevelandfedpresidentbethhammackfedwillneedtoraiseratesafewmoretimesin2027",
+"keys": [
+"clevelandfedpresidentbethhammackfedwillneedtoraiseratesafewmoretimesin2027",
+"fedshammacksaysafewmoreratehikesneededin2027",
+"fedshammacksaysafewmoreratehikesneeded"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Cleveland Fed President Beth Hammack: Fed will need to raise rates 'a few more times in 2027'",
+"show": "베스 해맥 클리블랜드 연준 총재: 연준은 '2027년에 금리를 몇 번 더 인상해야 할 것'",
+"source": "CNBC",
+"src_url": "https://www.cnbc.com",
+"sum": "CNBC의 Steve Liesman이 최신 뉴스를 보도합니다.",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUUlVVFRsWFNFUTlrY3FSQ29SRzljaXcxNUM3dXE0TUFFVklZUmI0UzZnRGg1WWJXUjdXM1lldk5ZMGpMWjFHSEZfS3FhVTMtdWNxZmVXY0d3U2NWV1hGcG5vck13OVhvTU5MLW84Y2hJMWhmOVJDb2VXbXk1dkh6dTdBdkxHMDRBakpVTlI1Znl3TWxXazJweGFfc21wNENCVkt3S09XaDZGVzI0S180RXVNX0ZzMXBWZnY0UU1OQlpTaUtFYVJZRVdpVGlKQQ?oc=5",
+"url": "https://www.cnbc.com/video/2026/12/17/cleveland-fed-president-beth-hammack-fed-will-need-to-raise-rates-a-few-more-times-in-2027.html",
+"pub": 1797511907.0,
+"time": "12/17 21:51",
+"run": "breaking",
+"added": 1797512940,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
-"teslasassisteddrivingsystemwinseuwideapproval": 1797339998.3179493,
 "快訊台指期夜盤v轉反攻急拉271點收復36k": 1797341439.1506753,
-"teslastockjumpsaftereuvotestoapproveassisteddriving": 1797339998.3179483,
-"teslawinseuwideapprovalvoteforassisteddrivingformerlyfsd": 1797339998.3179488,
 "eumemberstatesvotetobackteslaassisteddrivingacrossthebloc": 1797340726.2142959,
 "teslasassisteddrivinggetsgreenlightfromeumemberstates": 1797340726.2143,
 "teslagetseuapprovalforassisteddriving": 1797340726.214301,
@@ -4463,7 +4462,7 @@
 "第2戶房貸天花板拆了央行同步升息半碼放寬成數購屋族試算必看這2點": 1797502033.824539,
 "央行升息半碼取消第二戶房貸成數上限豪宅線調高千萬元": 1797501281.09728,
 "央行宣布明起升息半碼終結自2024年以來連10凍": 1797502755.4341826,
-"央行升息半碼房市信用管制祭4大鬆綁措施": 1797502033.8245378,
+"央行升息半碼房市信用管制祭4大鬆綁措施": 1797512948.0377622,
 "央行升息半碼重貼現率寫18年新高房市管制再鬆綁": 1797502033.8245387,
 "央行鬆綁信用管制全聯會陳勝宏提4建言呼籲恢復第2戶寬限期": 1797505670.9590375,
 "央行房市鬆綁又升息陳勝宏提4大建言籲恢復第2戶房貸寬限期": 1797505670.959038,
@@ -4474,7 +4473,11 @@
 "한은세종이전에최소9600억원든다본점신축에만8년이상": 1797507108.0308053,
 "4000억들여신축한지3년됐는데한은세종이전땐최소1조8년든다": 1797507108.030806,
 "한은세종이전에최소9600억대외신인도하락우려": 1797507108.0308063,
-"快訊反彈行情不停台股飆1400點台指期夜盤續揚劍指39k": 1797511502.5288284,
-"央行升息半碼台指期夜盤嗨飆逾400點39k在望": 1797511502.5288305
+"快訊反彈行情不停台股飆1400點台指期夜盤續揚劍指39k": 1797512948.0377674,
+"央行升息半碼台指期夜盤嗨飆逾400點39k在望": 1797512218.160879,
+"clevelandfedpresidentbethhammackfedwillneedtoraiseratesafewmoretimesin2027": 1797512946.4440162,
+"fedshammacksaysafewmoreratehikesneededin2027": 1797512946.44402,
+"fedshammacksaysafewmoreratehikesneeded": 1797512946.4440212,
+"央行升息半碼房貸族壓力增青安貸款利率19起跳": 1797512948.037763
 }
 }
