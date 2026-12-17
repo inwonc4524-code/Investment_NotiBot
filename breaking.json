@@ -3884,6 +3884,28 @@
 "run": "breaking",
 "added": 1797527511,
 "pv": "2e3030f5"
+},
+{
+"key": "歐洲央行如預期升息英國意外按兵不動歐股收高",
+"keys": [
+"歐洲央行如預期升息英國意外按兵不動歐股收高"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "tw",
+"region": "🇹🇼 대만",
+"title": "歐洲央行如預期升息、英國意外按兵不動 歐股收高",
+"show": "유럽중앙은행(ECB)은 예상대로 금리를 인상했고, 영국은 예상치 못하게 금리를 동결했으며, 유럽 증시는 상승세를 마감했습니다.",
+"source": "自由時報",
+"src_url": "https://stock.ltn.com.tw",
+"sum": "유럽중앙은행(European Central Bank)은 오늘 시장의 예상대로 금리를 0.25% 포인트 인상했습니다. 영란은행은 예상치 못하게 금리를 동결했고 지속적으로 금리를 인상하지 않았습니다. 위에서 언급한 금리 결정이 발표된 후 유럽 주식은 상승세를 확대했으며 오늘 3대 주요 주식 시장 모두 상승세로 마감했습니다. 런던 FTSE 100 지수는 99.64포인트(0.95%) 오른 10,596.25포인트에 마감했습니다. 프랑크푸르트 DAX 지수는 352.14포인트, 1.42% 급등한 25175.51포인트를 기록했다.",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZb3BMekpHamU2UGRzdTR0UnAwSy11U2tvaUdTT0g3UGx5cXYzNDVLVWQxM1FVcUlad2Z5Z1ltMi1ORlo5QmJ3X1FUbDVNbWpmbEE1ekhHay0?oc=5",
+"url": "https://stock.ltn.com.tw/article/pgyqrqyevv83",
+"pub": 1797530164.0,
+"time": "12/18 02:56",
+"run": "breaking",
+"added": 1797531153,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
@@ -4544,6 +4566,7 @@
 "lutnicksaysindictmentcomingforalicehuangovernvidiascandal": 1797526071.6304977,
 "lutnicksaysalicehuangchinesebusinesswomaninnvidiascandalwillsoonbeindicted": 1797526071.6305027,
 "ustoindictalicehuangchinesebusinesswomaninnvidiascandalcommercesecretarysays": 1797526071.6305037,
-"央行升息潮突發變數英國央行維持4基準利率不變投票數據54此前升息機率高達近八成": 1797528226.947466
+"央行升息潮突發變數英國央行維持4基準利率不變投票數據54此前升息機率高達近八成": 1797530431.7052484,
+"歐洲央行如預期升息英國意外按兵不動歐股收高": 1797531153.672878
 }
 }
