@@ -1,27 +1,6 @@
 {
 "items": [
 {
-"key": "속보뉴욕증시g20앞두고상승출발나스닥076",
-"keys": [
-"속보뉴욕증시g20앞두고상승출발나스닥076"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보] 뉴욕증시, G20 앞두고 상승 출발…나스닥 0.76%↑",
-"show": "[속보] 뉴욕증시, G20 앞두고 상승 출발…나스닥 0.76%↑",
-"source": "뉴시스",
-"src_url": "https://www.newsis.com",
-"sum": "[속보] 뉴욕증시, G20 앞두고 상승 출발…나스닥 0.76%↑",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDaEZDX1BXenpYNUswZm5ZZUxIc19RTmRMb0ZOc0kyMHA3TFhVU3pGRGs3OWdwdFdSRlVZQ0FKamJzOGxkXzVveEV0R1dCS2tNeHlkRGJlQjN4R3hiWXNiX9IBeEFVX3lxTFBQTHREVm1MaHVuampBbnJQYzllanhaX1RFdVJjVkxIdV9oWFFXa1B1cXo2eHVMeHQxbW1ZYm5YTU9VajFoa3hLOXhVdm85UHByRFJUY3RPLS1FWHV2WEpJZVQwUHcwNzFMVmVtTy1VMmhBaV9zSXJ2YQ?oc=5",
-"url": "https://www.newsis.com/view/NISX20261214_0003908703",
-"pub": 1797259069.0,
-"time": "12/14 23:37",
-"run": "breaking",
-"added": 1797259834
-},
-{
 "key": "人行公布首11個月新增貸款1164萬億人幣11月増2200億勝預期224820261214即時財經新聞",
 "keys": [
 "人行公布首11個月新增貸款1164萬億人幣11月増2200億勝預期224820261214即時財經新聞"
@@ -3814,10 +3793,51 @@
 "run": "breaking",
 "added": 1797512940,
 "pv": "2e3030f5"
+},
+{
+"key": "속보美상무반도체中유출의혹앨리스황에곧기소될것",
+"keys": [
+"속보美상무반도체中유출의혹앨리스황에곧기소될것"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보] 美상무, 반도체 中유출 의혹 앨리스 황에 곧 기소될 것",
+"show": "[속보] 美상무, 반도체 中유출 의혹 앨리스 황에 곧 기소될 것",
+"source": "SBS Biz",
+"src_url": "https://biz.sbs.co.kr",
+"sum": "[속보] 美상무, 반도체 中유출 의혹 앨리스 황에 \"곧 기소될 것\"…",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BZmtBYVNSYko5UUxKWXJLQUwtWVpkRkFTMTljYmhZU3NQbzhIS2NkODJmUDdIMElqc2hzWmNpX2FkcmZiLTdQQkNkZ1kyUDQwN3dz0gFYQVVfeXFMTzJwTUNRRTl1Wlh2Z01VcU95RTVyd2V2YVNlVG4yWllEeGl5MTgyckZSdkhlSlN6R1EzN2RpS0JhVUFEbUZpQWJXWTBGZEwtRFhNUTVPU0hfWg?oc=5",
+"url": "https://biz.sbs.co.kr/article/20000353559",
+"pub": 1797518040.0,
+"time": "12/17 23:34",
+"run": "breaking",
+"added": 1797518756
+},
+{
+"key": "속보뉴욕증시기술주반등에상승출발나스닥19",
+"keys": [
+"속보뉴욕증시기술주반등에상승출발나스닥19"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보]뉴욕증시, 기술주 반등에 상승 출발…나스닥 1.9%↑",
+"show": "[속보]뉴욕증시, 기술주 반등에 상승 출발…나스닥 1.9%↑",
+"source": "뉴시스",
+"src_url": "https://www.newsis.com",
+"sum": "2026.12.17 (목) 서울 4.3℃ 국제 등록 2026.12.17 23:32:58 Copyright © NEWSIS.COM, 무단 전재 및 재배포 금지 많이 본 사진 사랑스러운 장다아 이세영 '예뻐' 힐링 미모 오연서 미모의 차주영 매력적인 수영 매력적인 이다희 뉴시스Pic 국민의힘, 조희대 탄핵 기각·李 재판 재개 촉구 김규하 합참의장 후보자 인사청문회… 국힘 불참으로 '반쪽 청문회' 한국은행 노조, 정부의 지방 이전 방침 규탄… 로비엔 근조화환도 임명 당일 방미길 오른 임웅순 신임 외교장관 그래픽뉴스 내년 표준 단독주택 공시가 2.83%인상…서울 5.45% 이시간 핫뉴스 오늘의 헤드라인 \"헌재 평의, 曺 탄핵 논의 없었다",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51QVZKeUEwYk5VamgxNjlqMlJkampnRHRJakFIS3NHc1lzbFg4cTFwWW9xYXR3QWlEUG9QRmRIV3A0NFBkOTEwT2xJZEFoWFlzZm9lVUxxZS1wMThnM21lOdIBeEFVX3lxTE5naWxTeDExUXdmZHJnZzdXVk1KemduTDBUeDd1UG9mWGNhZWJDV21qdkN1RlhxYWhzNV9hQWtxbF9HSFhxSWs1czFmT2RMNXlaRkRHLVNqVW5DNTYwWlAxVGhPczZQTHFCZnFJRWFodGlRVWNocVRzMw?oc=5",
+"url": "https://www.newsis.com/view/NISX20261217_0003914109",
+"pub": 1797517978.0,
+"time": "12/17 23:32",
+"run": "breaking",
+"added": 1797518757
 }
 ],
 "seen": {
-"속보美11월생산자물가전월比01예상부합": 1797344381.5557244,
 "속보뉴욕증시ai투자심리회복에상승출발나스닥09": 1797347265.3171716,
 "용인sk하이닉스반도체건설현장정전11시간만에복구": 1797347265.3171463,
 "sk하이닉스반도체클러스터건설현장정전11시간만에복구": 1797347265.317148,
@@ -4473,6 +4493,8 @@
 "clevelandfedpresidentbethhammackfedwillneedtoraiseratesafewmoretimesin2027": 1797515126.8446517,
 "fedshammacksaysafewmoreratehikesneededin2027": 1797515126.8446522,
 "fedshammacksaysafewmoreratehikesneeded": 1797515126.8446527,
-"央行升息半碼房貸族壓力增青安貸款利率19起跳": 1797512948.037763
+"央行升息半碼房貸族壓力增青安貸款利率19起跳": 1797512948.037763,
+"속보美상무반도체中유출의혹앨리스황에곧기소될것": 1797518756.8298154,
+"속보뉴욕증시기술주반등에상승출발나스닥19": 1797518757.6804087
 }
 }
