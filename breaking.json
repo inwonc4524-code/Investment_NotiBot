@@ -1,29 +1,6 @@
 {
 "items": [
 {
-"key": "뉴욕마켓워치다우나스닥올해상승분다토해내주식달러채권혼조",
-"keys": [
-"뉴욕마켓워치다우나스닥올해상승분다토해내주식달러채권혼조",
-"뉴욕증시이틀째하락다우나스닥올해상승분반납",
-"뉴욕증시인플레우려에하락올해상승분전부반납글로벌마켓모닝브리핑"
-],
-"count": 3,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[뉴욕마켓워치] 다우·나스닥 올해 상승분 다 토해내…주식·달러↓채권 혼조",
-"show": "[뉴욕마켓워치] 다우·나스닥 올해 상승분 다 토해내…주식·달러↓채권 혼조",
-"source": "연합인포맥스",
-"src_url": "https://news.einfomax.co.kr",
-"sum": "15일(현지시간) 뉴욕 금융시장은 인공지능(AI) 투자에 대한 불안감이 지속되는 가운데 미국 연방준비제도(연준·Fed)의 과도한 긴축에 따른 경기 둔화 우려가 부각되면서 위험회피 분위기가 짙어졌다.인공지능(AI) 대장주인 엔비디아가 불과 두 달여 만에 사상 최고가 대비 반토막 난 가운데 다우존스30산업평균지수와 나스닥 종합지수는 올해 상승분을 모두 반납했다.오라클의 호실적에도 AI 투자에 대한 불안감이 가시지 않은 데다 미국 연방준비제도(연준·Fed)의 추가 긴축이 경기 둔화를 초래할 수 있다는 우려까지 겹치면서 투자심리가 위축됐",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53UWQ0WkVMN0RQZFdfcm5pOURNcmN0R0p1OWNBWEtCMVloQ3pfQUtsVnZsTk1pOGE3dzlPcWRpRE0xdFVxR3JHSFFrNjYzdVFMREJDekl3UElieS1TYkVkZkFzYU5ESEpBcllyTzJhWHk?oc=5",
-"url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449782",
-"pub": 1797377698.0,
-"time": "12/16 08:34",
-"run": "breaking",
-"added": 1797379420
-},
-{
 "key": "stocksfallwithenergysharesustreasuryyieldsdip",
 "keys": [
 "stocksfallwithenergysharesustreasuryyieldsdip"
@@ -3778,21 +3755,38 @@
 "time": "12/19 07:48",
 "run": "breaking",
 "added": 1797635027
+},
+{
+"key": "trumprenewswishtofirefedslisacookwithreportduesoon",
+"keys": [
+"trumprenewswishtofirefedslisacookwithreportduesoon",
+"trumprenewscritiqueoffedslisacookwithreportduesoon"
+],
+"count": 3,
+"theme": "🚨 미국 속보",
+"rk": "us",
+"region": "🇺🇸 미국",
+"title": "Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon",
+"show": "트럼프, 보고서 마감 예정인 연준의 리사 쿡 해고 희망 재확인",
+"source": "Bloomberg",
+"src_url": "https://www.bloomberg.com",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzdBUW56bWtPNktqdzFBSkx4cWRicFRUNG4wOUxvRFQtalNVWGJ4bVBVa3JZS1Zpdk1QQWt3UFRVa1JzZHdhSDdVNXZUbVRTVzlxSGU2RVFsZW1CbE5oOFRhTGNyZFNTUWM4WHRhNW01NEdpSHB4VTJXRnl1Q0hOd3BrSU11dnROMXBfZ1pFWlZEakZJVEJiV29LUlNLWXpmUFczVkhpQk5BMEE3OVB2SnNhVQ?oc=5",
+"url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-renews-wish-to-fire-fed-s-lisa-cook-with-report-due-soon",
+"pub": 1797636307.0,
+"time": "12/19 08:25",
+"run": "breaking",
+"added": 1797637944,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
 "試合速報・結果サッカー野球ゴルフの競技データ": 1797531919.249095,
-"속보트럼프중국과첨단아닌반도체협력확대의향": 1797464135.3906753,
-"뉴욕증시ai반도체주강세에일제히상승": 1797464135.3906658,
-"삼성전자美텍사스공장3곳추가투자금181조원으로확대": 1797464086.115817,
-"삼성전자텍사스공장3곳추가건설투자181조원으로확대": 1797464135.3906527,
-"삼성전자텍사스투자확대공장3곳추가건설": 1797464086.1158185,
 "마켓무버뉴욕증시트럼프대중반도체수출확대시사에일제히반등나스닥148": 1797465576.2970538,
 "삼성전자美반도체투자1330억달러로확대테일러공장3곳더짓는다": 1797465576.2971532,
 "3분증시뉴욕증시ai반도체주강세에일제히상승": 1797465576.297054,
 "훈풍분반도체주뉴욕증시상승이끌었다뉴스새벽배송": 1797465576.2970543,
 "삼성전자美텍사스반도체투자181조로확대첨단팹3곳추가": 1797467048.6031702,
-"삼성전자美텍사스반도체투자50조180조원확대": 1797464855.5014307,
 "굿모닝美증시반도체주급반등에뉴욕증시상승나스닥148": 1797466295.6297817,
 "속보프리마켓반도체중심급등출발삼성4sk하이닉스5상승": 1797465576.2971573,
 "삼성전자미국내반도체투자50조181조원으로확대": 1797466295.629791,
@@ -4412,9 +4406,12 @@
 "李대통령한은지방이전균형발전위해불가피정책독립예외안돼": 1797631393.3628237,
 "산타랠리시동걸었나나스닥주간55월스트리트in": 1797631393.3628125,
 "뉴욕증시ai불안완화에3대지수사흘째상승": 1797635027.3256762,
-"뉴욕증시사흘째상승다우600p나스닥19": 1797636467.6650963,
+"뉴욕증시사흘째상승다우600p나스닥19": 1797636503.3932552,
 "뉴욕증시ai불안완화에사흘째상승나스닥19종합": 1797635745.7998168,
-"뉴욕증시ai불안완화에사흘째상승마감": 1797636467.6650946,
-"뉴욕채권증시사흘째상승에베어플랫변동은제한적": 1797636467.6650956
+"뉴욕증시ai불안완화에사흘째상승마감": 1797637950.5523694,
+"뉴욕채권증시사흘째상승에베어플랫변동은제한적": 1797637950.5523698,
+"美증시ai불안완화에3일연속상승보안株강세투자360": 1797637950.5523686,
+"trumprenewswishtofirefedslisacookwithreportduesoon": 1797637949.753185,
+"trumprenewscritiqueoffedslisacookwithreportduesoon": 1797637949.7531896
 }
 }
