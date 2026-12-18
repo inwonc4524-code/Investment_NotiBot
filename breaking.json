@@ -1,52 +1,6 @@
 {
 "items": [
 {
-"key": "eumemberstatesvotetobackteslaassisteddrivingacrossthebloc",
-"keys": [
-"eumemberstatesvotetobackteslaassisteddrivingacrossthebloc",
-"teslasassisteddrivinggetsgreenlightfromeumemberstates",
-"teslagetseuapprovalforassisteddriving",
-"teslawinseuapprovalforassisteddrivingrollout"
-],
-"count": 4,
-"theme": "🚨 미국 속보",
-"rk": "us",
-"region": "🇺🇸 미국",
-"title": "EU member states vote to back Tesla Assisted Driving across the bloc",
-"show": "EU 회원국들은 블록 전체에서 테슬라 Assisted Driving을 지원하기로 투표했습니다.",
-"source": "Startup Fortune",
-"src_url": "https://startupfortune.com",
-"sum": "EU 국가들은 12월 15일에 자격을 갖춘 다수로 테슬라 Assisted Driving(이전 FSD)을 지원했습니다. 위원회는 출시 전 1월에 이를 채택해야 합니다.",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdXRoMHlIZnBBLU5FN0paTG9JaDBzZUctWVRUdUNYZ29TWXVVY3JRdFhvSXp6Nm5ET1B2QmxlOHVFaWJlbjkyZUpvWkoxTWZRRGNWYVBUU0Q5WF8tcnhpdFVLOEZ4NWQ1TWJPWUJ3anI0ZTFNMWFMV2dhMWFubUgzSzJDY1VKeTBmVnlRTmNQZm9tY3hPRXROSHRKVTg?oc=5",
-"url": "https://startupfortune.com/eu-member-states-vote-to-back-tesla-assisted-driving-across-the-bloc/",
-"pub": 1797340073.0,
-"time": "12/15 22:07",
-"run": "breaking",
-"added": 1797340720,
-"pv": "2e3030f5"
-},
-{
-"key": "속보美11월생산자물가전월比01예상부합",
-"keys": [
-"속보美11월생산자물가전월比01예상부합"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보]美 11월 생산자물가 전월比 0.1%↓…예상 부합",
-"show": "[속보]美 11월 생산자물가 전월比 0.1%↓…예상 부합",
-"source": "edaily.co.kr",
-"src_url": "https://www.edaily.co.kr",
-"sum": "미국의 11월 생산자물가가 휘발유 가격 급락에 힘입어 소폭 하락했다. 다만 에너지와 식품 등을 뺀 근원 물가는 여전히 오름세를 이어갔다. 미국 공장 노동자 (사진=AFP)미국 노동통계국(BLS)은 15일(현지시간) 11월 최종수요 생산자물가지수(PPI)가 전월보다 ...",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMzRBdGFPZ2JndmxFNW9oaGFWZmh4emdTYzhLdExpNEROdjVibEhyaFdhSnJVMVZMYzRUV01ab3h3Rl9HRmh5dzM2UnJjaVZXUktSa2JhaUt4bFVra0dPc2w1SG9VU0ZvcGVUcEdHaXRvZVV3akt5UEtqUHkxZmhhOQ?oc=5",
-"url": "https://www.edaily.co.kr/News/Read?newsId=04857686645678848&mediaCodeNo=257",
-"pub": 1797341509.0,
-"time": "12/15 22:31",
-"run": "breaking",
-"added": 1797344351
-},
-{
 "key": "속보뉴욕증시ai투자심리회복에상승출발나스닥09",
 "keys": [
 "속보뉴욕증시ai투자심리회복에상승출발나스닥09"
@@ -4586,6 +4540,6 @@
 "央行升息國銀存款利率1221起調整產經": 1797596122.8412979,
 "定存族有福了公股銀跟進央行升息1221起存款利率全面調升金融": 1797596843.1653442,
 "央行升息國銀存款利率1221起調整": 1797596843.1653454,
-"快訊台指期夜盤強彈一度大漲519點衝上39k": 1797598287.0945792
+"快訊台指期夜盤強彈一度大漲519點衝上39k": 1797601204.9403257
 }
 }
