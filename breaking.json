@@ -1,27 +1,6 @@
 {
 "items": [
 {
-"key": "속보트럼프젠슨황홀대하면중국갈수도그는반도체천재",
-"keys": [
-"속보트럼프젠슨황홀대하면중국갈수도그는반도체천재"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보] 트럼프 \"젠슨 황 홀대하면 중국 갈 수도…그는 반도체 천재\"",
-"show": "[속보] 트럼프 \"젠슨 황 홀대하면 중국 갈 수도…그는 반도체 천재\"",
-"source": "한국경제",
-"src_url": "https://www.hankyung.com",
-"sum": "AI 추천 뉴스 [속보] 트럼프 \"젠슨 황 홀대하면 중국 갈 수도…그는 반도체 천재\" [속보] 트럼프 \"젠슨 황 홀대하면 중국 갈 수도…그는 반도체 천재\" 강경주 기자 memory@hankyung.com",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1SHRWUEdpMHYycnFoRU4wUWtMWjBfaFR0MXJ6MzZLTkd3c3FXQnBKblQ4Tl9zNjZVc1FSNE9OZDdYbGc1eS1fZ2JMMTBjQ0h0d1ZJSDNEY0xGdw?oc=5",
-"url": "https://www.hankyung.com/article/2026121624697",
-"pub": 1797375282.0,
-"time": "12/16 07:54",
-"run": "breaking",
-"added": 1797375788
-},
-{
 "key": "뉴욕마켓워치다우나스닥올해상승분다토해내주식달러채권혼조",
 "keys": [
 "뉴욕마켓워치다우나스닥올해상승분다토해내주식달러채권혼조",
@@ -43,27 +22,6 @@
 "time": "12/16 08:34",
 "run": "breaking",
 "added": 1797379420
-},
-{
-"key": "속보지난달취업자94만명증가청년층146만명60세이상133만명",
-"keys": [
-"속보지난달취업자94만명증가청년층146만명60세이상133만명"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보] 지난달 취업자 9.4만 명 증가...청년층 14.6만 명↓·60세 이상 13.3만 명↑",
-"show": "[속보] 지난달 취업자 9.4만 명 증가...청년층 14.6만 명↓·60세 이상 13.3만 명↑",
-"source": "YTN",
-"src_url": "https://www.ytn.co.kr",
-"sum": "지난달 취업자 수가 1년 전 같은 달 보다 9만 명 넘게 늘어나는데 그쳤습니다. 국가데이터처가 발표한 11월 고용동향에 따르면 지난달 전체 취업자는 2천913만9천 명으로 9만4천 명 증가했습니다. 취업자 수는 7월 10만8천 명으로 10만 명을 넘은 뒤 8월 18만4천 명, 9월 11만3천 명, 10월 13만9천 명으로 4개월 연속 10만 명 이상 증가했으나 5개월 만에 증가 폭이 10만 명대 아래로 떨어졌습니다.",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UWm12UkhqeG9KNE5pRlM5MXdyanFNVlVVbFpBcm8xbERsREFLQWp5WFQzbmRFa0RtSEpXRFFsMnRRWmlzTXdkSklRYkk2Y3VFaUNCZ3VVeVVzaHpzNkQ2RkZvenN3Vm5FYXE5emlZRQ?oc=5",
-"url": "https://www.ytn.co.kr/_cs/_ln_0102_202612160800451992_005.html",
-"pub": 1797375600.0,
-"time": "12/16 08:00",
-"run": "breaking",
-"added": 1797379422
 },
 {
 "key": "stocksfallwithenergysharesustreasuryyieldsdip",
@@ -3797,33 +3755,38 @@
 "time": "12/19 06:18",
 "run": "breaking",
 "added": 1797629186
+},
+{
+"key": "뉴욕증시ai불안완화에3대지수사흘째상승",
+"keys": [
+"뉴욕증시ai불안완화에3대지수사흘째상승",
+"뉴욕증시사흘째상승다우600p나스닥19",
+"뉴욕증시ai불안완화에사흘째상승나스닥19종합"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "뉴욕증시, AI 불안 완화에 3대 지수 사흘째 상승",
+"show": "뉴욕증시, AI 불안 완화에 3대 지수 사흘째 상승",
+"source": "KBS 뉴스",
+"src_url": "https://news.kbs.co.kr",
+"sum": "",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIb3gyMUItaHBXd1lOdy10S1hCWWw5VFJIWFFrZzVXVUViMkFwQmFLQzFJbVFDUFBteG9nZFZibmRyVUN2VUd6d1pwa20wU3FFTks1V1IwTUJfLVk?oc=5",
+"url": "https://news.kbs.co.kr/news/view.do?ncd=8743200",
+"pub": 1797634080.0,
+"time": "12/19 07:48",
+"run": "breaking",
+"added": 1797635027
 }
 ],
 "seen": {
 "試合速報・結果サッカー野球ゴルフの競技データ": 1797531919.249095,
-"뉴욕증시ai반도체주강세에일제히상승나스닥15": 1797461950.203181,
-"뉴욕증시기술주급등에일제히상승마감나스닥148": 1797461205.2268958,
-"뉴욕증시반도체주강세에반등나스닥148종합": 1797461205.226896,
-"미중반도체협력기대에뉴욕증시반등": 1797461950.203183,
 "반도체주랠리에3대지수상승나스닥148뉴욕증시브리핑": 1797462645.3774288,
-"반도체훈풍에사흘만에반등나스닥15뉴욕마감": 1797461950.2031827,
-"euleadershaveappointeddecosasthenextpresidentoftheecbwitheffectfrom8february2027": 1797461210.6966045,
-"euleadersappointdecosasnextecbhead": 1797461210.696605,
-"decosgetseuleadersgreenlighttosucceedlagardeatecb": 1797461210.6966052,
-"뉴욕증시ai반도체주강세에일제히상승나스닥15종합": 1797461950.2031832,
-"美股晶片股回魂費半強彈6美光狂飆近8台積電adr勁揚逾5": 1797461951.2453237,
-"科技股領軍費半大漲近6台積電adr漲逾5": 1797461951.2453244,
-"美股收盤科技股反攻費半大漲近6台積電adr漲逾5": 1797461951.2453246,
-"애플마이크론85억달러계약에반도체주반등나스닥15올라": 1797461205.2268813,
-"베선트中에저사양반도체팔아재투자하면좋은일": 1797461950.2033007,
-"스콧베센트美기업中에저사양반도체팔아이익내면좋은일": 1797461950.203301,
-"베선트美기업中에저사양반도체팔아재투자하면좋은일": 1797461950.2033012,
 "속보트럼프중국과첨단아닌반도체협력확대의향": 1797464135.3906753,
-"트럼프시진핑과ai안전장치논의비첨단반도체中과협력의향": 1797461207.393144,
 "spacexisdevelopingaichipswithbroadcomreportsaystheriskfornvidia": 1797462644.7936645,
 "exclusivespacexdevelopinginhouseaichipwithbroadcomsourcessay": 1797462644.793665,
 "spacexisworkingonannvidiaalternativewithbroadcom": 1797462644.7936652,
-"글로벌마켓시황대규모메모리공급계약소식뉴욕증시일제히반등": 1797461950.2031798,
 "글로벌증시반도체반등에뉴욕증시일제상승": 1797462645.3774288,
 "뉴욕증시ai반도체주강세에일제히상승": 1797464135.3906658,
 "삼성전자美텍사스공장3곳추가투자금181조원으로확대": 1797464086.115817,
@@ -4453,6 +4416,9 @@
 "뉴욕증시상승마감주요지수주간연간상승세전환": 1797631393.3628147,
 "한은에지방이전불가피정책의독립성은예외가될수없다": 1797631393.3628237,
 "李대통령한은지방이전균형발전위해불가피정책독립예외안돼": 1797631393.3628237,
-"산타랠리시동걸었나나스닥주간55월스트리트in": 1797631393.3628125
+"산타랠리시동걸었나나스닥주간55월스트리트in": 1797631393.3628125,
+"뉴욕증시ai불안완화에3대지수사흘째상승": 1797635027.3256762,
+"뉴욕증시사흘째상승다우600p나스닥19": 1797635027.3256786,
+"뉴욕증시ai불안완화에사흘째상승나스닥19종합": 1797635027.3256795
 }
 }
