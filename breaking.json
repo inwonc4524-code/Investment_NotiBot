@@ -3773,13 +3773,34 @@
 "time": "12/18 23:31",
 "run": "breaking",
 "added": 1797604874
+},
+{
+"key": "latestnewsbreakingnewstodayentertainmentcricketbusinesspolitics",
+"keys": [
+"latestnewsbreakingnewstodayentertainmentcricketbusinesspolitics"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "sg",
+"region": "🇸🇬 싱가포르",
+"title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+"show": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+"source": "India Today",
+"src_url": "https://www.indiatoday.in",
+"sum": "Women",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONV9OYjdBSy1yUDFoZ3ZqVWx4VXdEdjZ2clpKemJiQl9rckJaYUhYY05qRUxueGQ0cWFpWXBRNzVCcC05MjBOWWM0VmNyZVAwaDBmWWx6VkxBcUk0clpMY3d4dXhfaUhlaWpvUHVWNDlsN1JMaTRzbHhXY1pqck8yYUctTkVfTlpMRER2SGVVUzA3bEg4NUE?oc=5",
+"url": "https://www.indiatoday.in/live-score/series/womens-t20i-tri-series-in-malaysia-2026-15868-0",
+"pub": 1797610574.0,
+"time": "12/19 01:16",
+"run": "breaking",
+"added": 1797613685,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
 "試合速報・結果サッカー野球ゴルフの競技データ": 1797531919.249095,
 "삼성전자美텍사스투자1330억달러로확대공장3곳추가": 1797441523.0320563,
 "삼성전자美반도체에최대180조원투자테일러공장3곳추가globalmoneyclub": 1797441523.0320568,
-"삼성전자美텍사스투자최대180조원공장3곳추가cnbc": 1797440794.3122947,
 "hbm수주올인삼성전자美텍사스반도체투자36배로확대": 1797441523.032057,
 "삼성전자美텍사스반도체투자1330억달러로확대": 1797441523.0320559,
 "anthropicintalkstobuy17billioninnvidiachips": 1797442233.108526,
@@ -4451,6 +4472,7 @@
 "속보뉴욕증시ai반도체주약세속혼조출발나스닥01": 1797607786.4026973,
 "뉴욕증시ai반도체주약세속혼조출발마이크론실적전망에실망": 1797609226.6441348,
 "뉴욕증시마이크론가이던스실망감에도상승출발": 1797609226.6441352,
-"뉴욕증시반도체주위축에도상승출발": 1797609226.6441338
+"뉴욕증시반도체주위축에도상승출발": 1797609226.6441338,
+"latestnewsbreakingnewstodayentertainmentcricketbusinesspolitics": 1797613685.989592
 }
 }
