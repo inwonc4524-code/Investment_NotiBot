@@ -1,27 +1,6 @@
 {
 "items": [
 {
-"key": "속보뉴욕증시ai투자심리회복에상승출발나스닥09",
-"keys": [
-"속보뉴욕증시ai투자심리회복에상승출발나스닥09"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보] 뉴욕증시, AI 투자심리 회복에 상승 출발…나스닥 0.9%↑",
-"show": "[속보] 뉴욕증시, AI 투자심리 회복에 상승 출발…나스닥 0.9%↑",
-"source": "뉴시스",
-"src_url": "https://www.newsis.com",
-"sum": "2026.12.15 (화) 서울 6.2℃ 경제 등록 2026.12.15 23:38:54수정 2026.12.15 23:41:17 Copyright © NEWSIS.COM, 무단 전재 및 재배포 금지 많이 본 사진 고딩형사가 된 김혜윤 19세로 변신한 윤경호 가족계획2로 돌아온 배두나 귀여운 이수현 한국 찾은 어벤져스 둠스데이 주역들 세월을 거스르는 송혜교 뉴시스Pic 이 대통령 부부, 트럼프 주최 G20 만찬 참석…37개국 정상과 교류 민주당, 조희대 탄핵 추진 관련 \"공감대 넓힐 수 있도록 당력 집중\" 영등포청과시장 사거리서 시내버스 추돌 사고 쌍둥이 판다",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCUGFTaXd0SFVOb3NmTnFqdi1xcEt1T2lUWU5ZRnd1TzI4dVlFYUJWS0hRb2NlREl2NWsxUjRodWZjNElhOVNQT2FGTzM0Tkx4X1hvYTQzNUFOdEd5MDdNMdIBeEFVX3lxTE1EWVRKM2pwOGdHemlGNlRacW5taXAtVGNPWFFldmFxWmZtY05LRlFnREN0a0EteElHQ2lYbTN0b3pKX0RWMTFTVExzQVNVV2JfMGM5czF1dFlxUjdKeGRCYWFialhQWFlBeHdBaGFsQ1ppdUtmcHJvdw?oc=5",
-"url": "https://www.newsis.com/view/NISX20261215_0003910451",
-"pub": 1797345534.0,
-"time": "12/15 23:38",
-"run": "breaking",
-"added": 1797346542
-},
-{
 "key": "용인sk하이닉스반도체건설현장정전11시간만에복구",
 "keys": [
 "용인sk하이닉스반도체건설현장정전11시간만에복구",
@@ -3841,6 +3820,27 @@
 "run": "breaking",
 "added": 1797598287,
 "pv": "2e3030f5"
+},
+{
+"key": "속보뉴욕증시ai반도체주약세속혼조출발나스닥01",
+"keys": [
+"속보뉴욕증시ai반도체주약세속혼조출발나스닥01"
+],
+"count": 1,
+"theme": "🌏 해외 속보",
+"rk": "kr",
+"region": "🇰🇷 한국",
+"title": "[속보]뉴욕증시, AI·반도체주 약세 속 혼조 출발…나스닥 0.1%↓",
+"show": "[속보]뉴욕증시, AI·반도체주 약세 속 혼조 출발…나스닥 0.1%↓",
+"source": "뉴시스",
+"src_url": "https://www.newsis.com",
+"sum": "[서울=뉴시스] 신효령 기자 = [뉴욕=AP/뉴시스] 18일(현지 시간) 미국 뉴욕증시 주요 지수는 인공지능(AI)·반도체주가 약세를 보이면서 혼조 출발했다. 사진은 2022년 9월23일 미국 뉴욕증권거래소(NYSE) 건물 밖에 성조기가 펄럭이는 모습. 2026.12.18. ◎공감언론 뉴시스 [email protected]",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBieGdtZFlHaVBUZTd1cFZhSzB6VjJiRTQ1X2Z5YzhKRC1TOXhoNkdWcGliWWRacWJHWTBhM1p0a0hZb091d2xpTWpldndHa2RTT2g5OGZwV1lkRTAwdG41b9IBeEFVX3lxTE96amVkUVdXck52ZFI2cnBQVTNtQ0VGYTlTVFRKNktpRnBxOFh1T1h0MENESE1SX2pIalY1VTZYUWpPTzJKVDJHNWIwbWlNTDFJbFdvWnRDUVhKSEg3d1FoSFg0RnNKVHRvZ3RDWDNSdG40WmRoRmxDNA?oc=5",
+"url": "https://www.newsis.com/view/NISX20261218_0003915748",
+"pub": 1797604295.0,
+"time": "12/18 23:31",
+"run": "breaking",
+"added": 1797604874
 }
 ],
 "seen": {
@@ -4540,6 +4540,7 @@
 "央行升息國銀存款利率1221起調整產經": 1797596122.8412979,
 "定存族有福了公股銀跟進央行升息1221起存款利率全面調升金融": 1797596843.1653442,
 "央行升息國銀存款利率1221起調整": 1797596843.1653454,
-"快訊台指期夜盤強彈一度大漲519點衝上39k": 1797601245.8592057
+"快訊台指期夜盤強彈一度大漲519點衝上39k": 1797601245.8592057,
+"속보뉴욕증시ai반도체주약세속혼조출발나스닥01": 1797604874.370666
 }
 }
