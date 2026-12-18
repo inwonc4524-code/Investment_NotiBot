@@ -1,28 +1,6 @@
 {
 "items": [
 {
-"key": "營收速報2026年12月15日台股大型公司11月營收一覽新增90家",
-"keys": [
-"營收速報2026年12月15日台股大型公司11月營收一覽新增90家"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "tw",
-"region": "🇹🇼 대만",
-"title": "營收速報 - 2026年12月15日台股大型公司11月營收一覽（新增90家）",
-"show": "수익 플래시 보고서 - 2026년 12월 15일 대만 대기업의 11월 수익 요약(신규 기업 90개)",
-"source": "鉅亨網",
-"src_url": "https://news.cnyes.com",
-"sum": "",
-"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MY2VYSzFveXhIaC0xUXcwOC10N0JSTDBnTjVaYmRid25zR2pHdkJ3cmJpUHdoV2NvWTJEc1plaTBjOHE3N0drTXJKbFpDQW8?oc=5",
-"url": "https://news.cnyes.com/news/id/6693608",
-"pub": 1797335325.0,
-"time": "12/15 20:48",
-"run": "breaking",
-"added": 1797336371,
-"pv": "2e3030f5"
-},
-{
 "key": "teslasassisteddrivingsystemwinseuwideapproval",
 "keys": [
 "teslasassisteddrivingsystemwinseuwideapproval",
@@ -3931,15 +3909,35 @@
 "run": "breaking",
 "added": 1797585160,
 "pv": "2e3030f5"
+},
+{
+"key": "兆豐銀行足額反映央行升息半碼一年期定儲利率調升至184",
+"keys": [
+"兆豐銀行足額反映央行升息半碼一年期定儲利率調升至184",
+"央行升息半碼兆豐銀下周一各類存款利率全面調升",
+"央行升息國銀存款利率1221起調整產經"
+],
+"count": 3,
+"theme": "🌏 해외 속보",
+"rk": "tw",
+"region": "🇹🇼 대만",
+"title": "兆豐銀行足額反映央行升息半碼 一年期定儲利率調升至1.84%",
+"show": "메가뱅크는 중앙은행 금리인상 0.125%포인트를 전폭 반영해 1년 정기예금 금리를 1.84%로 인상했다.",
+"source": "UDN",
+"src_url": "https://udn.com",
+"sum": "중앙은행이 금리를 0.125%포인트(0.125%포인트) 인상하겠다고 17일 밝혔고, 시중은행들도 잇달아 각종 예금금리 조정을 발표했다. 메가뱅크는 다음 주 월요일(21일)부터 당좌예금과 정기예금, 정기예금에 중앙은행 금리 인상분인 0.125%포인트를 전액 반영한다고 18일 저녁 밝혔다. 이 중 1년 정기예금 변동금리는 1.715%에서 1.840%로 인상된다.",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IMW1WSWtjYjNOUWFTUzhIU1Y5X2V4Y18tb1lBZlhwY3E5RmpYUGN2dWF6TmdNWXlzNXNSTVRqMHJDcnJDM2txSlhwWVNwN3hW0gFWQVVfeXFMTzlsQzhSTEJybEgzNFBTUmlIM0ZPdHVfMDd0V0FKN0hWNXcxUzBNM3VrRXNycXB3bVo0OUNReEp6R3EzY3V2M01wc3dUMDZMb2JpQnRSbnc?oc=5",
+"url": "https://udn.com/news/story/7239/9949248",
+"pub": 1797594569.0,
+"time": "12/18 20:49",
+"run": "breaking",
+"added": 1797595365,
+"pv": "2e3030f5"
 }
 ],
 "seen": {
 "試合速報・結果サッカー野球ゴルフの競技データ": 1797531919.249095,
 "營收速報2026年12月16日台股大型公司11月營收一覽新增46家": 1797423891.5272508,
-"外匯速報歐元美元eurusd大跌048報1071元": 1797420258.213064,
-"nvidiastocksslideasceohuangreportedlyadmitsmoreaffairs": 1797421697.1704118,
-"huangadmitstomoreaffairsaspressurepilesonnvidia": 1797421697.1704125,
-"jensenhuangadmitstoyetmoreaffairsarenvidiastroublesmounting": 1797421697.1704128,
 "快訊台指期夜盤拉鋸戰上漲後又急殺一度失守37k大關": 1797425331.849336,
 "micronstockrallieson85billionappledealmemorychipsarentjustforai": 1797434970.3232892,
 "micronapplesign85billiondealforusmadememorychips": 1797434970.3232882,
@@ -4630,6 +4628,9 @@
 "港股收市報22006點升133點": 1797584443.260286,
 "本日のサプライズ決算速報12月18日": 1797584445.9234967,
 "盤後速報桂盟5306次交易21日除息125元參考價8285元": 1797587352.3306787,
-"港股收市恒指全周累跌220點力守22000關": 1797586633.067438
+"港股收市恒指全周累跌220點力守22000關": 1797586633.067438,
+"兆豐銀行足額反映央行升息半碼一年期定儲利率調升至184": 1797595365.597432,
+"央行升息半碼兆豐銀下周一各類存款利率全面調升": 1797595365.597434,
+"央行升息國銀存款利率1221起調整產經": 1797595365.5974345
 }
 }
