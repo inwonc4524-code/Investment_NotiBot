@@ -1,53 +1,6 @@
 {
 "items": [
 {
-"key": "코스피외인기관동반매도에24급락4800대로밀려",
-"keys": [
-"코스피외인기관동반매도에24급락4800대로밀려",
-"속보코스피장초반2대하락4천800대로밀려코스닥1대",
-"코스피장초반2대하락4800대로밀려코스닥1대",
-"속보코스피2대하락출발5천피아래로",
-"속보코스피253내린488331출발코스닥은73176",
-"코스피美증시부진에253하락한488331출발"
-],
-"count": 5,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보] 코스피 장초반 2%대 하락 4천800대로 밀려…코스닥 1%대↓",
-"show": "[속보] 코스피 장초반 2%대 하락 4천800대로 밀려…코스닥 1%대↓",
-"source": "news.sbs.co.kr",
-"src_url": "https://news.sbs.co.kr",
-"sum": "코스피가 오늘 장 초반 2% 넘게 하락해 4천800대로 밀렸습니다. 오늘 오전 9시 2분 현재 코스피 지수는 전장보다 143.18포인트 내린 4,866.86입니다.",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjZzcW1YVlN6TkpHVnM2eGJKbHl3ZEZNZzlZRHBGU2o5eVFDU3NzR2VtQVBpZHRzc0tab3ZIZEZrSHNyRnowWmdzRFBsSlJPc05kSDUwNzExbVgzU21mVDZxT0kxN2w1OUZxbnIyUnlQLWVWMkhtSWNBdHl1UWdRakZkUkhoRGhHVFlQMDJ0MA?oc=5",
-"url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895084&plink=RSSLINK&cooper=GSTAND",
-"pub": 1797379575.0,
-"time": "12/16 09:06",
-"run": "breaking",
-"added": 1797380183
-},
-{
-"key": "속보코스피25하락한4880선에서출발",
-"keys": [
-"속보코스피25하락한4880선에서출발"
-],
-"count": 1,
-"theme": "🌏 해외 속보",
-"rk": "kr",
-"region": "🇰🇷 한국",
-"title": "[속보] 코스피, 2.5% 하락한 4880선에서 출발",
-"show": "[속보] 코스피, 2.5% 하락한 4880선에서 출발",
-"source": "Chosunbiz",
-"src_url": "https://biz.chosun.com",
-"sum": "입력 2026.12.16. 09:00 조선비즈 구글 검색 먼저 보기 연선옥 기자 편집국 증권부 코스닥팀장 연선옥 기자 편집국 증권부 코스닥팀장 연선옥 기자 편집국 증권부 코스닥팀장 오늘의 핫뉴스 \"젠슨 황이 잘못했는데 우린 왜…\" 삼전닉스도 숨죽인 이유 \"국산차 때문에 환자 죽을 판\" 좁아도 너무 좁은 119 구급차 16년 만에 귀환한 '이마트의 상징', 다시 사라진 이유 \"해외에선 AI가 다",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXczUE5lUXVzanZoazd4U0xreU81RlRCU1BVSFZqbHhWcVRqai1INGhFVnp2bzduWUJGMi1aYnJYRWxlMUc0VHJ6VGk5T21xLVVSSzVlc2JoTVhGZ2xob3pFNlI0OGVqRThFWkhnc1VaYTg4Uy0wd1ZXQlRjQzJ6M1pkMkJBSW4t0gGcAUFVX3lxTE5RTmE4RzZFSzh3UHhfcWRaYklSbmJSWHdud0w0eFd1bGdUdUxveVJiX1FmYVdTaFBHZGZnQW5iWjRVU2xPaW1BR2lEU19JM0pYTUlGcXFKeU9FLThyUkVfUWNObDhUU1pXa3RrLUFjZUdGNV94S3FaUGxxd0ozdTFoelVCTEhVUGdhNkxRX3NVR2llNkhCRVJyUHdxUw?oc=5",
-"url": "https://biz.chosun.com/stock/stock_general/2026/12/16/YOMNID2H3FE2JKD2VUZX6BYFHU/",
-"pub": 1797379573.0,
-"time": "12/16 09:06",
-"run": "breaking",
-"added": 1797380183
-},
-{
 "key": "美德州州長台積電選定布拉左斯郡設半導體新園區國際",
 "keys": [
 "美德州州長台積電選定布拉左斯郡設半導體新園區國際",
@@ -92,30 +45,6 @@
 "time": "12/16 09:39",
 "run": "breaking",
 "added": 1797382341,
-"pv": "2e3030f5"
-},
-{
-"key": "日経平均株価一時円超下落前日終値は万円",
-"keys": [
-"日経平均株価一時円超下落前日終値は万円",
-"日経平均株価下げ幅一時1100円超米株安が重荷",
-"日経平均の下げ幅が1100円を超える"
-],
-"count": 3,
-"theme": "🌏 해외 속보",
-"rk": "jp",
-"region": "🇯🇵 일본",
-"title": "日経平均株価、一時１０００円超下落…前日終値は５万８１９８円",
-"show": "닛케이 평균 주가, 일시 1000엔 초 하락…전일 종가는 5만 8198엔",
-"source": "読売新聞",
-"src_url": "https://www.yomiuri.co.jp",
-"sum": "[요미우리 신문] 16일 도쿄 주식시장에서 닛케이 평균 주가(225종)는 일시 전일 종가(5만8198엔 21전)에 비해 1000엔 초 하락했다.",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RQkY1eHpuTm91R1ZhOGhiVWFnclRMUjJOWHFLdHF6Q18zaExnTVZuLWt0QXVwVnM1UnQ4bXYzQ0IxeGNuczRWdnJJYnhqTkNwVENNc0VsQzN4ZlgxdFluQUVLQkg?oc=5",
-"url": "https://www.yomiuri.co.jp/economy/20261216-GYT1T00112/",
-"pub": 1797380040.0,
-"time": "12/16 09:14",
-"run": "breaking",
-"added": 1797382384,
 "pv": "2e3030f5"
 },
 {
@@ -3783,15 +3712,8 @@
 "seen": {
 "試合速報・結果サッカー野球ゴルフの競技データ": 1797531919.249095,
 "삼성전자美텍사스반도체투자181조로확대첨단팹3곳추가": 1797467048.6031702,
-"굿모닝美증시반도체주급반등에뉴욕증시상승나스닥148": 1797466295.6297817,
-"삼성전자미국내반도체투자50조181조원으로확대": 1797466295.629791,
 "뉴욕증시ai반도체주반등에3대지수상승나스닥148": 1797467768.036164,
-"미재무저사양반도체중국판매에긍정적재투자하면좋은일": 1797466295.629799,
-"베선트美기업中에저사양반도체팔아재투자하면좋은일종합": 1797466295.629799,
-"美재무中에저사양반도체팔아재투자해야입장선회": 1797466295.6297994,
 "營收速報2026年12月17日台股中小型公司11月營收一覽新增20家": 1797510027.3585901,
-"굿모닝증시美반도체주반등국내증시도상승흐름전망": 1797466295.6297805,
-"속보美반도체주반등에삼전닉스도탄력코스피2대상승": 1797466295.6297812,
 "삼성전자美반도체투자181조원으로확대첨단팹3곳추가건설": 1797467048.603169,
 "台積電再砸226億美元赴美擴產德州新廠直攻2奈米產業": 1797468494.2166994,
 "台積電正式宣布砸226億美元德州蓋2奈米廠已啟動購地": 1797467770.872753,
@@ -4406,8 +4328,8 @@
 "뉴욕증시ai불안완화에사흘째상승마감": 1797638664.282447,
 "뉴욕채권증시사흘째상승에베어플랫변동은제한적": 1797638664.2824478,
 "美증시ai불안완화에3일연속상승보안株강세투자360": 1797638664.2824469,
-"trumprenewswishtofirefedslisacookwithreportduesoon": 1797638663.8558547,
-"trumprenewscritiqueoffedslisacookwithreportduesoon": 1797638663.8558557,
-"營收速報2026年12月19日台股大型公司11月營收一覽新增2家": 1797638667.4665067
+"trumprenewswishtofirefedslisacookwithreportduesoon": 1797639383.7012587,
+"trumprenewscritiqueoffedslisacookwithreportduesoon": 1797639383.7012594,
+"營收速報2026年12月19日台股大型公司11月營收一覽新增2家": 1797639385.2507544
 }
 }
