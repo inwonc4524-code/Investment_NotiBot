@@ -29,6 +29,11 @@ LOOK_BACK = dt.timedelta(hours=4)      # 이보다 오래된 예약은 대신 �
 GRACE = dt.timedelta(minutes=40)       # 보통 늦는 정도(30~60분)는 기다려 줘요
 MATCH = dt.timedelta(minutes=45)       # 예정 45분 전부터 시작된 실행도 '돌았다'로 봐요 (30분 짝 예약 때문)
 BUSY = {"queued", "in_progress", "waiting", "pending", "requested"}
+# 앞에 '건너뛰기 검사(guard)' 가 있는 작업: 검사에서 건너뛴 실행은 '돌았다'로 치지 않고,
+# 예정 시각 몇 분 전부터 시작된 실행만 그 예약을 한 것으로 봐요.
+# (2026-12-19 점검: 정기 뉴스가 늦게 온 예약 실행을 건너뛰었는데 지킴이는 '돌았다'로 봐서
+#  주말 16:00·22:15, 월요일 07:45 알림이 빠짐)
+STRICT = {"news_bot.yml": dt.timedelta(minutes=5)}
 
 
 def gh(*args):
@@ -105,9 +110,23 @@ def due_slots(crons, now):
     return out
 
 
-def satisfied(runs, due, expr, uses_slot):
+def did_work(r):
+    """실행이 건너뛰기 검사(guard) 말고 실제 일(job)을 했는지. 아직 도는 중이면 했다고 봐요(다음 차례에 다시 봐요)."""
+    if r.get("status") != "completed":
+        return True
+    try:
+        jobs = api(f"/repos/{REPO}/actions/runs/{r['id']}/jobs")["jobs"]
+    except Exception:
+        return True
+    return any(j.get("name") != "guard" and j.get("conclusion") not in ("skipped", None) for j in jobs)
+
+
+def satisfied(runs, due, expr, uses_slot, wf=""):
+    match = STRICT.get(wf, MATCH)
     for r in runs:
-        if parse(r["created_at"]) < due - MATCH:
+        if parse(r["created_at"]) < due - match:
+            continue
+        if wf in STRICT and not did_work(r):
             continue
         if r["event"] != "workflow_dispatch":
             return True               # 예약·push 실행이 그 뒤에 돌았음
@@ -136,7 +155,7 @@ def check_once():
             print(f"  {wf}: 실행 기록을 못 읽음 ({e})")
             continue
         missed = [(t, e) for t, e in slots
-                  if (wf, e, t) not in DISPATCHED and not satisfied(runs, t, e, uses_slot)]
+                  if (wf, e, t) not in DISPATCHED and not satisfied(runs, t, e, uses_slot, wf)]
         if not missed:
             continue
         if any(r["status"] in BUSY for r in runs):
