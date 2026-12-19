@@ -118,6 +118,7 @@ EXCLUDE = re.compile(r"리딩방|무료\s*추천|급등주\s*추천|카톡방|sp
                      r"|\b(?:call|put)\s*\([A-Z0-9]+\)"                 # 옵션 시세 페이지 (예: XBI Jun 2027 153.000 put (XBI…))
                      r"|\b\d+\.\d{3}\s+(?:call|put)\b"
                      r"|stock price,? news,? quote|quote & history|historical prices"
+                     r"|real[- ]time stock quote|實時股票報價|即時股票報價"         # 시세 안내 페이지 (예: '03750 CATL 寧德時代- Free Real Time Stock Quote - etnet', 2026-12-19)
                      r"|^【[^】]*株式会社[^】]*】"                          # 일본 기업 보도자료 형식
                      r"|年収\s*[0-9,]+万|【原則|◆大手"                       # 구인 공고
                      r"|특별공급|견본주택|모델하우스|분양가|분양 일정", re.I)     # 아파트 분양 소식 (예: '효성중공업 해링턴 플레이스 특별공급'이 AI 전력에 들어가던 것, 2026-11-25)
