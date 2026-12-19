@@ -138,10 +138,13 @@ STAT_FALSE = ["보조배터리", "아파트 화재", "아파트서 화재", "제
               "Aaron Banks", "Chad Banks", "Reekado Banks", "Banks & Beals",
               # 2026-12-19 1차 표본 점검: 보조배터리(power bank)가 금융 'banks' 로, 농구·배구 경기 예상 기사 머리말 '[AI프리뷰]',
               # 사람 이름 테슬라·뱅크스, 병원 이름, 로봇 만화영화·장난감 모형, 박물관 '太空劇場'·놀이 '太空探險'
-              "power bank", "[AI프리뷰]", "Nikola Tesla,", "Nikola Tesla's", "Britt Banks", "원자력병원", "原子力病院",
-              "ロボットアニメ", "ロボット・ドリームズ", "美少女ロボット", "ロボット兵", "太空劇場", "太空探險"]
+              "power bank", "Nikola Tesla", "Britt Banks", "원자력병원", "原子力病院",
+              "ロボットアニメ", "ロボット・ドリームズ", "美少女ロボット", "太空劇場", "太空探險"]
 # 아마존 '열대우림' 기사(원주민 지도자 라오니 별세 등)는 회사 아마존이 아님 → 이런 말이 함께 있으면 'Amazon' 을 지우고 봄 (2026-12-19)
 AMAZON_NATURE = re.compile(r"\b(?:raoni|indigenous|rainforest|deforest\w*|kayap\w*|caiman|tribe|tribal)\b", re.I)
+# 장난감·만화 로봇('天空の城ラピュタ』のロボット兵が立体モデルに'·'ガンプラ…プラモデル市場')은 로봇 산업이 아님
+# ('ロボット兵士' 같은 진짜 군사 로봇 기사는 막지 않게 낱말 대신 함께 나온 말로 봄 — 2026-12-19 1차 검증)
+TOY_ROBOT = re.compile(r"ラピュタ|ガンプラ|プラモデル|フィギュア")
 # 쇼핑 할인 글 (예: 'Switch 2 is on sale for $469 ($30 off)', '$209 ... is now $159 at Amazon') — 산업 뉴스 아님
 SHOP = re.compile(r"\$\d[\d,.]*\s*(?:off\b|discount)|\bon sale for \$|\bis now \$\d|\$\d[\d,.]* at amazon\b|"
                   r"\b\d+% off\b|\bblack friday deals?\b|\bcyber monday deals?\b|"
@@ -162,7 +165,9 @@ NOT_NEWS = re.compile(r"\[부음\]|\[부고\]|본인상\]|모친상|부친상|�
                       r"【[0-9A-Z]{4}】\s*[：:]|"   # 종목 번호 뒤 '：' 꼴은 모두 시세 페이지 (：板気配·：株価チャート 등 — 1차 검증에서 더 찾음)
                       r"crypto prediction market|\blive odds\b|live exchange rate|\breferral code\b|"
                       # 2026-12-19: AI 가 쓰다 만 글이 그대로 올라온 페이지 ('我已获取足够信息。下面按要求依次输出…')
-                      r"我已获取足够信息|下面按要求依次输出", re.I)
+                      r"我已获取足够信息|下面按要求依次输出|"
+                      # 2026-12-19: AI 가 쓴 농구·배구 경기 예상 기사 ('[AI프리뷰] 19일 WKBL 우리은행-BNK전' — 팀 이름 '은행' 때문에 금융으로 셈)
+                      r"\[AI프리뷰\]", re.I)
 # 기사가 아닌 회사 기술 블로그·점수 모음 사이트
 STAT_SRC_SKIP = {"amazon web services (aws)", "theshortcut.com", "weverse"}   # weverse = 팬 커뮤니티 글 (2026-12-12)
 KEEP_DAYS = 735            # 날짜별 숫자를 며칠치 보관할지 (1년 통계 + 그 전 1년과 비교)
@@ -176,6 +181,8 @@ def relevant(theme, title):
         t = re.sub(re.escape(ff), " ", t, flags=re.I)
     if AMAZON_NATURE.search(t):
         t = re.sub(r"\bamazon\b", " ", t, flags=re.I)
+    if TOY_ROBOT.search(t):
+        t = t.replace("ロボット", " ")
     return nb.is_relevant(theme, t)
 
 
